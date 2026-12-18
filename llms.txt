@@ -1,0 +1,29 @@
+# Jeel Kakadiya
+
+> Jeel Kakadiya is a freelance software developer in Phoenix, Arizona who builds the systems that take manual work off a business: websites, custom CRMs, system integrations, AI workflows, and real estate (MLS) data pipelines.
+
+Jeel works with owners and operators of small and medium businesses across the United States, by phone, Zoom and email. He has a Master of Science in Information Technology from Arizona State University. Every project starts with a free 30-minute scoping call. There are no fixed prices: each quote depends on the project and is given after that call.
+
+## Services
+
+- [Website development](https://www.jeelkakadiya.com/website-development): Design, build, search and speed work, analytics and maintenance for business websites.
+- [Custom CRM builds and integrations](https://www.jeelkakadiya.com/crm-builds): Custom CRMs with pipelines, contact management, role-based dashboards and automations, or clean connections between an existing CRM (HubSpot, Salesforce, GoHighLevel, Zoho) and other tools.
+- [AI workflows](https://www.jeelkakadiya.com/ai-workflows): AI automations for repetitive work, AI that answers from a company's own documents and data, and AI agents for customer calls and texts, with checks so the output can be trusted.
+- [MLS and real estate data handling](https://www.jeelkakadiya.com/mls-data-handling): MLS listing feeds (RESO Web API and RETS) connected, cleaned into one format, kept in sync and made searchable.
+
+## Articles
+
+- [Custom CRM vs off-the-shelf](https://www.jeelkakadiya.com/blog/custom-crm-vs-off-the-shelf): When to buy a CRM and when to build one.
+- [The hidden cost of moving data by hand](https://www.jeelkakadiya.com/blog/hidden-cost-of-moving-data-by-hand): What manual data entry between systems really costs a business.
+- [How your business can use AI](https://www.jeelkakadiya.com/blog/how-your-business-can-use-ai): Practical first AI projects for a small business.
+- [Why your website is losing customers](https://www.jeelkakadiya.com/blog/why-your-website-is-losing-customers): Common website problems that cost a business customers.
+- [What founders should know about MLS data](https://www.jeelkakadiya.com/blog/what-founders-should-know-about-mls-data): What MLS feeds are and why they are hard to work with.
+- [All articles](https://www.jeelkakadiya.com/blog)
+
+## About and contact
+
+- [Home page](https://www.jeelkakadiya.com/): Who Jeel is, his services, projects, client recommendations and experience.
+- [Book a free 30-minute scoping call](https://calendly.com/jeelkakadiya11/30min)
+- [Contact form](https://www.jeelkakadiya.com/#contact)
+- [LinkedIn](https://www.linkedin.com/in/jeelkakadiya/)
+- [GitHub](https://github.com/JeelKakadiya3240)

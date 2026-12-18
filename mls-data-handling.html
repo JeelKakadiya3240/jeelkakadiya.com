@@ -9,6 +9,85 @@
 <title>MLS Data Handling · Jeel Kakadiya</title>
 <meta name="description" content="Freelance real estate data engineering by Jeel Kakadiya: RESO/MLS feed ingestion, normalization, and scheduled sync that keeps listing data accurate and searchable. Free scoping call.">
 <link rel="canonical" href="https://www.jeelkakadiya.com/mls-data-handling">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "@id": "https://www.jeelkakadiya.com/mls-data-handling#service",
+      "name": "MLS and Real Estate Data Handling",
+      "serviceType": "Real estate MLS data integration",
+      "description": "Connecting MLS listing feeds (RESO Web API and RETS), cleaning them into one consistent format, keeping them in sync on a schedule, and making listings fast to search.",
+      "url": "https://www.jeelkakadiya.com/mls-data-handling",
+      "areaServed": {
+        "@type": "Country",
+        "name": "United States"
+      },
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Real estate brokerages, teams and real estate technology founders in the United States that show MLS listings on a website or app"
+      },
+      "provider": {
+        "@type": "Person",
+        "@id": "https://www.jeelkakadiya.com/#person",
+        "name": "Jeel Kakadiya",
+        "url": "https://www.jeelkakadiya.com/",
+        "sameAs": [
+          "https://www.linkedin.com/in/jeelkakadiya/",
+          "https://github.com/JeelKakadiya3240"
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.jeelkakadiya.com/mls-data-handling#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is MLS data, and how do I get it onto my website or app?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "MLS data is the shared listing database that real estate professionals in a region use, and you get it through a data feed from your MLS. I connect to that feed, clean the data, and keep it in sync, so your site always shows current listings."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you build a real estate search website with live MLS listings?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. I built lokellist, a real estate search platform with live MLS listings, from start to finish. I handle the listing feed, the search and the website, so you do not need separate vendors for each part."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why are the listings on my site out of date or duplicated?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually the sync job is the cause: it misses changes, or it loads the same property twice from different sources. I build sync jobs that pull only what changed, on a schedule, and remove duplicates, so the listings stay accurate."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you combine listings from more than one MLS?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Every MLS names and structures its data in its own way, so I map them all into one clean format. After that, your website or app only has to understand one shape of data, no matter how many markets you add."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are there rules for showing MLS listings on my site?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, each MLS has its own display and usage rules, and they are not optional. You get feed access through your MLS, and I build the site and the data pipeline to follow its rules and its feed limits."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Jeel Kakadiya">
     <meta property="og:title" content="MLS Data Handling · Jeel Kakadiya">
@@ -218,6 +297,40 @@
         <h2 style="font-size:clamp(24px,3vw,30px); font-weight:600; letter-spacing:-0.025em; margin:12px 0 0; color:#101720">Search &amp; Delivery</h2>
       </div>
       <p style="font-size:17px; line-height:1.7; color:#4b5560; margin:0">I index listings for fast filtering and search, and serve them to your app through clean APIs, so buyers and agents get accurate results instantly.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="sec-pad" style="background:#ffffff; padding:0 24px 100px">
+  <div class="grid-head" style="max-width:1216px; margin:0 auto; display:grid; grid-template-columns:360px 1fr; gap:80px">
+    <div>
+      <div style="display:flex; align-items:center; gap:12px; font-family:'IBM Plex Mono',monospace; font-size:12px; letter-spacing:0.18em; text-transform:uppercase; color:#8d949e">
+        <span style="color:#0e7c6f">FAQ</span>
+      </div>
+      <h2 style="font-size:clamp(30px,4.4vw,42px); line-height:1.08; font-weight:600; letter-spacing:-0.03em; margin:18px 0 0; color:#101720">Common questions</h2>
+    </div>
+    <div>
+      <div style="padding:28px 0; border-top:1px solid #e5e8ec">
+        <h3 style="font-size:20px; font-weight:600; color:#101720; margin:0">What is MLS data, and how do I get it onto my website or app?</h3>
+        <p style="font-size:17px; line-height:1.7; color:#4b5560; margin:10px 0 0"><a href="/blog/what-founders-should-know-about-mls-data">MLS data is the shared listing database</a> that real estate professionals in a region use, and you get it through a data feed from your MLS. I connect to that feed, clean the data, and keep it in sync, so your site always shows current listings.</p>
+      </div>
+      <div style="padding:28px 0; border-top:1px solid #e5e8ec">
+        <h3 style="font-size:20px; font-weight:600; color:#101720; margin:0">Can you build a real estate search website with live MLS listings?</h3>
+        <p style="font-size:17px; line-height:1.7; color:#4b5560; margin:10px 0 0">Yes. I built lokellist, a real estate search platform with live MLS listings, from start to finish. I handle the listing feed, the search and the website, so you do not need separate vendors for each part.</p>
+      </div>
+      <div style="padding:28px 0; border-top:1px solid #e5e8ec">
+        <h3 style="font-size:20px; font-weight:600; color:#101720; margin:0">Why are the listings on my site out of date or duplicated?</h3>
+        <p style="font-size:17px; line-height:1.7; color:#4b5560; margin:10px 0 0">Usually the sync job is the cause: it misses changes, or it loads the same property twice from different sources. I build sync jobs that pull only what changed, on a schedule, and remove duplicates, so the listings stay accurate.</p>
+      </div>
+      <div style="padding:28px 0; border-top:1px solid #e5e8ec">
+        <h3 style="font-size:20px; font-weight:600; color:#101720; margin:0">Can you combine listings from more than one MLS?</h3>
+        <p style="font-size:17px; line-height:1.7; color:#4b5560; margin:10px 0 0">Yes. Every MLS names and structures its data in its own way, so I map them all into one clean format. After that, your website or app only has to understand one shape of data, no matter how many markets you add.</p>
+      </div>
+      <div style="padding:28px 0; border-top:1px solid #e5e8ec; border-bottom:1px solid #e5e8ec">
+        <h3 style="font-size:20px; font-weight:600; color:#101720; margin:0">Are there rules for showing MLS listings on my site?</h3>
+        <p style="font-size:17px; line-height:1.7; color:#4b5560; margin:10px 0 0">Yes, each MLS has its own display and usage rules, and they are not optional. You get feed access through your MLS, and I build the site and the data pipeline to follow its rules and its feed limits.</p>
+      </div>
     </div>
   </div>
 </section>
