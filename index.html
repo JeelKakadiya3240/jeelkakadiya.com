@@ -29,40 +29,98 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "ProfessionalService",
-      "name": "Jeel Kakadiya · Freelance Software Developer",
-      "description": "Freelance software developer offering AI automations, web app development, custom CRMs, and real-estate (MLS/RESO) data pipelines.",
-      "url": "https://www.jeelkakadiya.com/",
-      "image": "https://www.jeelkakadiya.com/assets/og-image-v4.png",
-      "founder": { "@type": "Person", "name": "Jeel Kakadiya" },
-      "address": { "@type": "PostalAddress", "addressLocality": "Tempe", "addressRegion": "AZ", "addressCountry": "US" },
-      "areaServed": [
-        { "@type": "City", "name": "Phoenix" },
-        { "@type": "City", "name": "Tempe" },
-        { "@type": "City", "name": "Scottsdale" },
-        { "@type": "City", "name": "Mesa" },
-        { "@type": "City", "name": "Chandler" },
-        { "@type": "City", "name": "Gilbert" },
-        { "@type": "AdministrativeArea", "name": "Arizona" }
-      ],
-      "knowsAbout": [
-        "Web development",
-        "Website design",
-        "AI automation",
-        "Custom CRM development",
-        "Web application development",
-        "Real estate MLS and RESO data pipelines"
-      ],
-      "priceRange": "$$",
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "contactType": "sales",
-        "url": "https://calendly.com/jeelkakadiya11/30min",
-        "availableLanguage": "English"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/in/jeelkakadiya/",
-        "https://github.com/JeelKakadiya3240"
+      "@graph": [
+        {
+          "@type": "Person",
+          "@id": "https://www.jeelkakadiya.com/#person",
+          "name": "Jeel Kakadiya",
+          "url": "https://www.jeelkakadiya.com/",
+          "jobTitle": "Software Developer",
+          "description": "Jeel Kakadiya is a freelance software developer in Phoenix, Arizona who builds the systems that take manual work off a business: websites, custom CRMs, system integrations, AI workflows, and real estate (MLS) data pipelines.",
+          "alumniOf": {
+            "@type": "CollegeOrUniversity",
+            "name": "Arizona State University"
+          },
+          "knowsAbout": [
+            "Web development",
+            "Website design",
+            "AI automation",
+            "Custom CRM development",
+            "System integrations",
+            "Web application development",
+            "Real estate MLS and RESO data pipelines"
+          ],
+          "sameAs": [
+            "https://www.linkedin.com/in/jeelkakadiya/",
+            "https://github.com/JeelKakadiya3240"
+          ]
+        },
+        {
+          "@type": "ProfessionalService",
+          "@id": "https://www.jeelkakadiya.com/#business",
+          "name": "Jeel Kakadiya · Freelance Software Developer",
+          "description": "Jeel Kakadiya is a freelance software developer in Phoenix, Arizona who builds the systems that take manual work off a business: websites, custom CRMs, system integrations, AI workflows, and real estate (MLS) data pipelines.",
+          "url": "https://www.jeelkakadiya.com/",
+          "image": "https://www.jeelkakadiya.com/assets/og-image-v4.png",
+          "founder": {
+            "@id": "https://www.jeelkakadiya.com/#person"
+          },
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Tempe",
+            "addressRegion": "AZ",
+            "addressCountry": "US"
+          },
+          "areaServed": [
+            {
+              "@type": "City",
+              "name": "Phoenix"
+            },
+            {
+              "@type": "City",
+              "name": "Tempe"
+            },
+            {
+              "@type": "City",
+              "name": "Scottsdale"
+            },
+            {
+              "@type": "City",
+              "name": "Mesa"
+            },
+            {
+              "@type": "City",
+              "name": "Chandler"
+            },
+            {
+              "@type": "City",
+              "name": "Gilbert"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Arizona"
+            }
+          ],
+          "knowsAbout": [
+            "Web development",
+            "Website design",
+            "AI automation",
+            "Custom CRM development",
+            "Web application development",
+            "Real estate MLS and RESO data pipelines"
+          ],
+          "priceRange": "$$",
+          "contactPoint": {
+            "@type": "ContactPoint",
+            "contactType": "sales",
+            "url": "https://calendly.com/jeelkakadiya11/30min",
+            "availableLanguage": "English"
+          },
+          "sameAs": [
+            "https://www.linkedin.com/in/jeelkakadiya/",
+            "https://github.com/JeelKakadiya3240"
+          ]
+        }
       ]
     }
     </script>
