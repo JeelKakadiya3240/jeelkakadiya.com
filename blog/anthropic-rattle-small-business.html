@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<title>Anthropic's Rattle: What It Means for Small Business Owners · Jeel Kakadiya</title>
+<meta name="description" content="In December 2026 Anthropic released Rattle, a language that proves AI-written code is correct. What it is, its limits, and what owners should do now.">
+<link rel="canonical" href="https://www.jeelkakadiya.com/blog/anthropic-rattle-small-business">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-5BG9Y5WFEK"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-5BG9Y5WFEK');
+</script>
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Jeel Kakadiya">
+<meta property="og:title" content="Anthropic's Rattle: What It Means for Small Business Owners">
+<meta property="og:description" content="In December 2026 Anthropic released Rattle, a language that proves AI-written code is correct. What it is, its limits, and what owners should do now.">
+<meta property="og:url" content="https://www.jeelkakadiya.com/blog/anthropic-rattle-small-business">
+<meta property="og:image" content="https://www.jeelkakadiya.com/assets/og-image-v4.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Anthropic's Rattle: What It Means for Small Business Owners">
+<meta name="twitter:description" content="Anthropic's new Rattle language proves AI-written code with math. What it is, what it is not, and five questions to ask your developer.">
+<meta name="twitter:image" content="https://www.jeelkakadiya.com/assets/og-image-v4.png">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Anthropic's Rattle: What It Means for Small Business Owners",
+  "description": "In December 2026 Anthropic released Rattle, a language that proves AI-written code is correct. What it is, its limits, and what owners should do now.",
+  "image": "https://www.jeelkakadiya.com/assets/og-image-v4.png",
+  "datePublished": "2026-12-20",
+  "dateModified": "2026-12-20",
+  "author": { "@type": "Person", "name": "Jeel Kakadiya", "url": "https://www.jeelkakadiya.com/" },
+  "publisher": { "@type": "Person", "name": "Jeel Kakadiya" },
+  "about": { "@type": "Thing", "name": "Anthropic Rattle programming language" },
+  "mainEntityOfPage": "https://www.jeelkakadiya.com/blog/anthropic-rattle-small-business"
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; font-family: Poppins, system-ui, sans-serif; background: #ffffff; color: #101720; -webkit-font-smoothing: antialiased; }
+  a { color: #0e7c6f; text-decoration: none; }
+  img { max-width: 100%; }
+  h1, h2, h3 { font-family: 'Poppins', system-ui, sans-serif; }
+  .nav-link { color: #3f4855; transition: color .2s ease; }
+  .nav-link:hover { color: #0e7c6f; }
+  .prose { max-width: 720px; margin: 0 auto; padding: 0 24px; }
+  .prose p { font-size: 18px; line-height: 1.78; color: #374151; margin: 0 0 22px; }
+  .prose h2 { font-size: clamp(23px,3vw,29px); font-weight: 600; letter-spacing: -0.02em; color: #101720; margin: 46px 0 14px; }
+  .prose h3 { font-size: 20px; font-weight: 600; color: #101720; margin: 30px 0 8px; }
+  .prose ul { margin: 0 0 22px; padding: 0; list-style: none; }
+  .prose li { font-size: 18px; line-height: 1.7; color: #374151; margin: 0 0 12px; position: relative; padding-left: 22px; }
+  .prose li::before { content: ""; position: absolute; left: 2px; top: 11px; width: 7px; height: 7px; border-radius: 50%; background: #0e7c6f; }
+  .prose strong { color: #101720; font-weight: 600; }
+  .prose blockquote { margin: 28px 0; padding: 4px 0 4px 22px; border-left: 3px solid #0e7c6f; color: #1a2230; font-size: 20px; font-weight: 500; line-height: 1.55; }
+  .btn-primary { background:#0f1720; color:#ffffff; transition: background .2s ease, transform .2s ease; }
+  .btn-primary:hover { background:#0e7c6f; transform: translateX(2px); }
+
+  /* visuals */
+  .viz { margin: 30px 0; border: 1px solid #e7e9ec; border-radius: 16px; padding: 24px 22px; background: #fafbfc; }
+  .viz-label { font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #8d949e; margin-bottom: 18px; }
+  .viz-note { font-size: 15px; line-height: 1.6; color: #5c6470; margin: 16px 0 0; }
+  .check { list-style: none; margin: 0; padding: 0; }
+  .check li { position: relative; padding-left: 34px; font-size: 16px; line-height: 1.5; color: #39414d; margin: 0 0 16px; }
+  .check li:last-child { margin-bottom: 0; }
+  .check li::before { content: ""; position: absolute; left: 0; top: -1px; width: 22px; height: 22px; border-radius: 6px; background: #e9f6f3; }
+  .check li::after { content: ""; position: absolute; left: 7px; top: 3px; width: 6px; height: 11px; border: solid #0e7c6f; border-width: 0 2.5px 2.5px 0; transform: rotate(42deg); }
+  .check li strong { color: #101720; font-weight: 600; }
+  .cmp-scroll { overflow-x: auto; margin: 6px 0 4px; -webkit-overflow-scrolling: touch; }
+  table.cmp { width: 100%; min-width: 560px; border-collapse: collapse; font-size: 15px; }
+  table.cmp th, table.cmp td { text-align: left; padding: 13px 14px; border-bottom: 1px solid #eceef1; vertical-align: top; line-height: 1.5; }
+  table.cmp thead th { font-family: 'IBM Plex Mono', monospace; font-size: 11px; text-transform: uppercase; letter-spacing: 0.07em; color: #8d949e; font-weight: 500; }
+  table.cmp td:first-child, table.cmp th:first-child { font-weight: 600; color: #101720; width: 22%; }
+  table.cmp td { color: #4a5360; }
+  .picks { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 26px 0; }
+  .pick { border: 1px solid #e7e9ec; border-radius: 16px; padding: 22px 22px 8px; background: #ffffff; }
+  .pick.good { border-color: rgba(14,124,111,0.3); background: #f4fbf9; }
+  .pick.bad { border-color: rgba(200,74,62,0.28); background: #fdf5f4; }
+  .pick-h { font-weight: 700; font-size: 17px; letter-spacing: -0.01em; color: #101720; margin-bottom: 12px; }
+  .pick.good .pick-h { color: #0b675c; }
+  .pick.bad .pick-h { color: #b24134; }
+  .pick ul { margin: 0; padding: 0; list-style: none; }
+  .pick li { position: relative; padding-left: 20px; font-size: 15px; line-height: 1.55; color: #44505c; margin: 0 0 12px; }
+  .pick li::before { content: ""; position: absolute; left: 0; top: 8px; width: 6px; height: 6px; border-radius: 50%; background: #7a8699; }
+  .pick.good li::before { background: #0e7c6f; }
+  .pick.bad li::before { background: #cf6054; }
+
+  @media (min-width: 900px) { .viz, .picks { margin-left: -64px; margin-right: -64px; } }
+  @media (max-width: 640px) { .picks { grid-template-columns: 1fr; } }
+  @media (max-width: 700px) { .nav-links-desktop { display:none; } }
+</style>
+</head>
+<body>
+<div style="width:100%; overflow-x:hidden">
+
+<nav style="position:sticky; top:0; z-index:50; background:rgba(255,255,255,0.92); backdrop-filter:blur(10px); border-bottom:1px solid #ececec">
+  <div style="max-width:1000px; margin:0 auto; padding:0 24px; height:62px; display:flex; align-items:center; justify-content:space-between">
+    <a href="/" style="font-size:22px; font-weight:700; letter-spacing:-0.02em; color:#101720; display:flex; align-items:baseline; gap:6px">Jeel K<span style="width:7px; height:7px; border-radius:50%; background:#0e7c6f; display:inline-block"></span></a>
+    <div class="nav-links-desktop" style="display:flex; align-items:center; gap:34px; font-size:15px">
+      <a href="/#projects" class="nav-link">Projects</a>
+      <a href="/#services" class="nav-link">Services</a>
+      <a href="/blog" class="nav-link">Blog</a>
+      <a href="/#contact" class="nav-link">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<article style="padding:64px 0 40px">
+  <div class="prose">
+    <a href="/blog" style="font-family:'IBM Plex Mono',monospace; font-size:12px; letter-spacing:0.14em; text-transform:uppercase; color:#0e7c6f">&larr; Blog</a>
+    <h1 style="font-size:clamp(32px,5vw,48px); line-height:1.1; font-weight:700; letter-spacing:-0.03em; margin:18px 0 0; color:#101720">Anthropic's Rattle: What It Means for Small Business Owners</h1>
+    <div style="display:flex; flex-wrap:wrap; gap:8px 16px; align-items:center; margin-top:18px; font-size:14px; color:#8d949e; font-family:'IBM Plex Mono',monospace">
+      <span>Dec 20, 2026</span><span>·</span><span>7 min read</span><span>·</span><span>Jeel Kakadiya</span>
+    </div>
+  </div>
+
+  <div class="prose" style="margin-top:40px">
+    <p><strong>Short answer:</strong> Rattle is a new programming language from Anthropic, the company behind the Claude AI. It lets a computer prove, with math, that a program does what it promises. Anthropic built it because AI now writes a lot of code, and that code has to be checked. Rattle is an early research project, not a product, so you do not need to buy or change anything. What it shows is where software is heading: AI writes the code, and checking the code becomes the important part.</p>
+
+    <h2>Key takeaways</h2>
+    <ul>
+      <li>In December 2026, Anthropic published Rattle on GitHub as a free, open "research preview".</li>
+      <li>Rattle checks a program with a mathematical proof, not only with tests. The check reaches all the way down to the final file the computer runs.</li>
+      <li>Anthropic says Rattle is not maintained, not security audited, and should not be used for real business systems yet.</li>
+      <li>Today it only works on one kind of setup: Linux on standard Intel or AMD processors.</li>
+      <li>The lesson for an owner is simple: AI can write code fast, so always ask how that code gets checked.</li>
+    </ul>
+
+    <h2>What is Rattle, in plain words?</h2>
+    <p>Code is a list of instructions for a computer. Developers write it in a programming language, such as Python, JavaScript or Rust. Rattle is a new one. Anthropic's <a href="https://github.com/anthropics/rattle" target="_blank" rel="noopener">official Rattle page on GitHub</a> calls it "Rust-like", so developers who know Rust will find it familiar.</p>
+    <p>The big difference is promises. In Rattle, each part of a program can carry a written promise about what it does. For example: "give me a position inside this list, and I will hand back the item at that position." Rattle calls these promises <strong>contracts</strong>.</p>
+    <p>Before the program is built, a checker must prove that every promise holds, for every input the promise covers. If a proof is missing or wrong, the program does not get built at all.</p>
+    <p>Here is a simple way to picture it. Testing is like taking a new car for a drive on a few roads. A proof is like an engineer showing on paper that the brakes work under every condition the design covers. Both are useful. The second one covers far more ground.</p>
+
+    <div class="viz">
+      <div class="viz-label">Three ways to check code</div>
+      <svg viewBox="0 0 640 300" role="img" aria-labelledby="ways-t" style="display:block; width:100%; height:auto" font-family="Poppins, system-ui, sans-serif">
+        <title id="ways-t">Three ways to check code, from least to most coverage: reading it covers what a person notices, testing covers the cases you tried, proving covers every case the promise describes</title>
+        <text x="0" y="22" font-size="13" fill="#8d949e">Method</text>
+        <text x="250" y="22" font-size="13" fill="#8d949e">How much it covers</text>
+        <line x1="0" y1="36" x2="640" y2="36" stroke="#e7e9ec"/>
+        <text x="0" y="78" font-size="17" font-weight="600" fill="#101720">Read it</text>
+        <text x="0" y="100" font-size="13" fill="#5c6470">A person looks over the code</text>
+        <rect x="250" y="66" width="390" height="22" rx="11" fill="#eef0f3"/>
+        <rect x="250" y="66" width="110" height="22" rx="11" fill="#c9ced6"/>
+        <text x="372" y="82" font-size="13" fill="#5c6470">What they happen to notice</text>
+        <text x="0" y="168" font-size="17" font-weight="600" fill="#101720">Test it</text>
+        <text x="0" y="190" font-size="13" fill="#5c6470">Run it on example inputs</text>
+        <rect x="250" y="156" width="390" height="22" rx="11" fill="#eef0f3"/>
+        <rect x="250" y="156" width="220" height="22" rx="11" fill="#7fb8ae"/>
+        <text x="482" y="172" font-size="13" fill="#5c6470">The cases you tried</text>
+        <text x="0" y="258" font-size="17" font-weight="600" fill="#0b675c">Prove it</text>
+        <text x="0" y="280" font-size="13" fill="#5c6470">Math, checked by a computer</text>
+        <rect x="250" y="246" width="390" height="22" rx="11" fill="#0e7c6f"/>
+        <text x="266" y="262" font-size="13" font-weight="600" fill="#ffffff">Every case the promise describes</text>
+      </svg>
+      <p class="viz-note">One catch: a proof only covers what the promise says. If the promise itself is wrong, the code can be "proven" and still do the wrong thing.</p>
+    </div>
+
+    <h2>Why did Anthropic build Rattle?</h2>
+    <p>AI tools now write a large share of new code. Anthropic says so directly. Its Rattle page calls proof-checking "a critical technology" for software "when LLMs write most code." An LLM is the kind of AI behind tools like Claude and ChatGPT.</p>
+    <p>The idea works like this. AI writes code quickly, and it can also help write the proofs. The checker does not trust the AI, or the person. It only accepts work where every promise is proven. Anthropic writes that the design is meant to grow with AI: smarter models can help prove larger and more complex programs.</p>
+    <p>In other words, the speed comes from the AI, and the trust comes from the checker.</p>
+
+    <div class="viz">
+      <div class="viz-label">How a Rattle program gets built</div>
+      <svg viewBox="0 0 640 330" role="img" aria-labelledby="flow-t" style="display:block; width:100%; height:auto" font-family="Poppins, system-ui, sans-serif">
+        <title id="flow-t">Code and its written promise go into a checker. If every promise is proven, the program is built down to its final bytes. If not, nothing is built until the code or the proof is fixed.</title>
+        <rect x="0" y="20" width="190" height="80" rx="40" fill="#ffffff" stroke="#d5d9df"/>
+        <text x="95" y="55" font-size="15" font-weight="600" fill="#101720" text-anchor="middle">The code</text>
+        <text x="95" y="77" font-size="12" fill="#5c6470" text-anchor="middle">written by a person or AI</text>
+        <rect x="0" y="130" width="190" height="80" rx="40" fill="#ffffff" stroke="#d5d9df"/>
+        <text x="95" y="165" font-size="15" font-weight="600" fill="#101720" text-anchor="middle">The promise</text>
+        <text x="95" y="187" font-size="12" fill="#5c6470" text-anchor="middle">what it must always do</text>
+        <path d="M190 60 C 225 60, 225 115, 255 115" fill="none" stroke="#9aa3ae" stroke-width="2"/>
+        <path d="M190 170 C 225 170, 225 115, 255 115" fill="none" stroke="#9aa3ae" stroke-width="2"/>
+        <rect x="255" y="65" width="150" height="100" rx="14" fill="#101720"/>
+        <text x="330" y="105" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">Checker</text>
+        <text x="330" y="128" font-size="12" fill="#c9ced6" text-anchor="middle">Is every promise</text>
+        <text x="330" y="145" font-size="12" fill="#c9ced6" text-anchor="middle">proven?</text>
+        <path d="M405 95 L 450 60" fill="none" stroke="#0e7c6f" stroke-width="2.5"/>
+        <path d="M405 135 L 450 170" fill="none" stroke="#cf6054" stroke-width="2.5"/>
+        <text x="408" y="58" font-size="13" font-weight="700" fill="#0b675c">Yes</text>
+        <text x="420" y="178" font-size="13" font-weight="700" fill="#b24134">No</text>
+        <rect x="450" y="20" width="190" height="80" rx="14" fill="#e9f6f3" stroke="#b9dcd5"/>
+        <text x="545" y="55" font-size="15" font-weight="600" fill="#0b675c" text-anchor="middle">Program is built</text>
+        <text x="545" y="77" font-size="12" fill="#4a5360" text-anchor="middle">checked to the last byte</text>
+        <rect x="450" y="130" width="190" height="80" rx="14" fill="#fdf5f4" stroke="#ecc5c0"/>
+        <text x="545" y="165" font-size="15" font-weight="600" fill="#b24134" text-anchor="middle">Nothing is built</text>
+        <text x="545" y="187" font-size="12" fill="#4a5360" text-anchor="middle">fix the code or the proof</text>
+        <path d="M545 210 C 545 290, 95 290, 95 214" fill="none" stroke="#cf6054" stroke-width="1.5" stroke-dasharray="5 5"/>
+        <path d="M89 222 L95 210 L101 222 Z" fill="#cf6054"/>
+        <text x="320" y="312" font-size="12" fill="#8d949e" text-anchor="middle">Try again until every promise is proven</text>
+      </svg>
+    </div>
+
+    <h2>What has Anthropic shown Rattle can do?</h2>
+    <p>Anthropic's page lists a few demos. Each one comes with a proof that the program does what its promise says:</p>
+    <ul>
+      <li><strong>A proven zlib.</strong> zlib is the kind of compression behind many zip files and web downloads. Anthropic says its proven version unpacked whole files about 1.5 times as fast as libdeflate, the fastest unproven library in its early test. Anthropic labels this benchmark as preliminary.</li>
+      <li><strong>A proven ray tracer.</strong> This is software that draws realistic 3D images by following rays of light.</li>
+      <li><strong>A proven compiler.</strong> A compiler turns code into a program. This small one is proven to produce programs that print exactly what they should.</li>
+    </ul>
+    <p>Anthropic also wants Rattle to be fast to work with. Its stated aim is debug builds about 10 times faster than Rust. That is a goal written on the page, not a measured result.</p>
+    <p>Why does speed matter? For years, the trade-off was that proven code was slow to write and slow to run. Anthropic is trying to show that this does not have to be true.</p>
+
+    <h2>What is Rattle not, at least not yet?</h2>
+    <p>Anthropic is unusually direct about the limits. This is the honest status, taken from its own page:</p>
+
+    <div class="viz">
+      <div class="viz-label">Rattle today, from Anthropic's own page</div>
+      <div style="display:grid; gap:10px">
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:16px; background:#ffffff; border:1px solid #e7e9ec; border-radius:12px; padding:14px 16px"><span style="font-size:15px; color:#101720">Ready for real business systems</span><span style="flex-shrink:0; font-size:12px; font-weight:700; letter-spacing:0.04em; color:#b24134; background:#fdf5f4; border:1px solid #ecc5c0; border-radius:999px; padding:4px 12px">NO</span></div>
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:16px; background:#ffffff; border:1px solid #e7e9ec; border-radius:12px; padding:14px 16px"><span style="font-size:15px; color:#101720">Security audited</span><span style="flex-shrink:0; font-size:12px; font-weight:700; letter-spacing:0.04em; color:#b24134; background:#fdf5f4; border:1px solid #ecc5c0; border-radius:999px; padding:4px 12px">NO</span></div>
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:16px; background:#ffffff; border:1px solid #e7e9ec; border-radius:12px; padding:14px 16px"><span style="font-size:15px; color:#101720">Maintained, taking outside help</span><span style="flex-shrink:0; font-size:12px; font-weight:700; letter-spacing:0.04em; color:#b24134; background:#fdf5f4; border:1px solid #ecc5c0; border-radius:999px; padding:4px 12px">NO</span></div>
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:16px; background:#ffffff; border:1px solid #e7e9ec; border-radius:12px; padding:14px 16px"><span style="font-size:15px; color:#101720">Runs on your computer</span><span style="flex-shrink:0; font-size:12px; font-weight:700; letter-spacing:0.04em; color:#8a5a00; background:#fff6e5; border:1px solid #f0d9a8; border-radius:999px; padding:4px 12px">LINUX ONLY</span></div>
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:16px; background:#ffffff; border:1px solid #e7e9ec; border-radius:12px; padding:14px 16px"><span style="font-size:15px; color:#101720">Free to use and study</span><span style="flex-shrink:0; font-size:12px; font-weight:700; letter-spacing:0.04em; color:#0b675c; background:#e9f6f3; border:1px solid #b9dcd5; border-radius:999px; padding:4px 12px">YES</span></div>
+      </div>
+    </div>
+
+    <p>There is one more limit worth knowing. Rattle's proofs end at a model of the processor and of Linux. Anthropic says the match between that model and real machines is tested, not proved. It also assumes, for example, that the processor itself has no bugs. So even "proven" has fine print. Anthropic lists these known gaps openly and asks people not to use Rattle for real systems.</p>
+
+    <h2>What does Rattle mean for a small business?</h2>
+    <p>This month, nothing changes. Your website, your CRM and your invoicing will not be rewritten in Rattle. But the release says something useful about the next few years.</p>
+    <p>The company that makes one of the best-known coding AIs is putting serious work into checking AI-written code. That is a strong hint. If AI is writing more of the code, then the checking is where the real value and the real risk sit.</p>
+    <p>For you, that turns into three practical points:</p>
+    <ul>
+      <li><strong>AI-built software is normal now, and it still needs checks.</strong> Using AI to build is fine. Using it without tests and reviews is the risk.</li>
+      <li><strong>Ask about checking, not only about features.</strong> A clear answer to "how do you know it works?" tells you a lot about whoever builds for you.</li>
+      <li><strong>Put the strongest checks where mistakes cost the most.</strong> Payments, prices, customer data, and anything that sends messages to customers deserve more care than a page layout.</li>
+    </ul>
+
+    <div class="viz">
+      <div class="viz-label">Five questions to ask whoever builds your software</div>
+      <ul class="check">
+        <li><strong>Who reviews the code the AI writes?</strong> A person should read it before it goes live.</li>
+        <li><strong>Are there automated tests?</strong> Do they run every time something changes?</li>
+        <li><strong>How are payments and customer data checked?</strong> These parts need the most care.</li>
+        <li><strong>How fast will we know if something breaks?</strong> Ask about alerts, not only fixes.</li>
+        <li><strong>Do we own the code?</strong> You should be able to move it to someone else later.</li>
+      </ul>
+    </div>
+
+    <h2>Should my business use Rattle?</h2>
+    <p>No, not now. Anthropic itself says not to use it for production, which means real systems that customers or staff depend on. Rattle is for researchers and engineers who want to explore proven software.</p>
+    <p>It is worth watching, though. If tools like this mature, proven code could become normal for the parts of software where an error is expensive. That would be good news for every business that depends on software, which today is nearly every business.</p>
+    <p>That is how I think about the systems I build, from <a href="/ai-workflows">AI workflows</a> to <a href="/crm-builds">custom CRMs and integrations</a>: use AI where it saves time, and check the parts where a mistake would cost you.</p>
+
+    <h2>FAQ</h2>
+    <h3>What is Anthropic Rattle?</h3>
+    <p>Rattle is a programming language that Anthropic released in December 2026 as a research preview. It looks like Rust, and it lets a computer prove that a program keeps the promises written into it.</p>
+    <h3>Is Rattle free?</h3>
+    <p>Yes. The code is open on GitHub under the Apache 2.0 license, with some exceptions noted in specific folders.</p>
+    <h3>Can my business use Rattle today?</h3>
+    <p>No. Anthropic says it is not security audited, has known gaps, and should not be used for production. It also only runs on Linux with standard Intel or AMD processors.</p>
+    <h3>Does Rattle replace testing?</h3>
+    <p>Not for everyday business software. A proof only covers what its promise says, and Anthropic lists known gaps. For now, reviews and automated tests are still how most software is checked.</p>
+    <h3>Does Rattle make AI-written code safe?</h3>
+    <p>Not by itself. It is a tool for proving code correct when someone writes the promises and the proofs. Most AI-written code today is not written in Rattle, so normal reviews and tests still matter.</p>
+
+    <h2>Having software built with AI?</h2>
+    <p>If someone is building software for your business with AI help, or you are thinking about it, I am happy to talk through how the work should be checked. We start with a free scoping call.</p>
+
+    <div style="margin:36px 0 8px">
+      <a href="/#contact" class="btn-primary" style="display:inline-flex; align-items:center; gap:10px; font-size:16px; font-weight:600; padding:15px 28px; border-radius:999px">Book a free call <span>&#8594;</span></a>
+    </div>
+
+    <p style="font-size:14px; color:#8d949e; margin-top:36px">Sources: <a href="https://github.com/anthropics/rattle" target="_blank" rel="noopener">Rattle on GitHub (Anthropic)</a>; <a href="https://techstartups.com/2026/12/18/anthropic-releases-rattle-a-new-programming-language-designed-to-mathematically-prove-ai-written-code-is-correct/" target="_blank" rel="noopener">Tech Startups, December 18, 2026</a>.</p>
+  </div>
+</article>
+
+
+<footer style="background:#ffffff; border-top:1px solid #e5e8ec; padding:28px 24px; margin-top:40px">
+  <div style="max-width:1000px; margin:0 auto; display:flex; flex-wrap:wrap; gap:10px; align-items:center; justify-content:space-between; font-size:14px; color:#8d949e">
+    <span>&copy; 2026 Jeel Kakadiya. All rights reserved.</span>
+    <span style="font-family:'IBM Plex Mono',monospace; font-size:12px; letter-spacing:0.1em; text-transform:uppercase">Freelance developer · Phoenix, AZ</span>
+  </div>
+</footer>
+</div>
+</body>
+</html>
