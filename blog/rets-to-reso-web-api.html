@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<title>RETS to RESO Web API: Is Your MLS Feed at Risk? · Jeel Kakadiya</title>
+<meta name="description" content="Your listing data may still run on RETS, which RESO no longer supports. What the move to the RESO Web API means and what to ask your vendor.">
+<link rel="canonical" href="https://www.jeelkakadiya.com/blog/rets-to-reso-web-api">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-5BG9Y5WFEK"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-5BG9Y5WFEK');
+</script>
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Jeel Kakadiya">
+<meta property="og:title" content="RETS to RESO Web API: Is Your MLS Feed at Risk?">
+<meta property="og:description" content="Your listing data may still run on RETS, which RESO no longer supports. What the move to the RESO Web API means and what to ask your vendor.">
+<meta property="og:url" content="https://www.jeelkakadiya.com/blog/rets-to-reso-web-api">
+<meta property="og:image" content="https://www.jeelkakadiya.com/assets/og-image-v4.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="RETS to RESO Web API: Is Your MLS Feed at Risk?">
+<meta name="twitter:description" content="RETS is the old pipe that sends MLS listings to websites, and RESO no longer supports it. What changes, and four questions to ask your vendor.">
+<meta name="twitter:image" content="https://www.jeelkakadiya.com/assets/og-image-v4.png">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "RETS to RESO Web API: Is Your MLS Feed at Risk?",
+  "description": "Your listing data may still run on RETS, which RESO no longer supports. What the move to the RESO Web API means and what to ask your vendor.",
+  "image": "https://www.jeelkakadiya.com/assets/og-image-v4.png",
+  "datePublished": "2026-12-20",
+  "dateModified": "2026-12-20",
+  "author": { "@type": "Person", "name": "Jeel Kakadiya", "url": "https://www.jeelkakadiya.com/" },
+  "publisher": { "@type": "Person", "name": "Jeel Kakadiya" },
+  "about": { "@type": "Thing", "name": "RETS to RESO Web API transition" },
+  "mainEntityOfPage": "https://www.jeelkakadiya.com/blog/rets-to-reso-web-api"
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; font-family: Poppins, system-ui, sans-serif; background: #ffffff; color: #101720; -webkit-font-smoothing: antialiased; }
+  a { color: #0e7c6f; text-decoration: none; }
+  img { max-width: 100%; }
+  h1, h2, h3 { font-family: 'Poppins', system-ui, sans-serif; }
+  .nav-link { color: #3f4855; transition: color .2s ease; }
+  .nav-link:hover { color: #0e7c6f; }
+  .prose { max-width: 720px; margin: 0 auto; padding: 0 24px; }
+  .prose p { font-size: 18px; line-height: 1.78; color: #374151; margin: 0 0 22px; }
+  .prose h2 { font-size: clamp(23px,3vw,29px); font-weight: 600; letter-spacing: -0.02em; color: #101720; margin: 46px 0 14px; }
+  .prose h3 { font-size: 20px; font-weight: 600; color: #101720; margin: 30px 0 8px; }
+  .prose ul { margin: 0 0 22px; padding: 0; list-style: none; }
+  .prose li { font-size: 18px; line-height: 1.7; color: #374151; margin: 0 0 12px; position: relative; padding-left: 22px; }
+  .prose li::before { content: ""; position: absolute; left: 2px; top: 11px; width: 7px; height: 7px; border-radius: 50%; background: #0e7c6f; }
+  .prose strong { color: #101720; font-weight: 600; }
+  .prose blockquote { margin: 28px 0; padding: 4px 0 4px 22px; border-left: 3px solid #0e7c6f; color: #1a2230; font-size: 20px; font-weight: 500; line-height: 1.55; }
+  .btn-primary { background:#0f1720; color:#ffffff; transition: background .2s ease, transform .2s ease; }
+  .btn-primary:hover { background:#0e7c6f; transform: translateX(2px); }
+
+  /* visuals */
+  .viz { margin: 30px 0; border: 1px solid #e7e9ec; border-radius: 16px; padding: 24px 22px; background: #fafbfc; }
+  .viz-label { font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #8d949e; margin-bottom: 18px; }
+  .viz-note { font-size: 15px; line-height: 1.6; color: #5c6470; margin: 16px 0 0; }
+  .check { list-style: none; margin: 0; padding: 0; }
+  .check li { position: relative; padding-left: 34px; font-size: 16px; line-height: 1.5; color: #39414d; margin: 0 0 16px; }
+  .check li:last-child { margin-bottom: 0; }
+  .check li::before { content: ""; position: absolute; left: 0; top: -1px; width: 22px; height: 22px; border-radius: 6px; background: #e9f6f3; }
+  .check li::after { content: ""; position: absolute; left: 7px; top: 3px; width: 6px; height: 11px; border: solid #0e7c6f; border-width: 0 2.5px 2.5px 0; transform: rotate(42deg); }
+  .check li strong { color: #101720; font-weight: 600; }
+  .cmp-scroll { overflow-x: auto; margin: 6px 0 4px; -webkit-overflow-scrolling: touch; }
+  table.cmp { width: 100%; min-width: 560px; border-collapse: collapse; font-size: 15px; }
+  table.cmp th, table.cmp td { text-align: left; padding: 13px 14px; border-bottom: 1px solid #eceef1; vertical-align: top; line-height: 1.5; }
+  table.cmp thead th { font-family: 'IBM Plex Mono', monospace; font-size: 11px; text-transform: uppercase; letter-spacing: 0.07em; color: #8d949e; font-weight: 500; }
+  table.cmp td:first-child, table.cmp th:first-child { font-weight: 600; color: #101720; width: 22%; }
+  table.cmp td { color: #4a5360; }
+  .picks { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 26px 0; }
+  .pick { border: 1px solid #e7e9ec; border-radius: 16px; padding: 22px 22px 8px; background: #ffffff; }
+  .pick.good { border-color: rgba(14,124,111,0.3); background: #f4fbf9; }
+  .pick.bad { border-color: rgba(200,74,62,0.28); background: #fdf5f4; }
+  .pick-h { font-weight: 700; font-size: 17px; letter-spacing: -0.01em; color: #101720; margin-bottom: 12px; }
+  .pick.good .pick-h { color: #0b675c; }
+  .pick.bad .pick-h { color: #b24134; }
+  .pick ul { margin: 0; padding: 0; list-style: none; }
+  .pick li { position: relative; padding-left: 20px; font-size: 15px; line-height: 1.55; color: #44505c; margin: 0 0 12px; }
+  .pick li::before { content: ""; position: absolute; left: 0; top: 8px; width: 6px; height: 6px; border-radius: 50%; background: #7a8699; }
+  .pick.good li::before { background: #0e7c6f; }
+  .pick.bad li::before { background: #cf6054; }
+
+  @media (min-width: 900px) { .viz, .picks { margin-left: -64px; margin-right: -64px; } }
+  @media (max-width: 640px) { .picks { grid-template-columns: 1fr; } }
+  @media (max-width: 700px) { .nav-links-desktop { display:none; } }
+</style>
+</head>
+<body>
+<div style="width:100%; overflow-x:hidden">
+
+<nav style="position:sticky; top:0; z-index:50; background:rgba(255,255,255,0.92); backdrop-filter:blur(10px); border-bottom:1px solid #ececec">
+  <div style="max-width:1000px; margin:0 auto; padding:0 24px; height:62px; display:flex; align-items:center; justify-content:space-between">
+    <a href="/" style="font-size:22px; font-weight:700; letter-spacing:-0.02em; color:#101720; display:flex; align-items:baseline; gap:6px">Jeel K<span style="width:7px; height:7px; border-radius:50%; background:#0e7c6f; display:inline-block"></span></a>
+    <div class="nav-links-desktop" style="display:flex; align-items:center; gap:34px; font-size:15px">
+      <a href="/#projects" class="nav-link">Projects</a>
+      <a href="/#services" class="nav-link">Services</a>
+      <a href="/blog" class="nav-link">Blog</a>
+      <a href="/#contact" class="nav-link">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<article style="padding:64px 0 40px">
+  <div class="prose">
+    <a href="/blog" style="font-family:'IBM Plex Mono',monospace; font-size:12px; letter-spacing:0.14em; text-transform:uppercase; color:#0e7c6f">&larr; Blog</a>
+    <h1 style="font-size:clamp(32px,5vw,48px); line-height:1.1; font-weight:700; letter-spacing:-0.03em; margin:18px 0 0; color:#101720">RETS to RESO Web API: Is Your MLS Feed at Risk?</h1>
+    <div style="display:flex; flex-wrap:wrap; gap:8px 16px; align-items:center; margin-top:18px; font-size:14px; color:#8d949e; font-family:'IBM Plex Mono',monospace">
+      <span>Dec 20, 2026</span><span>·</span><span>9 min read</span><span>·</span><span>Jeel Kakadiya</span>
+    </div>
+  </div>
+
+  <div class="prose" style="margin-top:40px">
+    <p><strong>Short answer:</strong> RETS is the old way listing data travels from an MLS to brokerage websites and apps. RESO, the group that writes the data standards for real estate, calls RETS deprecated and no longer supports it. The replacement is called the RESO Web API. If your listings still come through a RETS feed, ask your vendor or your MLS now whether a cutoff is planned, and what must be rebuilt before it happens.</p>
+    <p>This post is for brokerage owners, real estate teams and anyone whose website or app shows MLS listings. You do not need to understand the technology. You only need to know what to ask.</p>
+
+    <h2>Key takeaways</h2>
+    <ul>
+      <li>RETS is an older data standard. RESO says it is deprecated and no longer supported, and has moved its work to the RESO Web API.</li>
+      <li>Every MLS sets its own switch dates. RESO only publishes a sample plan, not a real cutoff date.</li>
+      <li>Some MLSs are beginning to retire RETS and offer data only through APIs.</li>
+      <li>The switch is more than a new password. Licenses, field names and testing change too.</li>
+      <li>The safest plan is to test the new feed while the old one still runs.</li>
+    </ul>
+
+    <h2>What is RETS, and why does it matter to my business?</h2>
+    <p>First, two quick terms. An <strong>MLS</strong> is the shared database of homes for sale that local agents and brokers use. A <strong>feed</strong> is the connection that copies those listings into your own tools.</p>
+    <p>RETS stands for Real Estate Transaction Standard. For many years it was the usual way an MLS handed listing data to brokers, websites and apps. Think of it as a water pipe. Your website, your CRM and your search tools all drink from it.</p>
+    <p>RESO's FAQ calls RETS a "deprecated, unsupported data transport protocol" created over 20 years ago (<a href="https://www.reso.org/knowledge-base/reso-web-api-faq/" target="_blank" rel="noopener">RESO Web API FAQ</a>). Deprecated means people are told to stop using it. Unsupported means nobody is improving it anymore.</p>
+    <p>For you, that creates one clear risk. If your MLS turns the old pipe off before your tools move to the new one, they stop getting new listings, price changes and sold status. And the feed rarely powers only one thing.</p>
+
+    <div class="viz">
+      <div class="viz-label">One feed, many places it shows up</div>
+      <div style="background:#101720; border-radius:12px; padding:14px 18px; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:6px 16px">
+        <span style="font-size:16px; font-weight:600; color:#ffffff">Your MLS listing feed</span>
+        <span style="font-family:'IBM Plex Mono',monospace; font-size:12px; letter-spacing:0.04em; color:#c9ced6">RETS today, or the RESO Web API</span>
+      </div>
+      <div style="text-align:center; color:#9aa3ae; font-size:18px; line-height:1; margin:8px 0">&darr;</div>
+      <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(130px, 1fr)); gap:12px">
+        <div style="background:#ffffff; border:1px solid #e7e9ec; border-top:3px solid #0e7c6f; border-radius:12px; padding:14px 14px 16px"><div style="font-size:15px; font-weight:600; color:#101720">Your website</div><div style="font-size:13px; line-height:1.5; color:#5c6470; margin-top:6px">New listings, price changes, sold status</div></div>
+        <div style="background:#ffffff; border:1px solid #e7e9ec; border-top:3px solid #0e7c6f; border-radius:12px; padding:14px 14px 16px"><div style="font-size:15px; font-weight:600; color:#101720">Your CRM</div><div style="font-size:13px; line-height:1.5; color:#5c6470; margin-top:6px">Listing details saved with each client</div></div>
+        <div style="background:#ffffff; border:1px solid #e7e9ec; border-top:3px solid #0e7c6f; border-radius:12px; padding:14px 14px 16px"><div style="font-size:15px; font-weight:600; color:#101720">Email alerts</div><div style="font-size:13px; line-height:1.5; color:#5c6470; margin-top:6px">New matches sent to buyers</div></div>
+        <div style="background:#ffffff; border:1px solid #e7e9ec; border-top:3px solid #0e7c6f; border-radius:12px; padding:14px 14px 16px"><div style="font-size:15px; font-weight:600; color:#101720">Reports</div><div style="font-size:13px; line-height:1.5; color:#5c6470; margin-top:6px">Counts and numbers for your team</div></div>
+      </div>
+      <div style="font-size:15px; line-height:1.6; color:#5c6470; margin:16px 0 0">If the feed stops or changes, every box needs a check, not only the website.</div>
+    </div>
+
+    <h2>What is the RESO Web API?</h2>
+    <p>The RESO Web API is the new pipe. An API is a standard way for two computer systems to talk. RESO's own comparison is the panel of ports on the back of a TV: a set of standard plugs that lets other devices connect.</p>
+    <p>RESO says the Web API is built on OData, a common web standard used across many industries, and can send data as JSON, a simple text format that both people and computers can read (<a href="https://www.reso.org/reso-web-api/" target="_blank" rel="noopener">RESO Web API</a>). You do not need to remember those names. What matters is that the Web API uses the same kind of technology most modern software already speaks.</p>
+    <p>Two differences matter to owners:</p>
+    <ul>
+      <li><strong>Field names are standard.</strong> A field is one piece of a listing, like the price or the number of bedrooms. With RETS, field names often apply to only one MLS. Spark, an API service from the MLS software company FBS, says this directly (<a href="https://www.sparkplatform.com/docs/overview/api_vs_rets" target="_blank" rel="noopener">Spark Platform: API vs RETS</a>). It is like two stores that sell the same shirt but label it "top" in one and "tee" in the other. A person sees the same shirt. A computer does not. MLSs certify their Web API against RESO's Data Dictionary, a shared list of field names, and RESO says companies that switch see "much higher standardization of data".</li>
+      <li><strong>Live questions instead of big downloads.</strong> With RETS, you copy all the listings into your own database first. Spark says the APIs can also answer live questions, so a page can ask for exactly what it needs, at the moment it needs it. Keeping your own copy is still an option.</li>
+    </ul>
+
+    <h2>Is my MLS shutting off RETS?</h2>
+    <p>I cannot tell you that, and neither can any general article. Each MLS sets its own dates. RESO's transition guide gives MLSs a sample plan that ends with the old feed cut off in month seven. The plan uses placeholder names, not a real MLS or a real date (<a href="https://www.reso.org/api-guide/" target="_blank" rel="noopener">RESO transition guide</a>).</p>
+
+    <div class="viz">
+      <div class="viz-label">A sample switch, from RESO's guide for MLSs</div>
+      <div role="img" aria-label="RESO's sample seven-month plan for moving customers off RETS: month 1 weekly notices start, month 2 targeted emails and phone calls, months 3 to 6 firmer warnings, month 7 the old RETS feed is cut off" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(120px, 1fr)); gap:18px 14px">
+        <div>
+          <div style="font-family:'IBM Plex Mono',monospace; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; color:#8d949e">Month 1</div>
+          <div style="display:flex; align-items:center; height:16px; margin:10px 0 12px"><span style="flex-shrink:0; width:14px; height:14px; border-radius:50%; background:#7fb8ae"></span><span style="flex:1; height:4px; background:#d5d9df; border-radius:2px; margin-left:6px"></span></div>
+          <div style="font-size:15px; font-weight:600; color:#101720">Notices start</div>
+          <div style="font-size:13px; line-height:1.5; color:#5c6470; margin-top:4px">Weekly emails with the key dates</div>
+        </div>
+        <div>
+          <div style="font-family:'IBM Plex Mono',monospace; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; color:#8d949e">Month 2</div>
+          <div style="display:flex; align-items:center; height:16px; margin:10px 0 12px"><span style="flex-shrink:0; width:14px; height:14px; border-radius:50%; background:#3f9a8e"></span><span style="flex:1; height:4px; background:#d5d9df; border-radius:2px; margin-left:6px"></span></div>
+          <div style="font-size:15px; font-weight:600; color:#101720">Calls begin</div>
+          <div style="font-size:13px; line-height:1.5; color:#5c6470; margin-top:4px">Targeted emails and phone calls</div>
+        </div>
+        <div>
+          <div style="font-family:'IBM Plex Mono',monospace; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; color:#8d949e">Months 3 to 6</div>
+          <div style="display:flex; align-items:center; height:16px; margin:10px 0 12px"><span style="flex:1; height:12px; background:#0e7c6f; border-radius:6px"></span><span style="flex-shrink:0; width:16px; height:4px; background:#ecc5c0; border-radius:2px; margin-left:6px"></span></div>
+          <div style="font-size:15px; font-weight:600; color:#101720">Firmer warnings</div>
+          <div style="font-size:13px; line-height:1.5; color:#5c6470; margin-top:4px">Messages say the deadline is close</div>
+        </div>
+        <div>
+          <div style="font-family:'IBM Plex Mono',monospace; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; color:#b24134">Month 7</div>
+          <div style="display:flex; align-items:center; height:16px; margin:10px 0 12px"><span style="flex-shrink:0; width:16px; height:16px; border-radius:50%; background:#cf6054; color:#ffffff; font-size:11px; font-weight:700; line-height:16px; text-align:center">&times;</span></div>
+          <div style="font-size:15px; font-weight:600; color:#b24134">Old feed cut off</div>
+          <div style="font-size:13px; line-height:1.5; color:#5c6470; margin-top:4px">RETS access is switched off</div>
+        </div>
+      </div>
+      <div style="font-size:15px; line-height:1.6; color:#5c6470; margin:16px 0 0">This is a sample, not a real schedule. Your MLS sets its own dates. RESO says many MLSs finish most of the move in six to nine months, and it suggests MLSs give a short grace period, such as 7, 14 or 30 days, to anyone whose feed gets cut off.</div>
+    </div>
+
+    <p>The direction is clear, though. RESO's guide tells MLSs to explain to their customers that "the industry is moving past RETS, and Web API is the consensus modernization". Spark's docs say some MLSs are beginning to retire RETS and offer data only through APIs.</p>
+    <p>RESO's Web API page adds one more fact. The National Association of REALTORS requires MLSs owned by REALTOR associations to offer production-level access to their data through the Web API. Production-level means real, live access, not only a test version. That rule is about offering the new pipe. It does not, by itself, turn the old one off.</p>
+    <p>RESO's guide also tells MLSs they can stop giving out new RETS logins months before the switch begins. So if you are building a new website or app today, ask for Web API access, not RETS.</p>
+    <p>The honest answer is: it depends on your MLS, and your MLS is the only reliable source. Look for emails from them that mention "Web API" or "RETS." If you find one, treat it as a deadline.</p>
+
+    <h2>What actually changes when a feed moves?</h2>
+    <p>It is easy to think of the switch as just a new password. RESO's guide shows it is more than that. It lists the topics MLS customers work through with their vendor:</p>
+
+    <div class="viz">
+      <div class="viz-label">What changes when your feed moves</div>
+      <div style="display:grid; gap:10px">
+        <div style="display:flex; gap:14px; align-items:flex-start; background:#ffffff; border:1px solid #e7e9ec; border-radius:12px; padding:14px 16px"><span style="flex-shrink:0; width:32px; height:32px; border-radius:50%; background:#e9f6f3; color:#0b675c; font-weight:700; font-size:15px; display:flex; align-items:center; justify-content:center">1</span><div><div style="font-size:16px; font-weight:600; color:#101720">Usage rules</div><div style="font-size:14px; line-height:1.55; color:#5c6470; margin-top:3px">Review what you are allowed to show, and how.</div></div></div>
+        <div style="display:flex; gap:14px; align-items:flex-start; background:#ffffff; border:1px solid #e7e9ec; border-radius:12px; padding:14px 16px"><span style="flex-shrink:0; width:32px; height:32px; border-radius:50%; background:#e9f6f3; color:#0b675c; font-weight:700; font-size:15px; display:flex; align-items:center; justify-content:center">2</span><div><div style="font-size:16px; font-weight:600; color:#101720">License and billing</div><div style="font-size:14px; line-height:1.55; color:#5c6470; margin-top:3px">Sign the MLS's data license, and confirm who bills you: the MLS, the vendor, or both.</div></div></div>
+        <div style="display:flex; gap:14px; align-items:flex-start; background:#ffffff; border:1px solid #e7e9ec; border-radius:12px; padding:14px 16px"><span style="flex-shrink:0; width:32px; height:32px; border-radius:50%; background:#e9f6f3; color:#0b675c; font-weight:700; font-size:15px; display:flex; align-items:center; justify-content:center">3</span><div><div style="font-size:16px; font-weight:600; color:#101720">New access keys</div><div style="font-size:14px; line-height:1.55; color:#5c6470; margin-top:3px">Keys or tokens, which work like digital passes, replace the old RETS login.</div></div></div>
+        <div style="display:flex; gap:14px; align-items:flex-start; background:#f4fbf9; border:1px solid rgba(14,124,111,0.3); border-radius:12px; padding:14px 16px"><span style="flex-shrink:0; width:32px; height:32px; border-radius:50%; background:#0e7c6f; color:#ffffff; font-weight:700; font-size:15px; display:flex; align-items:center; justify-content:center">4</span><div><div style="display:flex; flex-wrap:wrap; align-items:center; gap:6px 10px"><span style="font-size:16px; font-weight:600; color:#101720">Field mapping</span><span style="font-size:11px; font-weight:700; letter-spacing:0.05em; color:#0b675c; background:#ffffff; border:1px solid #b9dcd5; border-radius:999px; padding:3px 10px">CHECK EVERY TOOL</span></div><div style="font-size:14px; line-height:1.55; color:#5c6470; margin-top:3px">Match the MLS's own field names to what your website, CRM and reports expect.</div></div></div>
+        <div style="display:flex; gap:14px; align-items:flex-start; background:#ffffff; border:1px solid #e7e9ec; border-radius:12px; padding:14px 16px"><span style="flex-shrink:0; width:32px; height:32px; border-radius:50%; background:#e9f6f3; color:#0b675c; font-weight:700; font-size:15px; display:flex; align-items:center; justify-content:center">5</span><div><div style="font-size:16px; font-weight:600; color:#101720">Testing</div><div style="font-size:14px; line-height:1.55; color:#5c6470; margin-top:3px">Try the new feed early, while RETS keeps running, then switch over.</div></div></div>
+      </div>
+    </div>
+
+    <p>Field mapping is where hidden work tends to sit. RESO's guide says it is critical that MLS staff and the vendor are on the same page about the complete data set before customers move. If your site, your CRM and your reports each read listing fields in their own way, each one needs checking. It is the same problem I wrote about in <a href="/blog/hidden-cost-of-moving-data-by-hand">the hidden cost of moving data by hand</a>, only with a deadline.</p>
+
+    <h2>How do I check whether my website depends on RETS?</h2>
+    <p>You do not need to read any code. Ask whoever built or hosts your site, or your IDX vendor, four questions:</p>
+    <ul>
+      <li>Which MLS feeds do we use today?</li>
+      <li>Does any of them still run on RETS?</li>
+      <li>Has any MLS told us about a cutoff or a move to the Web API?</li>
+      <li>Who handles the new license and the testing?</li>
+    </ul>
+    <p>If the answer is "I'm not sure," that is your finding. Write the answers down and keep them in one place.</p>
+
+    <h2>What should I do first?</h2>
+    <ul>
+      <li><strong>Find your feeds.</strong> List every MLS you pull listings from, and every tool that uses each one: website, CRM, reports, email alerts.</li>
+      <li><strong>Ask your vendor in writing.</strong> Request the status of each feed and any dates your MLS has announced.</li>
+      <li><strong>Start the license paperwork early.</strong> It is paperwork, not coding, and it can still take time.</li>
+      <li><strong>Test side by side.</strong> RESO's guide says customers should try the new feed early while RETS keeps running.</li>
+      <li><strong>Check the whole chain.</strong> After the switch, confirm that prices, status changes and photos still update everywhere they show.</li>
+    </ul>
+    <p>If you want a deeper look at why listing data is messy even when it works, my earlier post <a href="/blog/what-founders-should-know-about-mls-data">what proptech founders should know about MLS data</a> covers it.</p>
+
+    <h2>Can a custom build help?</h2>
+    <p>Sometimes. If your listings flow into a website, a CRM and reports, one clean layer between the MLS and everything else means a future feed change gets fixed in one place, not four. That is the idea behind my <a href="/mls-data-handling">MLS data handling</a> work: I connect to RESO Web API and RETS feeds, clean up the fields, and keep everything in sync. For example, I built lokellist, a real estate search platform with live MLS listings, from start to finish.</p>
+    <p>That is not the right answer for everyone. A small team with one MLS and a vendor who already handles the move may need nothing from me. The first step is the same either way: find out where you stand.</p>
+
+    <h2>FAQ</h2>
+    <h3>Is RETS officially dead?</h3>
+    <p>RESO says it has deprecated RETS and no longer supports it. That does not mean every MLS has turned it off. Each MLS sets its own timeline.</p>
+    <h3>Is the RESO Web API the same as an IDX feed?</h3>
+    <p>No. IDX is about showing MLS listings on your website, under your MLS's rules. The Web API is one way the data gets delivered. RESO's guide counts IDX vendors among the customers that may still use RETS feeds, so your IDX vendor may use either one behind the scenes.</p>
+    <h3>Will my website break?</h3>
+    <p>Only if it depends on a RETS feed that gets switched off before it is moved. That is why checking early is easy and checking late is stressful.</p>
+    <h3>Do I have to hire a developer?</h3>
+    <p>Not always. Your IDX vendor may handle the move for you. Get help if you have custom tools, a CRM or reports that read listing data in their own way.</p>
+    <h3>Who do I ask about dates?</h3>
+    <p>Your MLS. RESO's guide has each MLS choose its own timeframe and final date, and the months in its guide are only a sample. RESO also says that data access, including the new login keys, comes through your local MLS, not through RESO.</p>
+
+    <h2>Not sure where your listing data comes from?</h2>
+    <p>If you do not know which of your tools depend on your MLS feed, I can help you map it. We start with a free scoping call and go through where your listing data comes from and what needs to change.</p>
+
+    <div style="margin:36px 0 8px">
+      <a href="/#contact" class="btn-primary" style="display:inline-flex; align-items:center; gap:10px; font-size:16px; font-weight:600; padding:15px 28px; border-radius:999px">Book a free call <span>&#8594;</span></a>
+    </div>
+
+    <p style="font-size:14px; color:#8d949e; margin-top:36px">Sources: <a href="https://www.reso.org/api-guide/" target="_blank" rel="noopener">RESO, Web API transition guide</a>; <a href="https://www.reso.org/reso-web-api/" target="_blank" rel="noopener">RESO, RESO Web API</a>; <a href="https://www.reso.org/knowledge-base/reso-web-api-faq/" target="_blank" rel="noopener">RESO, Web API FAQ</a>; <a href="https://www.sparkplatform.com/docs/overview/api_vs_rets" target="_blank" rel="noopener">Spark Platform, API vs RETS</a>.</p>
+  </div>
+</article>
+
+
+<footer style="background:#ffffff; border-top:1px solid #e5e8ec; padding:28px 24px; margin-top:40px">
+  <div style="max-width:1000px; margin:0 auto; display:flex; flex-wrap:wrap; gap:10px; align-items:center; justify-content:space-between; font-size:14px; color:#8d949e">
+    <span>&copy; 2026 Jeel Kakadiya. All rights reserved.</span>
+    <span style="font-family:'IBM Plex Mono',monospace; font-size:12px; letter-spacing:0.1em; text-transform:uppercase">Freelance developer · Phoenix, AZ</span>
+  </div>
+</footer>
+</div>
+</body>
+</html>
