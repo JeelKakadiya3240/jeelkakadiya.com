@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<title>Connect AI to Your CRM: What to Check First · Jeel Kakadiya</title>
+<meta name="description" content="Before you connect AI to your CRM, check what it can read, change and send, who approves each action, and how to switch it off.">
+<link rel="canonical" href="https://www.jeelkakadiya.com/blog/connect-ai-to-crm-small-business">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-5BG9Y5WFEK"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-5BG9Y5WFEK');
+</script>
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Jeel Kakadiya">
+<meta property="og:title" content="Connect AI to Your CRM: What to Check First">
+<meta property="og:description" content="Before you connect AI to your CRM, check what it can read, change and send, who approves each action, and how to switch it off.">
+<meta property="og:url" content="https://www.jeelkakadiya.com/blog/connect-ai-to-crm-small-business">
+<meta property="og:image" content="https://www.jeelkakadiya.com/assets/og-image-v4.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Connect AI to Your CRM: What to Check First">
+<meta name="twitter:description" content="Meta and Google just made it easy to connect AI to the tools that hold your customer data. What it can read and change, who approves, and how to switch it off.">
+<meta name="twitter:image" content="https://www.jeelkakadiya.com/assets/og-image-v4.png">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Connect AI to Your CRM: What to Check First",
+  "description": "Before you connect AI to your CRM, check what it can read, change and send, who approves each action, and how to switch it off.",
+  "image": "https://www.jeelkakadiya.com/assets/og-image-v4.png",
+  "datePublished": "2026-12-21",
+  "dateModified": "2026-12-21",
+  "author": { "@type": "Person", "name": "Jeel Kakadiya", "url": "https://www.jeelkakadiya.com/" },
+  "publisher": { "@type": "Person", "name": "Jeel Kakadiya" },
+  "about": { "@type": "Thing", "name": "Connecting AI assistants to a small business CRM" },
+  "mainEntityOfPage": "https://www.jeelkakadiya.com/blog/connect-ai-to-crm-small-business"
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; font-family: Poppins, system-ui, sans-serif; background: #ffffff; color: #101720; -webkit-font-smoothing: antialiased; }
+  a { color: #0e7c6f; text-decoration: none; }
+  img { max-width: 100%; }
+  h1, h2, h3 { font-family: 'Poppins', system-ui, sans-serif; }
+  .nav-link { color: #3f4855; transition: color .2s ease; }
+  .nav-link:hover { color: #0e7c6f; }
+  .prose { max-width: 720px; margin: 0 auto; padding: 0 24px; }
+  .prose p { font-size: 18px; line-height: 1.78; color: #374151; margin: 0 0 22px; }
+  .prose h2 { font-size: clamp(23px,3vw,29px); font-weight: 600; letter-spacing: -0.02em; color: #101720; margin: 46px 0 14px; }
+  .prose h3 { font-size: 20px; font-weight: 600; color: #101720; margin: 30px 0 8px; }
+  .prose ul { margin: 0 0 22px; padding: 0; list-style: none; }
+  .prose li { font-size: 18px; line-height: 1.7; color: #374151; margin: 0 0 12px; position: relative; padding-left: 22px; }
+  .prose li::before { content: ""; position: absolute; left: 2px; top: 11px; width: 7px; height: 7px; border-radius: 50%; background: #0e7c6f; }
+  .prose strong { color: #101720; font-weight: 600; }
+  .prose blockquote { margin: 28px 0; padding: 4px 0 4px 22px; border-left: 3px solid #0e7c6f; color: #1a2230; font-size: 20px; font-weight: 500; line-height: 1.55; }
+  .btn-primary { background:#0f1720; color:#ffffff; transition: background .2s ease, transform .2s ease; }
+  .btn-primary:hover { background:#0e7c6f; transform: translateX(2px); }
+
+  /* visuals */
+  .viz { margin: 30px 0; border: 1px solid #e7e9ec; border-radius: 16px; padding: 24px 22px; background: #fafbfc; }
+  .viz-label { font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #8d949e; margin-bottom: 18px; }
+  .viz-note { font-size: 15px; line-height: 1.6; color: #5c6470; margin: 16px 0 0; }
+  .check { list-style: none; margin: 0; padding: 0; }
+  .check li { position: relative; padding-left: 34px; font-size: 16px; line-height: 1.5; color: #39414d; margin: 0 0 16px; }
+  .check li:last-child { margin-bottom: 0; }
+  .check li::before { content: ""; position: absolute; left: 0; top: -1px; width: 22px; height: 22px; border-radius: 6px; background: #e9f6f3; }
+  .check li::after { content: ""; position: absolute; left: 7px; top: 3px; width: 6px; height: 11px; border: solid #0e7c6f; border-width: 0 2.5px 2.5px 0; transform: rotate(42deg); }
+  .check li strong { color: #101720; font-weight: 600; }
+  .cmp-scroll { overflow-x: auto; margin: 6px 0 4px; -webkit-overflow-scrolling: touch; }
+  table.cmp { width: 100%; min-width: 560px; border-collapse: collapse; font-size: 15px; }
+  table.cmp th, table.cmp td { text-align: left; padding: 13px 14px; border-bottom: 1px solid #eceef1; vertical-align: top; line-height: 1.5; }
+  table.cmp thead th { font-family: 'IBM Plex Mono', monospace; font-size: 11px; text-transform: uppercase; letter-spacing: 0.07em; color: #8d949e; font-weight: 500; }
+  table.cmp td:first-child, table.cmp th:first-child { font-weight: 600; color: #101720; width: 22%; }
+  table.cmp td { color: #4a5360; }
+  .picks { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 26px 0; }
+  .pick { border: 1px solid #e7e9ec; border-radius: 16px; padding: 22px 22px 8px; background: #ffffff; }
+  .pick.good { border-color: rgba(14,124,111,0.3); background: #f4fbf9; }
+  .pick.bad { border-color: rgba(200,74,62,0.28); background: #fdf5f4; }
+  .pick-h { font-weight: 700; font-size: 17px; letter-spacing: -0.01em; color: #101720; margin-bottom: 12px; }
+  .pick.good .pick-h { color: #0b675c; }
+  .pick.bad .pick-h { color: #b24134; }
+  .pick ul { margin: 0; padding: 0; list-style: none; }
+  .pick li { position: relative; padding-left: 20px; font-size: 15px; line-height: 1.55; color: #44505c; margin: 0 0 12px; }
+  .pick li::before { content: ""; position: absolute; left: 0; top: 8px; width: 6px; height: 6px; border-radius: 50%; background: #7a8699; }
+  .pick.good li::before { background: #0e7c6f; }
+  .pick.bad li::before { background: #cf6054; }
+
+  @media (min-width: 900px) { .viz, .picks { margin-left: -64px; margin-right: -64px; } }
+  @media (max-width: 640px) { .picks { grid-template-columns: 1fr; } }
+  @media (max-width: 700px) { .nav-links-desktop { display:none; } }
+</style>
+</head>
+<body>
+<div style="width:100%; overflow-x:hidden">
+
+<nav style="position:sticky; top:0; z-index:50; background:rgba(255,255,255,0.92); backdrop-filter:blur(10px); border-bottom:1px solid #ececec">
+  <div style="max-width:1000px; margin:0 auto; padding:0 24px; height:62px; display:flex; align-items:center; justify-content:space-between">
+    <a href="/" style="font-size:22px; font-weight:700; letter-spacing:-0.02em; color:#101720; display:flex; align-items:baseline; gap:6px">Jeel K<span style="width:7px; height:7px; border-radius:50%; background:#0e7c6f; display:inline-block"></span></a>
+    <div class="nav-links-desktop" style="display:flex; align-items:center; gap:34px; font-size:15px">
+      <a href="/#projects" class="nav-link">Projects</a>
+      <a href="/#services" class="nav-link">Services</a>
+      <a href="/blog" class="nav-link">Blog</a>
+      <a href="/#contact" class="nav-link">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<article style="padding:64px 0 40px">
+  <div class="prose">
+    <a href="/blog" style="font-family:'IBM Plex Mono',monospace; font-size:12px; letter-spacing:0.14em; text-transform:uppercase; color:#0e7c6f">&larr; Blog</a>
+    <h1 style="font-size:clamp(32px,5vw,48px); line-height:1.1; font-weight:700; letter-spacing:-0.03em; margin:18px 0 0; color:#101720">Connect AI to Your CRM: What to Check First</h1>
+    <div style="display:flex; flex-wrap:wrap; gap:8px 16px; align-items:center; margin-top:18px; font-size:14px; color:#8d949e; font-family:'IBM Plex Mono',monospace">
+      <span>Dec 21, 2026</span><span>·</span><span>9 min read</span><span>·</span><span>Jeel Kakadiya</span>
+    </div>
+  </div>
+
+  <div class="prose" style="margin-top:40px">
+    <p><strong>Short answer:</strong> Before you connect AI to your CRM, check four things: what it can read, what it can change, what needs a person&#39;s yes, and how you switch it off. A CRM is the software where you keep your customers, deals and follow-ups. Start with the least access that does one useful job. Add more only after you have watched it work.</p>
+
+    <h2>Key takeaways</h2>
+    <ul>
+      <li>This month, Meta and Google both announced ways for an AI assistant to work inside the tools where your customer data lives.</li>
+      <li>"Connected" can mean more than reading. Some connections can also create and update records.</li>
+      <li>Approval steps help, but read what they cover. Check the default, and who can change it.</li>
+      <li>Give the AI the smallest access that does the job. The security group OWASP recommends exactly this.</li>
+      <li>Know how to switch it off before you switch it on.</li>
+    </ul>
+
+    <h2>What changed this month?</h2>
+    <p>If you want to connect AI to your CRM, it just got much easier.</p>
+    <p>On December 10, 2026, Meta announced seven new connectors for Muse, its AI assistant for small businesses (<a href="https://business.meta.com/news/more-ways-to-grow-your-small-business-with-muse/?locale=en_US" target="_blank" rel="noopener">Meta</a>). A connector is a link that lets one app use another app&#39;s data. The new ones include HubSpot (a CRM), Xero (accounting), Gusto (payroll) and Zendesk (customer support). Meta listed Airtable as coming soon, and says the connectors you get vary by market and account.</p>
+    <p>Google moved too. On December 9 it announced the Gemini agent for Google Workspace, the Google apps many businesses use for email and documents (<a href="https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace" target="_blank" rel="noopener">Google</a>). An agent is AI that does tasks for you, not only answers questions. Google says the agent can also work with outside systems such as Salesforce, through connectors.</p>
+    <p>That can save real time. It also means one new tool may touch your customer list, your inbox and your books. You should decide how far it reaches.</p>
+
+    <h2>What can AI actually do once it is connected?</h2>
+    <p>It depends on the connector, so read its help page. Do not guess from the launch news.</p>
+    <p>Here is one real example. HubSpot has a help page for its connector for Muse, last updated December 18, 2026 (<a href="https://knowledge.hubspot.com/integrations/set-up-and-use-the-hubspot-connector-for-muse-from-meta" target="_blank" rel="noopener">HubSpot</a>). It lists, item by item, what Muse can do with your HubSpot data.</p>
+
+    <div class="viz">
+      <div class="viz-label">What Muse can do in HubSpot, from HubSpot&#39;s help page (Dec 18, 2026)</div>
+      <table style="border-collapse:separate; border-spacing:5px; table-layout:fixed; margin:0 -5px; width:calc(100% + 10px)">
+        <caption style="position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap">What the HubSpot connector for Muse can read, create, update and delete, for seven kinds of HubSpot records</caption>
+        <colgroup><col style="width:32%"><col><col><col><col></colgroup>
+        <thead>
+          <tr>
+            <th scope="col" style="font-family:'IBM Plex Mono',monospace; font-size:10.5px; font-weight:500; letter-spacing:0.02em; text-transform:uppercase; color:#8d949e; padding:0 0 2px; text-align:center; text-align:left">Record</th>
+            <th scope="col" style="font-family:'IBM Plex Mono',monospace; font-size:10.5px; font-weight:500; letter-spacing:0.02em; text-transform:uppercase; color:#8d949e; padding:0 0 2px; text-align:center">Read</th>
+            <th scope="col" style="font-family:'IBM Plex Mono',monospace; font-size:10.5px; font-weight:500; letter-spacing:0.02em; text-transform:uppercase; color:#8d949e; padding:0 0 2px; text-align:center">Create</th>
+            <th scope="col" style="font-family:'IBM Plex Mono',monospace; font-size:10.5px; font-weight:500; letter-spacing:0.02em; text-transform:uppercase; color:#8d949e; padding:0 0 2px; text-align:center">Update</th>
+            <th scope="col" style="font-family:'IBM Plex Mono',monospace; font-size:10.5px; font-weight:500; letter-spacing:0.02em; text-transform:uppercase; color:#8d949e; padding:0 0 2px; text-align:center">Delete</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><th scope="colgroup" colspan="5" style="text-align:left; font-family:'IBM Plex Mono',monospace; font-size:11px; font-weight:500; letter-spacing:0.06em; text-transform:uppercase; color:#0b675c; padding:12px 0 2px">Customers and sales</th></tr>
+          <tr><th scope="row" style="text-align:left; font-size:15px; font-weight:600; color:#101720; padding:0 4px 0 0">Contacts</th><td style="background:#0e7c6f; color:#ffffff; border-radius:8px; height:38px; text-align:center; font-size:16px; font-weight:700"><span aria-hidden="true">&#10003;</span><span style="position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap">Yes</span></td><td style="background:#0e7c6f; color:#ffffff; border-radius:8px; height:38px; text-align:center; font-size:16px; font-weight:700"><span aria-hidden="true">&#10003;</span><span style="position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap">Yes</span></td><td style="background:#0e7c6f; color:#ffffff; border-radius:8px; height:38px; text-align:center; font-size:16px; font-weight:700"><span aria-hidden="true">&#10003;</span><span style="position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap">Yes</span></td><td style="background:#eef0f3; color:#a3aab4; border-radius:8px; height:38px; text-align:center; font-size:13px"><span aria-hidden="true">&#10005;</span><span style="position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap">No</span></td></tr>
+          <tr><th scope="row" style="text-align:left; font-size:15px; font-weight:600; color:#101720; padding:0 4px 0 0">Deals</th><td style="background:#0e7c6f; color:#ffffff; border-radius:8px; height:38px; text-align:center; font-size:16px; font-weight:700"><span aria-hidden="true">&#10003;</span><span style="position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap">Yes</span></td><td style="background:#0e7c6f; color:#ffffff; border-radius:8px; height:38px; text-align:center; font-size:16px; font-weight:700"><span aria-hidden="true">&#10003;</span><span style="position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap">Yes</span></td><td style="background:#0e7c6f; color:#ffffff; border-radius:8px; height:38px; text-align:center; font-size:16px; font-weight:700"><span aria-hidden="true">&#10003;</span><span style="position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap">Yes</span></td><td style="background:#eef0f3; color:#a3aab4; border-radius:8px; height:38px; text-align:center; font-size:13px"><span aria-hidden="true">&#10005;</span><span style="position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap">No</span></td></tr>
+          <tr><th scope="row" style="text-align:left; font-size:15px; font-weight:600; color:#101720; padding:0 4px 0 0">Tasks and notes</th><td style="background:#0e7c6f; color:#ffffff; border-radius:8px; height:38px; text-align:center; font-size:16px; font-weight:700"><span aria-hidden="true">&#10003;</span><span style="position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap">Yes</span></td><td style="background:#0e7c6f; color:#ffffff; border-radius:8px; height:38px; text-align:center; font-size:16px; font-weight:700"><span aria-hidden="true">&#10003;</span><span style="position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap">Yes</span></td><td style="background:#0e7c6f; color:#ffffff; border-radius:8px; height:38px; text-align:center; font-size:16px; font-weight:700"><span aria-hidden="true">&#10003;</span><span style="position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap">Yes</span></td><td style="background:#eef0f3; color:#a3aab4; border-radius:8px; height:38px; text-align:center; font-size:13px"><span aria-hidden="true">&#10005;</span><span style="position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap">No</span></td></tr>
+        </tbody>
+        <tbody>
+          <tr><th scope="colgroup" colspan="5" style="text-align:left; font-family:'IBM Plex Mono',monospace; font-size:11px; font-weight:500; letter-spacing:0.06em; text-transform:uppercase; color:#0b675c; padding:12px 0 2px">Money and paperwork</th></tr>
+          <tr><th scope="row" style="text-align:left; font-size:15px; font-weight:600; color:#101720; padding:0 4px 0 0">Quotes</th><td style="background:#0e7c6f; color:#ffffff; border-radius:8px; height:38px; text-align:center; font-size:16px; font-weight:700"><span aria-hidden="true">&#10003;</span><span style="position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap">Yes</span></td><td style="background:#eef0f3; color:#a3aab4; border-radius:8px; height:38px; text-align:center; font-size:13px"><span aria-hidden="true">&#10005;</span><span style="position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap">No</span></td><td style="background:#eef0f3; color:#a3aab4; border-radius:8px; height:38px; text-align:center; font-size:13px"><span aria-hidden="true">&#10005;</span><span style="position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap">No</span></td><td style="background:#eef0f3; color:#a3aab4; border-radius:8px; height:38px; text-align:center; font-size:13px"><span aria-hidden="true">&#10005;</span><span style="position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap">No</span></td></tr>
+          <tr><th scope="row" style="text-align:left; font-size:15px; font-weight:600; color:#101720; padding:0 4px 0 0">Invoices</th><td style="background:#0e7c6f; color:#ffffff; border-radius:8px; height:38px; text-align:center; font-size:16px; font-weight:700"><span aria-hidden="true">&#10003;</span><span style="position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap">Yes</span></td><td style="background:#eef0f3; color:#a3aab4; border-radius:8px; height:38px; text-align:center; font-size:13px"><span aria-hidden="true">&#10005;</span><span style="position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap">No</span></td><td style="background:#eef0f3; color:#a3aab4; border-radius:8px; height:38px; text-align:center; font-size:13px"><span aria-hidden="true">&#10005;</span><span style="position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap">No</span></td><td style="background:#eef0f3; color:#a3aab4; border-radius:8px; height:38px; text-align:center; font-size:13px"><span aria-hidden="true">&#10005;</span><span style="position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap">No</span></td></tr>
+          <tr><th scope="row" style="text-align:left; font-size:15px; font-weight:600; color:#101720; padding:0 4px 0 0">Payments</th><td style="background:#eef0f3; color:#a3aab4; border-radius:8px; height:38px; text-align:center; font-size:13px"><span aria-hidden="true">&#10005;</span><span style="position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap">No</span></td><td style="background:#eef0f3; color:#a3aab4; border-radius:8px; height:38px; text-align:center; font-size:13px"><span aria-hidden="true">&#10005;</span><span style="position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap">No</span></td><td style="background:#eef0f3; color:#a3aab4; border-radius:8px; height:38px; text-align:center; font-size:13px"><span aria-hidden="true">&#10005;</span><span style="position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap">No</span></td><td style="background:#eef0f3; color:#a3aab4; border-radius:8px; height:38px; text-align:center; font-size:13px"><span aria-hidden="true">&#10005;</span><span style="position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap">No</span></td></tr>
+          <tr><th scope="row" style="text-align:left; font-size:15px; font-weight:600; color:#101720; padding:0 4px 0 0">Contracts</th><td style="background:#eef0f3; color:#a3aab4; border-radius:8px; height:38px; text-align:center; font-size:13px"><span aria-hidden="true">&#10005;</span><span style="position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap">No</span></td><td style="background:#eef0f3; color:#a3aab4; border-radius:8px; height:38px; text-align:center; font-size:13px"><span aria-hidden="true">&#10005;</span><span style="position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap">No</span></td><td style="background:#eef0f3; color:#a3aab4; border-radius:8px; height:38px; text-align:center; font-size:13px"><span aria-hidden="true">&#10005;</span><span style="position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap">No</span></td><td style="background:#eef0f3; color:#a3aab4; border-radius:8px; height:38px; text-align:center; font-size:13px"><span aria-hidden="true">&#10005;</span><span style="position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap">No</span></td></tr>
+        </tbody>
+      </table>
+      <div style="display:flex; flex-wrap:wrap; gap:8px 20px; margin-top:16px; font-size:14px; color:#5c6470">
+        <span style="display:inline-flex; align-items:center; gap:8px"><span style="display:inline-block; width:16px; height:16px; border-radius:4px; background:#0e7c6f"></span>Allowed</span>
+        <span style="display:inline-flex; align-items:center; gap:8px"><span style="display:inline-block; width:16px; height:16px; border-radius:4px; background:#eef0f3; border:1px solid #dfe3e8"></span>Not allowed</span>
+      </div>
+      <div style="font-size:15px; line-height:1.6; color:#5c6470; margin:12px 0 0">A short version. HubSpot&#39;s page lists many more items, and Delete is not allowed for any of them.</div>
+    </div>
+
+    <p>The same page also says:</p>
+    <ul>
+      <li><strong>By default, Muse asks for your approval</strong> before it creates or updates data in HubSpot. You see the change and click Yes or No.</li>
+      <li><strong>It follows your HubSpot user permissions.</strong> Muse can only reach the data that your own HubSpot login can reach.</li>
+      <li><strong>Posts and emails wait for you.</strong> Social posts do not go live until you approve them. Marketing emails are saved as drafts for you to review and send.</li>
+      <li><strong>Not everyone can connect it.</strong> Super Admins (HubSpot&#39;s top admin role) and users with marketplace access can connect it straight away. Everyone else needs a Super Admin to approve it first.</li>
+    </ul>
+    <p>The second point matters more than it looks. If you connect from an owner or admin login, "what your login can reach" may be nearly everything.</p>
+    <p>Also, "cannot delete" does not mean "cannot cause damage". A wrong update to a deal or a phone number is still a problem, especially if nobody notices for weeks.</p>
+
+    <h2>What should you check before you connect AI to your CRM?</h2>
+    <p>Ask these questions and write the answers on one page.</p>
+    <ul>
+      <li><strong>1. What job is it for?</strong> Pick one, such as "draft follow-ups for open deals". A vague goal leads to broad access.</li>
+      <li><strong>2. What can it read?</strong> Customer notes, private emails and pricing may all sit in the same system.</li>
+      <li><strong>3. What can it change?</strong> Look for the words create, update, send, publish, spend and delete.</li>
+      <li><strong>4. What needs a yes from a person?</strong> Check the default, and check who can switch it off.</li>
+      <li><strong>5. Whose login does it use?</strong> A login with limited access is usually safer than the owner&#39;s.</li>
+      <li><strong>6. What happens to your data?</strong> Read the terms of each tool you connect. Google, for example, tells admins to review the terms for its business version of Gemini before they switch it on (<a href="https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html" target="_blank" rel="noopener">Google</a>). Ask your lawyer if you hold sensitive customer data.</li>
+      <li><strong>7. What will it cost over time?</strong> Many tools now charge by usage. See my post on <a href="/blog/crm-ai-credits-small-business">CRM AI credits</a>.</li>
+    </ul>
+
+    <h2>Why do approval steps and limited access matter?</h2>
+    <p>AI can misread a request. It can also be tricked. OWASP, a well-known security community, describes a risk called prompt injection: text inside an email, a document, a web form or a tool&#39;s reply changes what the AI does (<a href="https://genai.owasp.org/llm2026/llm012026-prompt-injection/" target="_blank" rel="noopener">OWASP, prompt injection</a>). One example it gives: someone types instructions into a public form or a support ticket, then waits for a connected AI to read them while it works with your access. OWASP says no reliable way to prevent this exists today.</p>
+    <p>So plan for mistakes. OWASP&#39;s page on giving AI too much power names three causes: too many functions, too many permissions and too much freedom to act alone (<a href="https://genai.owasp.org/llm2026/llm032026-excessive-agency/" target="_blank" rel="noopener">OWASP, excessive agency</a>). Its advice is practical:</p>
+    <ul>
+      <li>Give the minimum permissions needed.</li>
+      <li>Use read-only access when the job is only reading.</li>
+      <li>Require a person to approve high-impact actions.</li>
+      <li>Log what the AI does, and watch the log.</li>
+    </ul>
+    <p>OWASP&#39;s prompt injection page adds a simple test. Look for three abilities in the same AI tool:</p>
+
+    <div class="viz">
+      <div class="viz-label">The risky mix, from OWASP&#39;s prompt injection guidance</div>
+      <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:22px; align-items:center">
+        <svg viewBox="0 0 340 300" role="img" aria-labelledby="mix-t" style="display:block; width:100%; max-width:360px; height:auto; margin:0 auto" font-family="Poppins, system-ui, sans-serif">
+          <title id="mix-t">Three overlapping circles: reads outside text, sees private data, and changes or sends. Where all three overlap, a person should approve each action.</title>
+          <circle cx="125" cy="118" r="88" fill="#0e7c6f" fill-opacity="0.12" stroke="#0e7c6f" stroke-width="2"/>
+          <circle cx="215" cy="118" r="88" fill="#3f4855" fill-opacity="0.10" stroke="#3f4855" stroke-width="2"/>
+          <circle cx="170" cy="196" r="88" fill="#c58a1d" fill-opacity="0.13" stroke="#c58a1d" stroke-width="2"/>
+          <text x="80" y="104" font-size="17" font-weight="600" fill="#0b675c" text-anchor="middle">Outside</text>
+          <text x="80" y="125" font-size="17" font-weight="600" fill="#0b675c" text-anchor="middle">text</text>
+          <text x="260" y="104" font-size="17" font-weight="600" fill="#2b323c" text-anchor="middle">Private</text>
+          <text x="260" y="125" font-size="17" font-weight="600" fill="#2b323c" text-anchor="middle">data</text>
+          <text x="170" y="236" font-size="17" font-weight="600" fill="#8a5a00" text-anchor="middle">Changes</text>
+          <text x="170" y="257" font-size="17" font-weight="600" fill="#8a5a00" text-anchor="middle">or sends</text>
+          <circle cx="170" cy="144" r="29" fill="#101720"/>
+          <text x="170" y="150" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">All 3</text>
+        </svg>
+        <div style="display:grid; gap:12px">
+          <div style="display:flex; gap:12px; align-items:flex-start"><span style="flex-shrink:0; width:14px; height:14px; margin-top:5px; border-radius:50%; background:#0e7c6f"></span><div style="font-size:15px; line-height:1.55; color:#4a5360"><strong style="color:#101720">Reads outside text.</strong> Emails, web forms, support tickets, web pages. Anyone can write these.</div></div>
+          <div style="display:flex; gap:12px; align-items:flex-start"><span style="flex-shrink:0; width:14px; height:14px; margin-top:5px; border-radius:50%; background:#3f4855"></span><div style="font-size:15px; line-height:1.55; color:#4a5360"><strong style="color:#101720">Sees private data.</strong> Customers, deals, prices, notes.</div></div>
+          <div style="display:flex; gap:12px; align-items:flex-start"><span style="flex-shrink:0; width:14px; height:14px; margin-top:5px; border-radius:50%; background:#c58a1d"></span><div style="font-size:15px; line-height:1.55; color:#4a5360"><strong style="color:#101720">Changes or sends.</strong> Updates records, sends emails, posts.</div></div>
+          <div style="background:#101720; border-radius:12px; padding:14px 16px; font-size:15px; line-height:1.55; color:#e7e9ec"><strong style="color:#ffffff">All three at once:</strong> a person approves each action. Outside text plus one of the others: weigh the risk before you switch it on.</div>
+        </div>
+      </div>
+    </div>
+
+    <p>A CRM connection can easily have all three. It reads emails and messages from customers, it sees your customer list, and it can update records. That is why the approval step matters so much here.</p>
+    <p>But an approval prompt only works if someone reads it. OWASP warns that "approval fatigue" makes people less careful when they approve a lot. If your team clicks Yes all day without looking, narrow the job until each approval is worth a real look.</p>
+    <p>In plain words: treat a new AI connection like a new hire in their first week. Useful, but not holding every key. Google describes its new team agents the same way: each one starts with no access to your private data, and you onboard it like a new teammate.</p>
+
+    <h2>Where should you start?</h2>
+    <p>Think of access as a set of stairs. Start at the bottom and climb one step at a time.</p>
+
+    <div class="viz">
+      <div class="viz-label">Four levels of access, safest at the bottom</div>
+      <div style="font-size:13px; line-height:1.45; color:#8d949e; margin:-6px 0 12px"><span aria-hidden="true">&uarr;</span> Higher steps: more freedom for the AI, more risk for you</div>
+      <div style="display:flex; flex-direction:column-reverse; gap:10px">
+        <div style="display:flex"><div style="flex:0 1 0"></div><div style="flex:none; width:max(64%, min(calc(100% - 66px), 230px)); background:#ffffff; border:1px solid #e7e9ec; border-left:5px solid #0e7c6f; border-radius:12px; padding:12px 14px 13px"><div style="font-family:'IBM Plex Mono',monospace; font-size:11px; letter-spacing:0.08em; text-transform:uppercase; color:#8d949e">Step 1</div><div style="font-size:16px; font-weight:700; color:#101720; margin-top:2px">Look only</div><div style="font-size:14px; line-height:1.5; color:#5c6470; margin-top:3px">It reads and sums up. Nothing in your CRM changes. Example: a customer&#39;s history in five lines.</div><div style="display:inline-block; margin-top:8px; font-size:12px; line-height:1.4; font-weight:600; color:#0b675c; background:#e9f6f3; border:1px solid #b9dcd5; border-radius:999px; padding:4px 10px">Start here</div></div><div style="flex:3 1 0"></div></div>
+        <div style="display:flex"><div style="flex:1 1 0"></div><div style="flex:none; width:max(64%, min(calc(100% - 66px), 230px)); background:#ffffff; border:1px solid #e7e9ec; border-left:5px solid #5fa89c; border-radius:12px; padding:12px 14px 13px"><div style="font-family:'IBM Plex Mono',monospace; font-size:11px; letter-spacing:0.08em; text-transform:uppercase; color:#8d949e">Step 2</div><div style="font-size:16px; font-weight:700; color:#101720; margin-top:2px">Writes a draft</div><div style="font-size:14px; line-height:1.5; color:#5c6470; margin-top:3px">It writes, you review and send. Example: a follow-up email you send yourself.</div></div><div style="flex:2 1 0"></div></div>
+        <div style="display:flex"><div style="flex:2 1 0"></div><div style="flex:none; width:max(64%, min(calc(100% - 66px), 230px)); background:#ffffff; border:1px solid #e7e9ec; border-left:5px solid #c58a1d; border-radius:12px; padding:12px 14px 13px"><div style="font-family:'IBM Plex Mono',monospace; font-size:11px; letter-spacing:0.08em; text-transform:uppercase; color:#8d949e">Step 3</div><div style="font-size:16px; font-weight:700; color:#101720; margin-top:2px">Changes with your yes</div><div style="font-size:14px; line-height:1.5; color:#5c6470; margin-top:3px">It suggests a change, you click Yes or No. Example: moving a deal to the next stage.</div><div style="display:inline-block; margin-top:8px; font-size:12px; line-height:1.4; font-weight:600; color:#8a5a00; background:#fff6e5; border:1px solid #f0d9a8; border-radius:999px; padding:4px 10px">HubSpot&#39;s connector for Muse, by default</div></div><div style="flex:1 1 0"></div></div>
+        <div style="display:flex"><div style="flex:3 1 0"></div><div style="flex:none; width:max(64%, min(calc(100% - 66px), 230px)); background:#fffafa; border:1px solid #e7e9ec; border-left:5px solid #c84a3e; border-radius:12px; padding:12px 14px 13px"><div style="font-family:'IBM Plex Mono',monospace; font-size:11px; letter-spacing:0.08em; text-transform:uppercase; color:#8d949e">Step 4</div><div style="font-size:16px; font-weight:700; color:#101720; margin-top:2px">Acts on its own</div><div style="font-size:14px; line-height:1.5; color:#5c6470; margin-top:3px">Nobody checks each action. Last, and only for small jobs that are easy to undo.</div></div><div style="flex:0 1 0"></div></div>
+      </div>
+      <div style="font-size:15px; line-height:1.6; color:#5c6470; margin:16px 0 0">Move up one step only after the step below has worked well for a while.</div>
+    </div>
+
+    <p>A good first task is easy to check and easy to undo. Summing up a customer&#39;s history is a safe start. So is drafting a follow-up that you read and send yourself.</p>
+
+    <h2>How do you switch the connection off?</h2>
+    <p>Find this out on day one.</p>
+    <p><strong>HubSpot connector for Muse:</strong> in Muse, open Settings, then Connectors, then HubSpot, then click Disconnect. A HubSpot Super Admin can also revoke the app&#39;s approval, which uninstalls it for every user (<a href="https://knowledge.hubspot.com/integrations/manage-access-to-apps" target="_blank" rel="noopener">HubSpot, manage access to apps</a>). HubSpot says uninstalls can take up to 30 minutes to take effect.</p>
+    <p><strong>Google Workspace:</strong> admins control access in the admin console. Google&#39;s December 16 update says that for existing Business customers who signed up directly with Google, the agent stays off until an admin opts in. For new ones, it turns on by default as the rollout reaches them. After that, admins can adjust access by department or group (<a href="https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html" target="_blank" rel="noopener">Google Workspace Updates</a>).</p>
+    <p>Google also says users approve external actions "before anything goes out" (<a href="https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace" target="_blank" rel="noopener">Google</a>). That covers what leaves your business. Still check what the agent can change inside it.</p>
+    <p>Then add one habit: once a month, look at your list of connected apps and remove the ones nobody uses. In HubSpot, Super Admins find this list under Settings, then Integrations, then Connected Apps.</p>
+
+    <h2>When is a ready-made connector not enough?</h2>
+    <p>A ready-made connector is a good start when your process is standard. It may not fit when:</p>
+    <ul>
+      <li>You need the AI to see some fields but never others.</li>
+      <li>Your data is spread across a spreadsheet, a CRM and accounting software that do not agree.</li>
+      <li>You want your own approval rules, such as "any discount needs the manager".</li>
+      <li>You need a clear record of every change the AI made.</li>
+    </ul>
+    <p>That is where a <a href="/crm-builds">custom CRM or integration</a> or a <a href="/ai-workflows">planned AI workflow</a> helps. The limits are built into the system, not left to the AI&#39;s judgment. OWASP gives the same advice: check what is allowed in the software itself, instead of letting the AI decide. And if your team still copies data between tools by hand, fix that first. See <a href="/blog/hidden-cost-of-moving-data-by-hand">the hidden cost of moving data by hand</a>.</p>
+
+    <h2>FAQ</h2>
+    <h3>Is it safe to connect AI to your CRM?</h3>
+    <p>It can be a reasonable step if access is limited, a person approves important actions and you know how to switch it off. No setup removes all risk.</p>
+    <h3>Can AI delete my customer records?</h3>
+    <p>It depends on the connector. HubSpot&#39;s list for its Muse connector shows no delete for any item. Other connectors have their own rules, so check each one.</p>
+    <h3>Does the AI see everything in my CRM?</h3>
+    <p>Not always. HubSpot says its Muse connector can only reach the data the connected user can reach in HubSpot. That is why the login you connect with matters.</p>
+    <h3>What is a good first task for AI in a CRM?</h3>
+    <p>Something easy to check and easy to undo, such as summing up a customer&#39;s history or drafting a follow-up that you send yourself.</p>
+    <h3>Should I connect my accounting software too?</h3>
+    <p>Only if the job needs it. Each extra connection adds more data the AI can reach, and one more place where a mistake can land.</p>
+
+    <h2>Want a second pair of eyes?</h2>
+    <p>I build custom CRMs, integrations and AI workflows with clear limits on what the software can do. If you want to connect AI to your tools without handing it every key, we can look at it together. We start with a free scoping call.</p>
+
+    <div style="margin:36px 0 8px">
+      <a href="/#contact" class="btn-primary" style="display:inline-flex; align-items:center; gap:10px; font-size:16px; font-weight:600; padding:15px 28px; border-radius:999px">Book a free call <span>&#8594;</span></a>
+    </div>
+
+    <p style="font-size:14px; color:#8d949e; margin-top:36px">Sources: <a href="https://business.meta.com/news/more-ways-to-grow-your-small-business-with-muse/?locale=en_US" target="_blank" rel="noopener">Meta, more ways to grow your small business with Muse (Dec 10, 2026)</a>; <a href="https://knowledge.hubspot.com/integrations/set-up-and-use-the-hubspot-connector-for-muse-from-meta" target="_blank" rel="noopener">HubSpot, set up and use the HubSpot connector for Muse from Meta</a>; <a href="https://knowledge.hubspot.com/integrations/manage-access-to-apps" target="_blank" rel="noopener">HubSpot, manage access to apps</a>; <a href="https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace" target="_blank" rel="noopener">Google Workspace blog, introducing the Gemini agent (Dec 9, 2026)</a>; <a href="https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html" target="_blank" rel="noopener">Google Workspace Updates, Gemini agent for Business plans (Dec 16, 2026)</a>; <a href="https://genai.owasp.org/llm2026/llm012026-prompt-injection/" target="_blank" rel="noopener">OWASP, LLM01:2026 Prompt Injection</a>; <a href="https://genai.owasp.org/llm2026/llm032026-excessive-agency/" target="_blank" rel="noopener">OWASP, LLM03:2026 Excessive Agency</a>. This post is general information, not legal or security advice. Product names are examples only, and details change, so check each vendor&#39;s current help pages.</p>
+  </div>
+</article>
+
+
+<footer style="background:#ffffff; border-top:1px solid #e5e8ec; padding:28px 24px; margin-top:40px">
+  <div style="max-width:1000px; margin:0 auto; display:flex; flex-wrap:wrap; gap:10px; align-items:center; justify-content:space-between; font-size:14px; color:#8d949e">
+    <span>&copy; 2026 Jeel Kakadiya. All rights reserved.</span>
+    <span style="font-family:'IBM Plex Mono',monospace; font-size:12px; letter-spacing:0.1em; text-transform:uppercase">Freelance developer · Phoenix, AZ</span>
+  </div>
+</footer>
+</div>
+</body>
+</html>
