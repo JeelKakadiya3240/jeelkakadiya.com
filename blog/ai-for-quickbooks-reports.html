@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<title>AI for QuickBooks Reports: Can You Trust the Numbers? · Jeel Kakadiya</title>
+<meta name="description" content="AI for QuickBooks reports is here. What owners can ask, what to check before trusting an answer, and when you still need a dashboard.">
+<link rel="canonical" href="https://www.jeelkakadiya.com/blog/ai-for-quickbooks-reports">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-5BG9Y5WFEK"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-5BG9Y5WFEK');
+</script>
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Jeel Kakadiya">
+<meta property="og:title" content="AI for QuickBooks Reports: Can You Trust the Numbers?">
+<meta property="og:description" content="AI for QuickBooks reports is here. What owners can ask, what to check before trusting an answer, and when you still need a dashboard.">
+<meta property="og:url" content="https://www.jeelkakadiya.com/blog/ai-for-quickbooks-reports">
+<meta property="og:image" content="https://www.jeelkakadiya.com/assets/og-image-v4.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AI for QuickBooks Reports: Can You Trust the Numbers?">
+<meta name="twitter:description" content="You can now ask AI about your QuickBooks numbers in plain English. Five things to check before you act on the answer, and when you still need a dashboard.">
+<meta name="twitter:image" content="https://www.jeelkakadiya.com/assets/og-image-v4.png">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "AI for QuickBooks Reports: Can You Trust the Numbers?",
+  "description": "AI for QuickBooks reports is here. What owners can ask, what to check before trusting an answer, and when you still need a dashboard.",
+  "image": "https://www.jeelkakadiya.com/assets/og-image-v4.png",
+  "datePublished": "2026-12-22",
+  "dateModified": "2026-12-22",
+  "author": { "@type": "Person", "name": "Jeel Kakadiya", "url": "https://www.jeelkakadiya.com/" },
+  "publisher": { "@type": "Person", "name": "Jeel Kakadiya" },
+  "about": { "@type": "Thing", "name": "Using AI to read QuickBooks reports in a small business" },
+  "mainEntityOfPage": "https://www.jeelkakadiya.com/blog/ai-for-quickbooks-reports"
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; font-family: Poppins, system-ui, sans-serif; background: #ffffff; color: #101720; -webkit-font-smoothing: antialiased; }
+  a { color: #0e7c6f; text-decoration: none; }
+  img { max-width: 100%; }
+  h1, h2, h3 { font-family: 'Poppins', system-ui, sans-serif; }
+  .nav-link { color: #3f4855; transition: color .2s ease; }
+  .nav-link:hover { color: #0e7c6f; }
+  .prose { max-width: 720px; margin: 0 auto; padding: 0 24px; }
+  .prose p { font-size: 18px; line-height: 1.78; color: #374151; margin: 0 0 22px; }
+  .prose h2 { font-size: clamp(23px,3vw,29px); font-weight: 600; letter-spacing: -0.02em; color: #101720; margin: 46px 0 14px; }
+  .prose h3 { font-size: 20px; font-weight: 600; color: #101720; margin: 30px 0 8px; }
+  .prose ul { margin: 0 0 22px; padding: 0; list-style: none; }
+  .prose li { font-size: 18px; line-height: 1.7; color: #374151; margin: 0 0 12px; position: relative; padding-left: 22px; }
+  .prose li::before { content: ""; position: absolute; left: 2px; top: 11px; width: 7px; height: 7px; border-radius: 50%; background: #0e7c6f; }
+  .prose strong { color: #101720; font-weight: 600; }
+  .prose blockquote { margin: 28px 0; padding: 4px 0 4px 22px; border-left: 3px solid #0e7c6f; color: #1a2230; font-size: 20px; font-weight: 500; line-height: 1.55; }
+  .btn-primary { background:#0f1720; color:#ffffff; transition: background .2s ease, transform .2s ease; }
+  .btn-primary:hover { background:#0e7c6f; transform: translateX(2px); }
+
+  /* visuals */
+  .viz { margin: 30px 0; border: 1px solid #e7e9ec; border-radius: 16px; padding: 24px 22px; background: #fafbfc; }
+  .viz-label { font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #8d949e; margin-bottom: 18px; }
+  .viz-note { font-size: 15px; line-height: 1.6; color: #5c6470; margin: 16px 0 0; }
+  .check { list-style: none; margin: 0; padding: 0; }
+  .check li { position: relative; padding-left: 34px; font-size: 16px; line-height: 1.5; color: #39414d; margin: 0 0 16px; }
+  .check li:last-child { margin-bottom: 0; }
+  .check li::before { content: ""; position: absolute; left: 0; top: -1px; width: 22px; height: 22px; border-radius: 6px; background: #e9f6f3; }
+  .check li::after { content: ""; position: absolute; left: 7px; top: 3px; width: 6px; height: 11px; border: solid #0e7c6f; border-width: 0 2.5px 2.5px 0; transform: rotate(42deg); }
+  .check li strong { color: #101720; font-weight: 600; }
+  .cmp-scroll { overflow-x: auto; margin: 6px 0 4px; -webkit-overflow-scrolling: touch; }
+  table.cmp { width: 100%; min-width: 560px; border-collapse: collapse; font-size: 15px; }
+  table.cmp th, table.cmp td { text-align: left; padding: 13px 14px; border-bottom: 1px solid #eceef1; vertical-align: top; line-height: 1.5; }
+  table.cmp thead th { font-family: 'IBM Plex Mono', monospace; font-size: 11px; text-transform: uppercase; letter-spacing: 0.07em; color: #8d949e; font-weight: 500; }
+  table.cmp td:first-child, table.cmp th:first-child { font-weight: 600; color: #101720; width: 22%; }
+  table.cmp td { color: #4a5360; }
+  .picks { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 26px 0; }
+  .pick { border: 1px solid #e7e9ec; border-radius: 16px; padding: 22px 22px 8px; background: #ffffff; }
+  .pick.good { border-color: rgba(14,124,111,0.3); background: #f4fbf9; }
+  .pick.bad { border-color: rgba(200,74,62,0.28); background: #fdf5f4; }
+  .pick-h { font-weight: 700; font-size: 17px; letter-spacing: -0.01em; color: #101720; margin-bottom: 12px; }
+  .pick.good .pick-h { color: #0b675c; }
+  .pick.bad .pick-h { color: #b24134; }
+  .pick ul { margin: 0; padding: 0; list-style: none; }
+  .pick li { position: relative; padding-left: 20px; font-size: 15px; line-height: 1.55; color: #44505c; margin: 0 0 12px; }
+  .pick li::before { content: ""; position: absolute; left: 0; top: 8px; width: 6px; height: 6px; border-radius: 50%; background: #7a8699; }
+  .pick.good li::before { background: #0e7c6f; }
+  .pick.bad li::before { background: #cf6054; }
+
+  @media (min-width: 900px) { .viz, .picks { margin-left: -64px; margin-right: -64px; } }
+  @media (max-width: 640px) { .picks { grid-template-columns: 1fr; } }
+  @media (max-width: 700px) { .nav-links-desktop { display:none; } }
+</style>
+</head>
+<body>
+<div style="width:100%; overflow-x:hidden">
+
+<nav style="position:sticky; top:0; z-index:50; background:rgba(255,255,255,0.92); backdrop-filter:blur(10px); border-bottom:1px solid #ececec">
+  <div style="max-width:1000px; margin:0 auto; padding:0 24px; height:62px; display:flex; align-items:center; justify-content:space-between">
+    <a href="/" style="font-size:22px; font-weight:700; letter-spacing:-0.02em; color:#101720; display:flex; align-items:baseline; gap:6px">Jeel K<span style="width:7px; height:7px; border-radius:50%; background:#0e7c6f; display:inline-block"></span></a>
+    <div class="nav-links-desktop" style="display:flex; align-items:center; gap:34px; font-size:15px">
+      <a href="/#projects" class="nav-link">Projects</a>
+      <a href="/#services" class="nav-link">Services</a>
+      <a href="/blog" class="nav-link">Blog</a>
+      <a href="/#contact" class="nav-link">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<article style="padding:64px 0 40px">
+  <div class="prose">
+    <a href="/blog" style="font-family:'IBM Plex Mono',monospace; font-size:12px; letter-spacing:0.14em; text-transform:uppercase; color:#0e7c6f">&larr; Blog</a>
+    <h1 style="font-size:clamp(32px,5vw,48px); line-height:1.1; font-weight:700; letter-spacing:-0.03em; margin:18px 0 0; color:#101720">AI for QuickBooks Reports: Can You Trust the Numbers?</h1>
+    <div style="display:flex; flex-wrap:wrap; gap:8px 16px; align-items:center; margin-top:18px; font-size:14px; color:#8d949e; font-family:'IBM Plex Mono',monospace">
+      <span>Dec 22, 2026</span><span>·</span><span>7 min read</span><span>·</span><span>Jeel Kakadiya</span>
+    </div>
+  </div>
+
+  <div class="prose" style="margin-top:40px">
+    <p><strong>Short answer:</strong> Yes, you can now use AI for QuickBooks reports by asking questions in plain English. Treat the answer as a fast first draft. Before you act on a number, check the dates it covers, how it counts money, and whether your books are up to date. Then compare it with the report inside QuickBooks.</p>
+
+    <h2>Key takeaways</h2>
+    <ul>
+      <li>On December 8, 2026, Intuit (the maker of QuickBooks) and Anthropic launched a QuickBooks add-on for Claude, an AI assistant. It is for users in the United States.</li>
+      <li>You can ask about cash, late-paying customers, and profit and loss.</li>
+      <li>The answer can only be as good as the books behind it.</li>
+      <li>Letting AI read your books is one thing. Letting it change them is another. Check what you approve.</li>
+      <li>If a question needs data from several tools, that data has to be joined first.</li>
+    </ul>
+
+    <h2>What changed with AI for QuickBooks reports?</h2>
+    <p>QuickBooks is accounting software. Claude is an AI assistant made by Anthropic. On December 8, 2026, Intuit and Anthropic announced QuickBooks in Claude (<a href="https://investors.intuit.com/news-events/press-releases/detail/1336/intuit-and-anthropic-announce-quickbooks-in-claude-frontier-ai-meets-the-trusted-financial-platform-behind-millions-of-businesses" target="_blank" rel="noopener">Intuit</a>). It is a plugin, which means an add-on that lets one product work inside another.</p>
+    <p>According to the announcement, you can ask questions and build reports and dashboards, and Claude pulls the numbers live from your books. It can also help with bookkeeping work, such as sorting transactions into categories and matching your books to your bank statement.</p>
+    <p>Claude's help page says the plugin is available in the United States on all Claude plans, on web and desktop (<a href="https://support.claude.com/en/articles/18795823-use-intuit-quickbooks-in-claude" target="_blank" rel="noopener">Claude Help Center</a>). Some features depend on your QuickBooks plan. Intuit adds that it works with QuickBooks Online, not QuickBooks Desktop (<a href="https://quickbooks.intuit.com/r/product-update/quickbooks-free-in-claude/" target="_blank" rel="noopener">Intuit product page</a>).</p>
+
+    <h2>What can you ask AI about your books?</h2>
+    <p>You ask the way you would ask a bookkeeper. These examples come from the Intuit and Claude pages:</p>
+    <ul>
+      <li>How is my business doing this month?</li>
+      <li>Who owes me money?</li>
+      <li>Do I have enough cash to cover payroll and bills this month?</li>
+    </ul>
+    <p>You can also ask it to explain a report or an accounting word. If you have ever stared at a profit and loss report and wondered what half of it means, that alone is useful.</p>
+    <p>A good habit is to ask narrow questions. "Show unpaid invoices more than 30 days old, by customer" is easier to check than "How are we doing?"</p>
+
+    <h2>Can you trust the numbers AI gives you?</h2>
+    <p>Not without checking. Claude's help page says plainly that Claude can make mistakes. If your numbers look wrong, it tells you to compare them with what you see in QuickBooks. Intuit's product page also says Claude does not give tax, legal or accounting advice.</p>
+    <p>There is also a problem that starts before the AI: the books themselves. Think of a kitchen scale that was never set to zero. You can read it perfectly and still get the wrong weight. If last month's bank transactions were never sorted, a report built on them can be wrong too, no matter who or what reads it.</p>
+
+    <h3>Check these five things before you act</h3>
+    <ul>
+      <li><strong>1. The dates.</strong> "This month" and "the last 30 days" are not the same.</li>
+      <li><strong>2. How it counts money.</strong> Cash or accrual. The next section explains both.</li>
+      <li><strong>3. How fresh the books are.</strong> Are your bank and card accounts up to date and reconciled? Reconciled means your books match the bank statement.</li>
+      <li><strong>4. Loose ends.</strong> Unsorted transactions, duplicate entries and payments not matched to an invoice can all throw off the totals.</li>
+      <li><strong>5. The original report.</strong> Open the matching report in QuickBooks. With the same dates and the same method, the totals should agree.</li>
+    </ul>
+    <p>For a big decision, such as hiring or buying equipment, show the numbers to your accountant first.</p>
+
+    <h2>Why can two correct reports show different profit?</h2>
+    <p>Because they can count the same money at different times. There are two common methods, and the IRS explains both in its guide to accounting methods (<a href="https://www.irs.gov/publications/p538" target="_blank" rel="noopener">IRS Publication 538</a>).</p>
+    <ul>
+      <li><strong>Cash method:</strong> you generally count income when you receive it, and expenses when you pay them.</li>
+      <li><strong>Accrual method:</strong> you generally count income when you earn it, and expenses when you owe them, even if the money moves later.</li>
+    </ul>
+    <p>Here is a made-up example. You finish a job and send an invoice for 10,000 in March. The customer pays in May.</p>
+
+    <div class="viz">
+      <div class="viz-label">Made-up example: one invoice, two methods</div>
+      <svg viewBox="0 0 400 292" role="img" aria-labelledby="bars-t" style="display:block; width:100%; max-width:560px; height:auto; margin:0 auto" font-family="Poppins, system-ui, sans-serif">
+        <title id="bars-t">Made-up example. Bar chart of income by month for one 10,000 invoice sent in March and paid in May. Accrual method: 10,000 in March, 0 in April, 0 in May. Cash method: 0 in March, 0 in April, 10,000 in May.</title>
+        <g stroke="#e3e6ea" stroke-width="1"><line x1="56" y1="40" x2="396" y2="40"/><line x1="56" y1="125" x2="396" y2="125"/></g>
+        <g font-size="13" fill="#6b7480" text-anchor="end"><text x="48" y="45">10,000</text><text x="48" y="130">5,000</text><text x="48" y="215">0</text></g>
+        <rect x="68" y="40" width="46" height="170" rx="4" fill="#0e7c6f"/>
+        <rect x="338" y="40" width="46" height="170" rx="4" fill="#c58a1d"/>
+        <g font-size="14" font-weight="600" text-anchor="middle">
+          <text x="91" y="30" fill="#0b675c">Accrual</text><text x="361" y="30" fill="#8a5a00">Cash</text>
+          <text x="141" y="202" fill="#8a5a00">0</text>
+          <text x="201" y="202" fill="#0b675c">0</text><text x="251" y="202" fill="#8a5a00">0</text>
+          <text x="311" y="202" fill="#0b675c">0</text>
+        </g>
+        <line x1="56" y1="210" x2="396" y2="210" stroke="#8d949e" stroke-width="1.5"/>
+        <g font-size="15" font-weight="600" fill="#101720" text-anchor="middle"><text x="116" y="234">March</text><text x="226" y="234">April</text><text x="336" y="234">May</text></g>
+        <g font-size="13" fill="#5c6470" text-anchor="middle"><text x="116" y="254">Invoice sent</text><text x="226" y="254">Waiting</text><text x="336" y="254">Customer pays</text></g>
+        <rect x="70" y="274" width="12" height="12" rx="3" fill="#0e7c6f"/><text x="88" y="285" font-size="13" fill="#4a5360">Accrual method</text>
+        <rect x="226" y="274" width="12" height="12" rx="3" fill="#c58a1d"/><text x="244" y="285" font-size="13" fill="#4a5360">Cash method</text>
+      </svg>
+      <div style="font-size:15px; line-height:1.6; color:#5c6470; margin:18px 0 0">Income shown in each month. These numbers are invented to explain the idea. They are not from a real business.</div>
+    </div>
+
+    <p>Both reports are right. The accrual one tells you when you did the work. The cash one tells you when the money arrived. In this example, March looks great on paper, but you could not have paid a bill with it.</p>
+    <p>So when AI says "March was a good month", ask it one more question: is that on a cash or an accrual basis? Which method you should use for taxes is a question for your accountant.</p>
+
+    <h2>Is it safe to let AI change your books?</h2>
+    <p>Reading a report and editing your books carry very different risks. A wrong answer can be checked. A wrong entry sits in your records until someone finds it.</p>
+    <p>Intuit says that by default nothing is saved until you approve it, and that QuickBooks keeps a log of every change. That is a good starting point, but it is a setting, and settings can be changed. Claude's help page says that if you choose "Always allow", or use the Auto or Skip modes, Claude can make changes without asking you each time. "Always allow" is also offered for actions that send or delete items.</p>
+    <p>Intuit says most changes can be undone. An email sent to a customer cannot.</p>
+    <p>My suggestion for the first month:</p>
+    <ul>
+      <li>Use it for questions and reports first.</li>
+      <li>Approve changes one at a time. Do not choose "Always allow" for anything that changes, sends or deletes.</li>
+      <li>Decide who on your team may connect it.</li>
+      <li>Learn how to switch it off. In Claude, open Plugins, find Intuit QuickBooks, click the "..." button, then Disconnect.</li>
+    </ul>
+    <p>On privacy, Intuit's announcement says Anthropic does not use the data Claude gets through this plugin to train its models. You still choose what to share, so read the permissions screen before you click. If you also want AI near your customer records, read my guide on what to check before you <a href="/blog/connect-ai-to-crm-small-business">connect AI to your CRM</a>.</p>
+
+    <h2>When do you still need a dashboard?</h2>
+    <p>Ask where the answer lives. If it is all in QuickBooks, asking there may be enough.</p>
+    <p>Many questions are not like that. "Which kind of job makes us the most money?" may need hours from a job tracker, leads from a CRM (the software where you keep customers and deals) and costs from accounting. If those tools do not use the same customer and job names, someone has to match them up by hand.</p>
+
+    <div class="viz">
+      <div class="viz-label">Ask AI, or build a dashboard?</div>
+      <div style="max-width:620px; margin:0 auto">
+        <div style="background:#101720; color:#ffffff; border-radius:14px; padding:16px 18px; text-align:center; font-size:16px; line-height:1.45; font-weight:600; max-width:360px; margin:0 auto">Does the whole answer live in QuickBooks?</div>
+        <svg viewBox="0 0 100 30" preserveAspectRatio="none" aria-hidden="true" style="display:block; width:100%; height:30px"><path d="M50 0V15M24 30V15H76V30" fill="none" stroke="#aab1bb" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:16px">
+          <div style="text-align:center">
+            <span style="display:inline-block; font-size:14px; font-weight:700; color:#ffffff; background:#0e7c6f; border-radius:999px; padding:4px 18px">Yes</span>
+            <div style="width:2px; height:18px; background:#aab1bb; margin:0 auto"></div>
+            <div style="background:#ffffff; border:1px solid #b9dcd5; border-radius:12px; padding:14px 10px; font-size:14px; line-height:1.5; color:#4a5360"><strong style="display:block; color:#101720; font-size:15px">Ask the AI</strong>One narrow question, with clear dates</div>
+            <div style="width:2px; height:18px; background:#aab1bb; margin:0 auto"></div>
+            <div style="background:#ffffff; border:1px solid #b9dcd5; border-radius:12px; padding:14px 10px; font-size:14px; line-height:1.5; color:#4a5360"><strong style="display:block; color:#101720; font-size:15px">Check it</strong>Compare with the report in QuickBooks</div>
+          </div>
+          <div style="text-align:center">
+            <span style="display:inline-block; font-size:14px; font-weight:700; color:#ffffff; background:#3f4855; border-radius:999px; padding:4px 18px">No</span>
+            <div style="width:2px; height:18px; background:#aab1bb; margin:0 auto"></div>
+            <div style="background:#ffffff; border:1px solid #d5dae0; border-radius:12px; padding:14px 10px; font-size:14px; line-height:1.5; color:#4a5360"><strong style="display:block; color:#101720; font-size:15px">Join the data</strong>Match customers and jobs across your tools</div>
+            <div style="width:2px; height:18px; background:#aab1bb; margin:0 auto"></div>
+            <div style="background:#ffffff; border:1px solid #d5dae0; border-radius:12px; padding:14px 10px; font-size:14px; line-height:1.5; color:#4a5360"><strong style="display:block; color:#101720; font-size:15px">Then a dashboard</strong>If you need the same numbers every week</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <p>A dashboard is one screen that shows your key numbers and updates itself. It makes sense when the same few numbers matter every week, they come from more than one place, and several people need to see the same version. If you do this in a spreadsheet today, see <a href="/blog/spreadsheet-reporting-small-business">when to stop doing reports in spreadsheets</a>.</p>
+    <p>This is work I do: <a href="/crm-builds">custom CRM builds and integrations</a> that connect your tools and show each person the numbers they need.</p>
+
+    <h2>FAQ</h2>
+    <h3>Can AI create financial reports from QuickBooks?</h3>
+    <p>Yes. Intuit says you can ask Claude to build a report or dashboard from your live QuickBooks data, such as this month's income and expenses. The features you get depend on your QuickBooks plan.</p>
+    <h3>Does it work with QuickBooks Desktop?</h3>
+    <p>No. Intuit says QuickBooks in Claude works with QuickBooks Online only.</p>
+    <h3>Is QuickBooks in Claude available outside the United States?</h3>
+    <p>Not at the time of writing. Both companies list it for the United States only.</p>
+    <h3>Will AI replace my bookkeeper or accountant?</h3>
+    <p>I would not plan on it. It can speed up routine work and explain terms, but someone still has to check the entries. Intuit's own page says an accountant is still the right person for tax planning, filing and decisions about your finances.</p>
+    <h3>What should I do first?</h3>
+    <p>Pick one question you ask every week. Ask it, then check the answer against the QuickBooks report. Do this for a few weeks before you rely on it.</p>
+
+    <h2>Want reports you can trust?</h2>
+    <p>If your numbers live in several tools and you still copy them by hand, I can help you connect them. We start with a free scoping call.</p>
+
+    <div style="margin:36px 0 8px">
+      <a href="/#contact" class="btn-primary" style="display:inline-flex; align-items:center; gap:10px; font-size:16px; font-weight:600; padding:15px 28px; border-radius:999px">Book a free call <span>&#8594;</span></a>
+    </div>
+
+    <p style="font-size:14px; color:#8d949e; margin-top:36px">Sources: <a href="https://investors.intuit.com/news-events/press-releases/detail/1336/intuit-and-anthropic-announce-quickbooks-in-claude-frontier-ai-meets-the-trusted-financial-platform-behind-millions-of-businesses" target="_blank" rel="noopener">Intuit, QuickBooks in Claude announcement (Dec 8, 2026)</a>; <a href="https://support.claude.com/en/articles/18795823-use-intuit-quickbooks-in-claude" target="_blank" rel="noopener">Claude Help Center, use Intuit QuickBooks in Claude</a>; <a href="https://quickbooks.intuit.com/r/product-update/quickbooks-free-in-claude/" target="_blank" rel="noopener">Intuit, QuickBooks in Claude product page</a>; <a href="https://www.irs.gov/publications/p538" target="_blank" rel="noopener">IRS Publication 538, accounting periods and methods</a>. Product details checked on December 22, 2026. They can change. This post is general information, not tax or accounting advice.</p>
+  </div>
+</article>
+
+
+<footer style="background:#ffffff; border-top:1px solid #e5e8ec; padding:28px 24px; margin-top:40px">
+  <div style="max-width:1000px; margin:0 auto; display:flex; flex-wrap:wrap; gap:10px; align-items:center; justify-content:space-between; font-size:14px; color:#8d949e">
+    <span>&copy; 2026 Jeel Kakadiya. All rights reserved.</span>
+    <span style="font-family:'IBM Plex Mono',monospace; font-size:12px; letter-spacing:0.1em; text-transform:uppercase">Freelance developer · Phoenix, AZ</span>
+  </div>
+</footer>
+</div>
+</body>
+</html>
