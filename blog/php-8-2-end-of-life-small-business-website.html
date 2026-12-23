@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<title>PHP 8.2 End of Life: What Your Website Needs Now · Jeel Kakadiya</title>
+<meta name="description" content="PHP 8.2 end of life is December 31, 2026. How to check your business website, what to ask your host, and how to update without breaking it.">
+<link rel="canonical" href="https://www.jeelkakadiya.com/blog/php-8-2-end-of-life-small-business-website">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-5BG9Y5WFEK"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-5BG9Y5WFEK');
+</script>
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Jeel Kakadiya">
+<meta property="og:title" content="PHP 8.2 End of Life: What Your Website Needs Now">
+<meta property="og:description" content="PHP 8.2 end of life is December 31, 2026. How to check your business website, what to ask your host, and how to update without breaking it.">
+<meta property="og:url" content="https://www.jeelkakadiya.com/blog/php-8-2-end-of-life-small-business-website">
+<meta property="og:image" content="https://www.jeelkakadiya.com/assets/og-image-v4.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="PHP 8.2 End of Life: What Your Website Needs Now">
+<meta name="twitter:description" content="The software behind many business websites loses security fixes on December 31. How to check yours, what to ask your host, and how to update safely.">
+<meta name="twitter:image" content="https://www.jeelkakadiya.com/assets/og-image-v4.png">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "PHP 8.2 End of Life: What Your Website Needs Now",
+  "description": "PHP 8.2 end of life is December 31, 2026. How to check your business website, what to ask your host, and how to update without breaking it.",
+  "image": "https://www.jeelkakadiya.com/assets/og-image-v4.png",
+  "datePublished": "2026-12-23",
+  "dateModified": "2026-12-23",
+  "author": { "@type": "Person", "name": "Jeel Kakadiya", "url": "https://www.jeelkakadiya.com/" },
+  "publisher": { "@type": "Person", "name": "Jeel Kakadiya" },
+  "about": { "@type": "Thing", "name": "PHP 8.2 end of life and small business website updates" },
+  "mainEntityOfPage": "https://www.jeelkakadiya.com/blog/php-8-2-end-of-life-small-business-website"
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; font-family: Poppins, system-ui, sans-serif; background: #ffffff; color: #101720; -webkit-font-smoothing: antialiased; }
+  a { color: #0e7c6f; text-decoration: none; }
+  img { max-width: 100%; }
+  h1, h2, h3 { font-family: 'Poppins', system-ui, sans-serif; }
+  .nav-link { color: #3f4855; transition: color .2s ease; }
+  .nav-link:hover { color: #0e7c6f; }
+  .prose { max-width: 720px; margin: 0 auto; padding: 0 24px; }
+  .prose p { font-size: 18px; line-height: 1.78; color: #374151; margin: 0 0 22px; }
+  .prose h2 { font-size: clamp(23px,3vw,29px); font-weight: 600; letter-spacing: -0.02em; color: #101720; margin: 46px 0 14px; }
+  .prose h3 { font-size: 20px; font-weight: 600; color: #101720; margin: 30px 0 8px; }
+  .prose ul { margin: 0 0 22px; padding: 0; list-style: none; }
+  .prose li { font-size: 18px; line-height: 1.7; color: #374151; margin: 0 0 12px; position: relative; padding-left: 22px; }
+  .prose li::before { content: ""; position: absolute; left: 2px; top: 11px; width: 7px; height: 7px; border-radius: 50%; background: #0e7c6f; }
+  .prose strong { color: #101720; font-weight: 600; }
+  .prose blockquote { margin: 28px 0; padding: 4px 0 4px 22px; border-left: 3px solid #0e7c6f; color: #1a2230; font-size: 20px; font-weight: 500; line-height: 1.55; }
+  .btn-primary { background:#0f1720; color:#ffffff; transition: background .2s ease, transform .2s ease; }
+  .btn-primary:hover { background:#0e7c6f; transform: translateX(2px); }
+
+  /* visuals */
+  .viz { margin: 30px 0; border: 1px solid #e7e9ec; border-radius: 16px; padding: 24px 22px; background: #fafbfc; }
+  .viz-label { font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #8d949e; margin-bottom: 18px; }
+  .viz-note { font-size: 15px; line-height: 1.6; color: #5c6470; margin: 16px 0 0; }
+  .check { list-style: none; margin: 0; padding: 0; }
+  .check li { position: relative; padding-left: 34px; font-size: 16px; line-height: 1.5; color: #39414d; margin: 0 0 16px; }
+  .check li:last-child { margin-bottom: 0; }
+  .check li::before { content: ""; position: absolute; left: 0; top: -1px; width: 22px; height: 22px; border-radius: 6px; background: #e9f6f3; }
+  .check li::after { content: ""; position: absolute; left: 7px; top: 3px; width: 6px; height: 11px; border: solid #0e7c6f; border-width: 0 2.5px 2.5px 0; transform: rotate(42deg); }
+  .check li strong { color: #101720; font-weight: 600; }
+  .cmp-scroll { overflow-x: auto; margin: 6px 0 4px; -webkit-overflow-scrolling: touch; }
+  table.cmp { width: 100%; min-width: 560px; border-collapse: collapse; font-size: 15px; }
+  table.cmp th, table.cmp td { text-align: left; padding: 13px 14px; border-bottom: 1px solid #eceef1; vertical-align: top; line-height: 1.5; }
+  table.cmp thead th { font-family: 'IBM Plex Mono', monospace; font-size: 11px; text-transform: uppercase; letter-spacing: 0.07em; color: #8d949e; font-weight: 500; }
+  table.cmp td:first-child, table.cmp th:first-child { font-weight: 600; color: #101720; width: 22%; }
+  table.cmp td { color: #4a5360; }
+  .picks { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 26px 0; }
+  .pick { border: 1px solid #e7e9ec; border-radius: 16px; padding: 22px 22px 8px; background: #ffffff; }
+  .pick.good { border-color: rgba(14,124,111,0.3); background: #f4fbf9; }
+  .pick.bad { border-color: rgba(200,74,62,0.28); background: #fdf5f4; }
+  .pick-h { font-weight: 700; font-size: 17px; letter-spacing: -0.01em; color: #101720; margin-bottom: 12px; }
+  .pick.good .pick-h { color: #0b675c; }
+  .pick.bad .pick-h { color: #b24134; }
+  .pick ul { margin: 0; padding: 0; list-style: none; }
+  .pick li { position: relative; padding-left: 20px; font-size: 15px; line-height: 1.55; color: #44505c; margin: 0 0 12px; }
+  .pick li::before { content: ""; position: absolute; left: 0; top: 8px; width: 6px; height: 6px; border-radius: 50%; background: #7a8699; }
+  .pick.good li::before { background: #0e7c6f; }
+  .pick.bad li::before { background: #cf6054; }
+
+  @media (min-width: 900px) { .viz, .picks { margin-left: -64px; margin-right: -64px; } }
+  @media (max-width: 640px) { .picks { grid-template-columns: 1fr; } }
+  @media (max-width: 700px) { .nav-links-desktop { display:none; } }
+</style>
+</head>
+<body>
+<div style="width:100%; overflow-x:hidden">
+
+<nav style="position:sticky; top:0; z-index:50; background:rgba(255,255,255,0.92); backdrop-filter:blur(10px); border-bottom:1px solid #ececec">
+  <div style="max-width:1000px; margin:0 auto; padding:0 24px; height:62px; display:flex; align-items:center; justify-content:space-between">
+    <a href="/" style="font-size:22px; font-weight:700; letter-spacing:-0.02em; color:#101720; display:flex; align-items:baseline; gap:6px">Jeel K<span style="width:7px; height:7px; border-radius:50%; background:#0e7c6f; display:inline-block"></span></a>
+    <div class="nav-links-desktop" style="display:flex; align-items:center; gap:34px; font-size:15px">
+      <a href="/#projects" class="nav-link">Projects</a>
+      <a href="/#services" class="nav-link">Services</a>
+      <a href="/blog" class="nav-link">Blog</a>
+      <a href="/#contact" class="nav-link">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<article style="padding:64px 0 40px">
+  <div class="prose">
+    <a href="/blog" style="font-family:'IBM Plex Mono',monospace; font-size:12px; letter-spacing:0.14em; text-transform:uppercase; color:#0e7c6f">&larr; Blog</a>
+    <h1 style="font-size:clamp(32px,5vw,48px); line-height:1.1; font-weight:700; letter-spacing:-0.03em; margin:18px 0 0; color:#101720">PHP 8.2 End of Life: What Your Website Needs Now</h1>
+    <div style="display:flex; flex-wrap:wrap; gap:8px 16px; align-items:center; margin-top:18px; font-size:14px; color:#8d949e; font-family:'IBM Plex Mono',monospace">
+      <span>Dec 23, 2026</span><span>·</span><span>7 min read</span><span>·</span><span>Jeel Kakadiya</span>
+    </div>
+  </div>
+
+  <div class="prose" style="margin-top:40px">
+    <p><strong>Short answer:</strong> PHP 8.2 end of life is December 31, 2026. PHP is the software that runs many business websites, including every WordPress site. Your site will not switch off that day. But the people who make PHP will stop fixing security problems in version 8.2. Check your version now. If it is 8.2 or older, plan a tested update.</p>
+
+    <h2>Key takeaways</h2>
+    <ul>
+      <li>Security fixes for PHP 8.2 stop on December 31, 2026, according to <a href="https://www.php.net/supported-versions.php" target="_blank" rel="noopener">PHP's official schedule</a>.</li>
+      <li>Versions 8.1 and older are already past their end dates.</li>
+      <li>WordPress <a href="https://wordpress.org/about/requirements/" target="_blank" rel="noopener">recommends PHP 8.3 or greater</a>. Its handbook for hosting companies recommends <a href="https://make.wordpress.org/hosting/handbook/server-environment/" target="_blank" rel="noopener">8.4 or later for live sites</a>.</li>
+      <li>Do not just change the version and hope. Back up, check your plugins, test, then switch.</li>
+    </ul>
+
+    <h2>What does PHP 8.2 end of life mean for your business?</h2>
+    <p>Think of PHP as the engine under your website. Your pages, contact form and online store may all depend on it, and you never see it.</p>
+    <p>Each PHP version is looked after for a fixed time. For 8.2, normal repairs stopped at the end of 2024. Since then it has received security fixes only. Those stop on December 31, 2026.</p>
+    <p>The next day, nothing will look different. <a href="https://cloudlinux.com/blog/php-8-2-eol" target="_blank" rel="noopener">CloudLinux</a>, a company that sells patches for old PHP versions, says the same: the sites keep running. That is what makes it easy to miss. If someone finds a new security hole in 8.2 after that date, the PHP project will not fix it.</p>
+    <p>For a business, the risk is to whatever your site touches: customer messages, logins, orders and your good name.</p>
+
+    <h2>Is this a real risk, or just a date?</h2>
+    <p>There is a recent example. On October 21, 2026, the PHP project <a href="https://www.php.net/news/2026-10-21-5/security-advisory-critical-remote-code-execution-vulnerabilities-update-now" target="_blank" rel="noopener">fixed two critical security holes</a>. They could let an attacker run their own code on a website's server without logging in.</p>
+    <p>Versions 8.2 to 8.5 got a fixed release that day. For 8.1 and older, the PHP project said those versions no longer receive updates. It told owners to ask their vendor about a fix, or move to a supported version.</p>
+    <p>After December 31, version 8.2 joins that second group.</p>
+
+    <h2>How do you check your website's PHP version?</h2>
+    <p>If your site runs on WordPress, it takes a few clicks:</p>
+    <ul>
+      <li><strong>Click 1:</strong> Log in to your WordPress dashboard.</li>
+      <li><strong>Click 2:</strong> Go to <strong>Tools</strong>, then <strong>Site Health</strong>, then the <strong>Info</strong> tab.</li>
+      <li><strong>Click 3:</strong> Open the <strong>Server</strong> section and find <strong>PHP version</strong>.</li>
+    </ul>
+    <p>WordPress explains the <a href="https://wordpress.org/documentation/article/site-health-screen/" target="_blank" rel="noopener">Site Health screen here</a>. The Status tab can also warn you when your PHP is out of date.</p>
+    <p>You will see a number like 8.2.37. Read it in two parts:</p>
+
+    <div class="viz">
+      <div class="viz-label">How to read your PHP version</div>
+      <svg viewBox="0 0 380 214" role="img" aria-labelledby="ver-t" style="display:block; width:100%; max-width:440px; margin:0 auto; font-family:Poppins,system-ui,sans-serif">
+        <title id="ver-t">The PHP version number 8.2.37 split in two. The first part, 8.2, is the version and tells you if it still gets security fixes. The last part, 37, is the repair number and tells you if you have the latest fixes.</title>
+        <text x="196" y="74" text-anchor="end" font-size="76" font-weight="700" fill="#0b675c">8.2</text>
+        <text x="198" y="74" font-size="76" font-weight="700" fill="#b24134">.37</text>
+        <path d="M82 92 v10 h108 v-10 M136 102 L98 132" fill="none" stroke="#0e7c6f" stroke-width="2.5"/>
+        <path d="M218 92 v10 h92 v-10 M264 102 L284 132" fill="none" stroke="#cf6054" stroke-width="2.5"/>
+        <text x="94" y="154" text-anchor="middle" font-size="17" font-weight="600" fill="#101720">The version</text>
+        <text x="94" y="177" text-anchor="middle" font-size="14" fill="#4a5360">Does it still get</text>
+        <text x="94" y="196" text-anchor="middle" font-size="14" fill="#4a5360">security fixes?</text>
+        <text x="286" y="154" text-anchor="middle" font-size="17" font-weight="600" fill="#101720">The repair number</text>
+        <text x="286" y="177" text-anchor="middle" font-size="14" fill="#4a5360">Do you have the</text>
+        <text x="286" y="196" text-anchor="middle" font-size="14" fill="#4a5360">latest fixes?</text>
+      </svg>
+    </div>
+
+    <p>The last number matters even on a newer version. The latest releases today, <a href="https://www.php.net/news/2026-12-17-1/php-8-2-37-php-8-3-38-php-8-4-29-php-8-5-14-and-php-8-6-1-released" target="_blank" rel="noopener">published December 17</a>, are 8.2.37, 8.3.38, 8.4.29, 8.5.14 and 8.6.1. If your last number is lower, ask your host. Some hosting systems add the security fix without changing the number, so a lower number is a reason to ask, not proof of a problem.</p>
+    <p>If your site is not on WordPress, or you do not have a login, send this to whoever hosts or manages it:</p>
+    <blockquote>Which PHP version does our website run on today, and does it have the latest security fixes? If it is 8.2 or older, what is your plan and date for updating it?</blockquote>
+    <p>If the answer is "we do not use PHP", this deadline is not about your website.</p>
+
+    <h2>Which PHP version should you move to?</h2>
+    <p>These are the dates <a href="https://www.php.net/supported-versions.php" target="_blank" rel="noopener">php.net lists</a> today. The advice and the colored labels are mine.</p>
+
+    <div class="viz">
+      <div class="viz-label">When security fixes end</div>
+      <div style="display:grid; gap:10px">
+        <div style="display:flex; align-items:center; gap:14px; background:#ffffff; border:1px solid #e7e9ec; border-radius:12px; padding:13px 14px">
+          <div style="flex:0 0 58px; font-size:25px; line-height:1; font-weight:700; letter-spacing:-0.02em; color:#101720">8.1<span style="display:block; font-size:12px; font-weight:500; letter-spacing:0; color:#5c6470; margin-top:3px">and older</span></div>
+          <div style="flex:1 1 auto; min-width:0"><div style="font-size:15px; font-weight:600; line-height:1.4; color:#101720">Already ended</div><div style="font-size:14px; line-height:1.45; color:#4a5360">Update as soon as you safely can</div></div>
+          <div style="flex:0 0 auto; background:#fbe3e0; color:#a23529; font-size:12px; font-weight:600; padding:5px 10px; border-radius:999px; white-space:nowrap">Ended</div>
+        </div>
+        <div style="display:flex; align-items:center; gap:14px; background:#fffdf5; border:2px solid #d9a520; border-radius:12px; padding:13px 14px">
+          <div style="flex:0 0 58px; font-size:25px; line-height:1; font-weight:700; letter-spacing:-0.02em; color:#101720">8.2</div>
+          <div style="flex:1 1 auto; min-width:0"><div style="font-size:15px; font-weight:600; line-height:1.4; color:#101720">Dec 31, 2026</div><div style="font-size:14px; line-height:1.45; color:#4a5360">Plan your update now</div></div>
+          <div style="flex:0 0 auto; background:#fdf0cf; color:#7a5200; font-size:12px; font-weight:600; padding:5px 10px; border-radius:999px; white-space:nowrap">Ending</div>
+        </div>
+        <div style="display:flex; align-items:center; gap:14px; background:#ffffff; border:1px solid #e7e9ec; border-radius:12px; padding:13px 14px">
+          <div style="flex:0 0 58px; font-size:25px; line-height:1; font-weight:700; letter-spacing:-0.02em; color:#101720">8.3</div>
+          <div style="flex:1 1 auto; min-width:0"><div style="font-size:15px; font-weight:600; line-height:1.4; color:#101720">Dec 31, 2027</div><div style="font-size:14px; line-height:1.45; color:#4a5360">Fine for now, plan the next step</div></div>
+          <div style="flex:0 0 auto; background:#eceff3; color:#3f4855; font-size:12px; font-weight:600; padding:5px 10px; border-radius:999px; white-space:nowrap">OK for now</div>
+        </div>
+        <div style="display:flex; align-items:center; gap:14px; background:#ffffff; border:1px solid #e7e9ec; border-radius:12px; padding:13px 14px">
+          <div style="flex:0 0 58px; font-size:25px; line-height:1; font-weight:700; letter-spacing:-0.02em; color:#101720">8.4</div>
+          <div style="flex:1 1 auto; min-width:0"><div style="font-size:15px; font-weight:600; line-height:1.4; color:#101720">Dec 31, 2028</div><div style="font-size:14px; line-height:1.45; color:#4a5360">A good target</div></div>
+          <div style="flex:0 0 auto; background:#e9f6f3; color:#0b675c; font-size:12px; font-weight:600; padding:5px 10px; border-radius:999px; white-space:nowrap">Good target</div>
+        </div>
+        <div style="display:flex; align-items:center; gap:14px; background:#ffffff; border:1px solid #e7e9ec; border-radius:12px; padding:13px 14px">
+          <div style="flex:0 0 58px; font-size:25px; line-height:1; font-weight:700; letter-spacing:-0.02em; color:#101720">8.5</div>
+          <div style="flex:1 1 auto; min-width:0"><div style="font-size:15px; font-weight:600; line-height:1.4; color:#101720">Dec 31, 2029</div><div style="font-size:14px; line-height:1.45; color:#4a5360">Good if your theme and plugins support it</div></div>
+          <div style="flex:0 0 auto; background:#e9f6f3; color:#0b675c; font-size:12px; font-weight:600; padding:5px 10px; border-radius:999px; white-space:nowrap">Good target</div>
+        </div>
+        <div style="display:flex; align-items:center; gap:14px; background:#ffffff; border:1px solid #e7e9ec; border-radius:12px; padding:13px 14px">
+          <div style="flex:0 0 58px; font-size:25px; line-height:1; font-weight:700; letter-spacing:-0.02em; color:#101720">8.6</div>
+          <div style="flex:1 1 auto; min-width:0"><div style="font-size:15px; font-weight:600; line-height:1.4; color:#101720">Dec 31, 2030</div><div style="font-size:14px; line-height:1.45; color:#4a5360">Released November 2026, check support first</div></div>
+          <div style="flex:0 0 auto; background:#eceff3; color:#3f4855; font-size:12px; font-weight:600; padding:5px 10px; border-radius:999px; white-space:nowrap">Very new</div>
+        </div>
+      </div>
+    </div>
+
+    <p>Moving from 8.2 to 8.3 buys you one year. If your site and plugins work on 8.4, you get two years before you have to do this again.</p>
+    <p>WordPress itself is ready. The WordPress team says <a href="https://make.wordpress.org/core/2026/05/22/php-support-clarification-2026/" target="_blank" rel="noopener">WordPress 6.8 and later fully support PHP 8.4</a>. For PHP 8.5 you need WordPress 6.9 or later. PHP 8.6 is only a month old, and WordPress 7.2 is the first version to officially support it, says the <a href="https://make.wordpress.org/hosting/handbook/server-environment/" target="_blank" rel="noopener">WordPress hosting handbook</a>.</p>
+    <p>The part to check is everything added on top: your theme (the design) and your plugins (the add-ons).</p>
+
+    <h2>How do you update PHP on WordPress without breaking your site?</h2>
+    <p>These steps are based on the <a href="https://wordpress.org/support/update-php/" target="_blank" rel="noopener">official WordPress guide to updating PHP</a>, with a few additions from me:</p>
+    <ul>
+      <li><strong>Step 1: Back up the whole site.</strong> A backup is a full copy you can go back to. Make sure someone knows how to restore it.</li>
+      <li><strong>Step 2: Update WordPress, your theme and your plugins.</strong> Then check that the site still works.</li>
+      <li><strong>Step 3: Look for abandoned plugins.</strong> If a plugin has not been updated in a long time, and its developer cannot confirm it works on newer PHP, replace it.</li>
+      <li><strong>Step 4: Test on a copy first.</strong> Ask your host for a "staging" site. That is a private copy of your website where mistakes do not hurt anyone.</li>
+      <li><strong>Step 5: Switch the version.</strong> Many hosts let you do this in your hosting settings. If not, ask them to do it.</li>
+      <li><strong>Step 6: Test the live site.</strong> Use the checklist below.</li>
+      <li><strong>Step 7: Keep a way back.</strong> If something breaks, go back to the old version for a short time while you fix the cause.</li>
+    </ul>
+
+    <div class="viz">
+      <div class="viz-label">Right after the switch, test what earns you money</div>
+      <ul class="check">
+        <li><strong>Contact form:</strong> send a test message and check that the email arrives.</li>
+        <li><strong>Orders:</strong> place a test order, from the cart to the confirmation email.</li>
+        <li><strong>Bookings:</strong> book a test appointment, then cancel it.</li>
+        <li><strong>Logins:</strong> sign in as a customer and as staff.</li>
+        <li><strong>Phone view:</strong> open your main pages on a phone.</li>
+        <li><strong>Error messages:</strong> look for warnings or blank areas on your busiest pages.</li>
+      </ul>
+    </div>
+
+    <p>Do not switch late on a busy day with nobody around to test. A broken contact form makes no noise. You may only notice that fewer people write to you. Quiet problems like that are one way <a href="/blog/why-your-website-is-losing-customers">websites lose customers</a>.</p>
+
+    <h2>What if you cannot update before December 31?</h2>
+    <p>Do not panic, and do not rush an untested change onto a live store. Do these three things instead:</p>
+    <ul>
+      <li><strong>Ask your host in writing</strong> whether they will keep adding security fixes to PHP 8.2, and until when. Some companies, including CloudLinux, sell patched versions of old PHP. Do not assume your host uses one.</li>
+      <li><strong>Set a real update date</strong> in your calendar, with one named person responsible.</li>
+      <li><strong>Keep WordPress and your plugins updated</strong>, and keep recent backups.</li>
+    </ul>
+    <p>Treat extra patching as a short bridge. It does not fix an old plugin that will block you later.</p>
+
+    <h2>Who should own this in a small business?</h2>
+    <p>It is easy for the answer to be "nobody". The person who built the site may have moved on. The host looks after the server. The plugins belong to no one in particular.</p>
+    <p>Pick one owner and write down four things: who hosts the site, who has the logins, where the backups are, and when updates happen. That one page will help you long after this deadline. It is also a good moment to check whether your site is <a href="/blog/website-ready-for-ai-agents">ready for AI agents</a>, the AI helpers that visit websites for a customer.</p>
+
+    <h2>FAQ</h2>
+    <h3>Will my website stop working on January 1, 2027?</h3>
+    <p>Not because of this date. The risk is that the PHP project will no longer fix new security problems in PHP 8.2. Your host may have its own deadline, so ask.</p>
+    <h3>Is PHP 8.3 good enough?</h3>
+    <p>Yes for now. It meets the WordPress recommendation and gets security fixes until December 31, 2027. PHP 8.4 gives you one more year.</p>
+    <h3>Does updating WordPress also update PHP?</h3>
+    <p>Do not count on it. They are two separate things. PHP is installed on your hosting server, so it is changed in your hosting settings or by your host.</p>
+    <h3>Can I update PHP myself?</h3>
+    <p>Often yes, if your host gives you a version setting. If your site takes orders or bookings, or has custom code, have someone test it on a copy first.</p>
+    <h3>Is this only a WordPress problem?</h3>
+    <p>No. Any website or internal tool that runs on PHP 8.2 has the same date.</p>
+
+    <h2>Not sure what your website runs on?</h2>
+    <p>I build and look after business websites. My <a href="/website-development">website development page</a> explains how I work. If you do not know what your site runs on or who should update it, tell me what you have now. We start with a free scoping call.</p>
+
+    <div style="margin:36px 0 8px">
+      <a href="/#contact" class="btn-primary" style="display:inline-flex; align-items:center; gap:10px; font-size:16px; font-weight:600; padding:15px 28px; border-radius:999px">Book a free call <span>&#8594;</span></a>
+    </div>
+
+    <p style="font-size:14px; color:#8d949e; margin-top:36px">Sources: <a href="https://www.php.net/supported-versions.php" target="_blank" rel="noopener">PHP, supported versions</a>; <a href="https://www.php.net/eol.php" target="_blank" rel="noopener">PHP, unsupported versions</a>; <a href="https://www.php.net/news/2026-10-21-5/security-advisory-critical-remote-code-execution-vulnerabilities-update-now" target="_blank" rel="noopener">PHP, security advisory (Oct 21, 2026)</a>; <a href="https://www.php.net/news/2026-12-17-1/php-8-2-37-php-8-3-38-php-8-4-29-php-8-5-14-and-php-8-6-1-released" target="_blank" rel="noopener">PHP, latest releases (Dec 17, 2026)</a>; <a href="https://wordpress.org/about/requirements/" target="_blank" rel="noopener">WordPress, requirements</a>; <a href="https://make.wordpress.org/hosting/handbook/server-environment/" target="_blank" rel="noopener">WordPress, hosting handbook</a>; <a href="https://wordpress.org/support/update-php/" target="_blank" rel="noopener">WordPress, updating PHP</a>; <a href="https://wordpress.org/documentation/article/site-health-screen/" target="_blank" rel="noopener">WordPress, Site Health screen</a>; <a href="https://make.wordpress.org/core/2026/05/22/php-support-clarification-2026/" target="_blank" rel="noopener">WordPress, PHP support (May 22, 2026)</a>; <a href="https://cloudlinux.com/blog/php-8-2-eol" target="_blank" rel="noopener">CloudLinux, PHP 8.2 end of life</a>. Sources checked on December 23, 2026. Version numbers and dates can change.</p>
+  </div>
+</article>
+
+
+<footer style="background:#ffffff; border-top:1px solid #e5e8ec; padding:28px 24px; margin-top:40px">
+  <div style="max-width:1000px; margin:0 auto; display:flex; flex-wrap:wrap; gap:10px; align-items:center; justify-content:space-between; font-size:14px; color:#8d949e">
+    <span>&copy; 2026 Jeel Kakadiya. All rights reserved.</span>
+    <span style="font-family:'IBM Plex Mono',monospace; font-size:12px; letter-spacing:0.1em; text-transform:uppercase">Freelance developer · Phoenix, AZ</span>
+  </div>
+</footer>
+</div>
+</body>
+</html>
