@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<title>AI and MLS Data: What Should Your Brokerage Check Now? · Jeel Kakadiya</title>
+<meta name="description" content="AI and MLS data rules are changing. Five checks for brokers and team leads: where listings go, which AI tools see them, and what your website allows.">
+<link rel="canonical" href="https://www.jeelkakadiya.com/blog/ai-and-mls-data-brokerage-checklist">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-5BG9Y5WFEK"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-5BG9Y5WFEK');
+</script>
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Jeel Kakadiya">
+<meta property="og:title" content="AI and MLS Data: What Should Your Brokerage Check Now?">
+<meta property="og:description" content="AI and MLS data rules are changing. Five checks for brokers and team leads: where listings go, which AI tools see them, and what your website allows.">
+<meta property="og:url" content="https://www.jeelkakadiya.com/blog/ai-and-mls-data-brokerage-checklist">
+<meta property="og:image" content="https://www.jeelkakadiya.com/assets/og-image-v4.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AI and MLS Data: What Should Your Brokerage Check Now?">
+<meta name="twitter:description" content="A large Texas MLS and Zillow just wrote AI limits into a data license. Five plain checks for brokers before listings go into an AI tool.">
+<meta name="twitter:image" content="https://www.jeelkakadiya.com/assets/og-image-v4.png">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "AI and MLS Data: What Should Your Brokerage Check Now?",
+  "description": "AI and MLS data rules are changing. Five checks for brokers and team leads: where listings go, which AI tools see them, and what your website allows.",
+  "image": "https://www.jeelkakadiya.com/assets/og-image-v4.png",
+  "datePublished": "2026-12-23",
+  "dateModified": "2026-12-23",
+  "author": { "@type": "Person", "name": "Jeel Kakadiya", "url": "https://www.jeelkakadiya.com/" },
+  "publisher": { "@type": "Person", "name": "Jeel Kakadiya" },
+  "about": { "@type": "Thing", "name": "AI use of MLS listing data by real estate brokerages" },
+  "mainEntityOfPage": "https://www.jeelkakadiya.com/blog/ai-and-mls-data-brokerage-checklist"
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; font-family: Poppins, system-ui, sans-serif; background: #ffffff; color: #101720; -webkit-font-smoothing: antialiased; }
+  a { color: #0e7c6f; text-decoration: none; }
+  img { max-width: 100%; }
+  h1, h2, h3 { font-family: 'Poppins', system-ui, sans-serif; }
+  .nav-link { color: #3f4855; transition: color .2s ease; }
+  .nav-link:hover { color: #0e7c6f; }
+  .prose { max-width: 720px; margin: 0 auto; padding: 0 24px; }
+  .prose p { font-size: 18px; line-height: 1.78; color: #374151; margin: 0 0 22px; }
+  .prose h2 { font-size: clamp(23px,3vw,29px); font-weight: 600; letter-spacing: -0.02em; color: #101720; margin: 46px 0 14px; }
+  .prose h3 { font-size: 20px; font-weight: 600; color: #101720; margin: 30px 0 8px; }
+  .prose ul { margin: 0 0 22px; padding: 0; list-style: none; }
+  .prose li { font-size: 18px; line-height: 1.7; color: #374151; margin: 0 0 12px; position: relative; padding-left: 22px; }
+  .prose li::before { content: ""; position: absolute; left: 2px; top: 11px; width: 7px; height: 7px; border-radius: 50%; background: #0e7c6f; }
+  .prose strong { color: #101720; font-weight: 600; }
+  .prose blockquote { margin: 28px 0; padding: 4px 0 4px 22px; border-left: 3px solid #0e7c6f; color: #1a2230; font-size: 20px; font-weight: 500; line-height: 1.55; }
+  .btn-primary { background:#0f1720; color:#ffffff; transition: background .2s ease, transform .2s ease; }
+  .btn-primary:hover { background:#0e7c6f; transform: translateX(2px); }
+
+  /* visuals */
+  .viz { margin: 30px 0; border: 1px solid #e7e9ec; border-radius: 16px; padding: 24px 22px; background: #fafbfc; }
+  .viz-label { font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #8d949e; margin-bottom: 18px; }
+  .viz-note { font-size: 15px; line-height: 1.6; color: #5c6470; margin: 16px 0 0; }
+  .check { list-style: none; margin: 0; padding: 0; }
+  .check li { position: relative; padding-left: 34px; font-size: 16px; line-height: 1.5; color: #39414d; margin: 0 0 16px; }
+  .check li:last-child { margin-bottom: 0; }
+  .check li::before { content: ""; position: absolute; left: 0; top: -1px; width: 22px; height: 22px; border-radius: 6px; background: #e9f6f3; }
+  .check li::after { content: ""; position: absolute; left: 7px; top: 3px; width: 6px; height: 11px; border: solid #0e7c6f; border-width: 0 2.5px 2.5px 0; transform: rotate(42deg); }
+  .check li strong { color: #101720; font-weight: 600; }
+  .cmp-scroll { overflow-x: auto; margin: 6px 0 4px; -webkit-overflow-scrolling: touch; }
+  table.cmp { width: 100%; min-width: 560px; border-collapse: collapse; font-size: 15px; }
+  table.cmp th, table.cmp td { text-align: left; padding: 13px 14px; border-bottom: 1px solid #eceef1; vertical-align: top; line-height: 1.5; }
+  table.cmp thead th { font-family: 'IBM Plex Mono', monospace; font-size: 11px; text-transform: uppercase; letter-spacing: 0.07em; color: #8d949e; font-weight: 500; }
+  table.cmp td:first-child, table.cmp th:first-child { font-weight: 600; color: #101720; width: 22%; }
+  table.cmp td { color: #4a5360; }
+  .picks { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 26px 0; }
+  .pick { border: 1px solid #e7e9ec; border-radius: 16px; padding: 22px 22px 8px; background: #ffffff; }
+  .pick.good { border-color: rgba(14,124,111,0.3); background: #f4fbf9; }
+  .pick.bad { border-color: rgba(200,74,62,0.28); background: #fdf5f4; }
+  .pick-h { font-weight: 700; font-size: 17px; letter-spacing: -0.01em; color: #101720; margin-bottom: 12px; }
+  .pick.good .pick-h { color: #0b675c; }
+  .pick.bad .pick-h { color: #b24134; }
+  .pick ul { margin: 0; padding: 0; list-style: none; }
+  .pick li { position: relative; padding-left: 20px; font-size: 15px; line-height: 1.55; color: #44505c; margin: 0 0 12px; }
+  .pick li::before { content: ""; position: absolute; left: 0; top: 8px; width: 6px; height: 6px; border-radius: 50%; background: #7a8699; }
+  .pick.good li::before { background: #0e7c6f; }
+  .pick.bad li::before { background: #cf6054; }
+
+  @media (min-width: 900px) { .viz, .picks { margin-left: -64px; margin-right: -64px; } }
+  @media (max-width: 640px) { .picks { grid-template-columns: 1fr; } }
+  @media (max-width: 700px) { .nav-links-desktop { display:none; } }
+</style>
+</head>
+<body>
+<div style="width:100%; overflow-x:hidden">
+
+<nav style="position:sticky; top:0; z-index:50; background:rgba(255,255,255,0.92); backdrop-filter:blur(10px); border-bottom:1px solid #ececec">
+  <div style="max-width:1000px; margin:0 auto; padding:0 24px; height:62px; display:flex; align-items:center; justify-content:space-between">
+    <a href="/" style="font-size:22px; font-weight:700; letter-spacing:-0.02em; color:#101720; display:flex; align-items:baseline; gap:6px">Jeel K<span style="width:7px; height:7px; border-radius:50%; background:#0e7c6f; display:inline-block"></span></a>
+    <div class="nav-links-desktop" style="display:flex; align-items:center; gap:34px; font-size:15px">
+      <a href="/#projects" class="nav-link">Projects</a>
+      <a href="/#services" class="nav-link">Services</a>
+      <a href="/blog" class="nav-link">Blog</a>
+      <a href="/#contact" class="nav-link">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<article style="padding:64px 0 40px">
+  <div class="prose">
+    <a href="/blog" style="font-family:'IBM Plex Mono',monospace; font-size:12px; letter-spacing:0.14em; text-transform:uppercase; color:#0e7c6f">&larr; Blog</a>
+    <h1 style="font-size:clamp(32px,5vw,48px); line-height:1.1; font-weight:700; letter-spacing:-0.03em; margin:18px 0 0; color:#101720">AI and MLS Data: What Should Your Brokerage Check Now?</h1>
+    <div style="display:flex; flex-wrap:wrap; gap:8px 16px; align-items:center; margin-top:18px; font-size:14px; color:#8d949e; font-family:'IBM Plex Mono',monospace">
+      <span>Dec 23, 2026</span><span>·</span><span>8 min read</span><span>·</span><span>Jeel Kakadiya</span>
+    </div>
+  </div>
+
+  <div class="prose" style="margin-top:40px">
+    <p><strong>Short answer:</strong> AI and MLS data can work together, but only as far as your MLS rules and data licenses allow. (An MLS is the shared database where agents post homes for sale. A data license is the contract that says who may use that data, and how.) Before anyone on your team pastes listings into an AI tool, find out what your MLS permits, which tools can see the data, and who else receives it.</p>
+
+    <h2>Key takeaways</h2>
+    <ul>
+      <li>On December 17, 2026, a large Texas MLS and Zillow announced a data license written with AI in mind.</li>
+      <li>Rules differ by MLS. At least one bans AI training on its data, and some other AI uses, without written permission.</li>
+      <li>Check which AI tools and browser add-ons your staff use with listing data.</li>
+      <li>On your website, blocking AI training and blocking AI search are two different settings.</li>
+      <li>You can start with a one page list of where your listing data goes.</li>
+    </ul>
+
+    <h2>What just happened with AI and MLS data?</h2>
+    <p>North Texas Real Estate Information Systems (NTREIS) is an MLS based in Dallas with more than 53,000 subscribers. On December 17, 2026, it and Zillow Group <a href="https://www.realestatenews.com/2026/12/17/zillow-ntreis-partner-on-data-license-built-for-the-ai-era" target="_blank" rel="noopener">announced a new listing data license</a>, according to the news site Real Estate News.</p>
+    <p>The main rule is about passing data on. Zillow may not hand NTREIS data to outside AI companies to use for their own benefit, or to train their AI tools, unless NTREIS directly agrees. "Training" means feeding data to an AI so it learns from it.</p>
+    <p>The license covers the data inside Zillow's software and how listings appear on Zillow.com, Trulia and StreetEasy. It is not a ban on AI. The two organizations say agents should still be able to use AI tools. Zillow says it hopes more MLSs will take the same step.</p>
+    <p>So this one deal does not settle the question for everyone. It does show that "can AI use this listing data?" is now being written into contracts.</p>
+
+    <div class="viz">
+      <div class="viz-label">Three dates worth knowing</div>
+      <div style="max-width:600px; margin:0 auto; border-left:3px solid #bfe0da; padding-left:26px; display:grid; gap:26px">
+        <div style="position:relative"><span aria-hidden="true" style="position:absolute; left:-36px; top:3px; width:17px; height:17px; border-radius:50%; background:#ffffff; border:4px solid #0e7c6f"></span><div style="font-size:14px; font-weight:600; color:#0b675c">October 21, 2025</div><div style="font-size:17px; font-weight:600; color:#101720; margin:2px 0 4px">NAR responds to Zillow's app inside ChatGPT</div><div style="font-size:15px; line-height:1.55; color:#4a5360">AI is welcome if it follows MLS rules and data licenses. Each MLS must do its own check.</div></div>
+        <div style="position:relative"><span aria-hidden="true" style="position:absolute; left:-36px; top:3px; width:17px; height:17px; border-radius:50%; background:#ffffff; border:4px solid #0e7c6f"></span><div style="font-size:14px; font-weight:600; color:#0b675c">July 15, 2026</div><div style="font-size:17px; font-weight:600; color:#101720; margin:2px 0 4px">NAR's magazine reports on Metro MLS's AI policy</div><div style="font-size:15px; line-height:1.55; color:#4a5360">The Milwaukee MLS says no AI training on its data without written permission. This is the date of the article, not the date the policy began.</div></div>
+        <div style="position:relative"><span aria-hidden="true" style="position:absolute; left:-36px; top:3px; width:17px; height:17px; border-radius:50%; background:#0e7c6f; border:4px solid #0e7c6f"></span><div style="font-size:14px; font-weight:600; color:#0b675c">December 17, 2026</div><div style="font-size:17px; font-weight:600; color:#101720; margin:2px 0 4px">NTREIS and Zillow announce their license</div><div style="font-size:15px; line-height:1.55; color:#4a5360">Zillow may not pass the data to outside AI companies for their own benefit or for training unless the MLS agrees.</div></div>
+      </div>
+    </div>
+
+    <h2>Why should a broker or team lead care?</h2>
+    <p>Your listings carry your team's work: the photos, the descriptions, the details your agents collect.</p>
+    <p>Think of a data license like a lease. It says who can use the space and for what. If the lease was written before anyone thought of a certain use, you have to ask before you assume it is fine. AI is that new use. Can the data be kept? Can it be mixed with other data? Can it be used to train an AI?</p>
+    <p>The National Association of REALTORS (NAR) said in October 2025 that AI has the potential to serve consumers better, as long as it <a href="https://www.nar.realtor/news/real-estate-news/technology/listing-app-on-ai-platform-can-help-clients-but-must-comply-with-mls-policy" target="_blank" rel="noopener">follows MLS rules and data license agreements</a>. It also said each MLS is responsible for doing its own assessment. So the answer in your market may differ from the answer one state over.</p>
+
+    <h2>Can your agents put MLS listings into ChatGPT or other AI tools?</h2>
+    <p>It depends on your MLS. Check before you assume.</p>
+    <p>Here is one strict example. Metro MLS in Milwaukee says its data <a href="https://www.nar.realtor/news/aexperience/make-it-a-policy-to-protect-mls-data-from-ai-misuse" target="_blank" rel="noopener">cannot go into AI training or machine learning</a> without its express written permission. Its rule goes further than training. It also covers "AI processing of MLS data for predictive or generative capabilities". In plain words, that is AI that predicts things or creates new content. Breaking the rule counts as a material breach, which means a serious break of the contract.</p>
+    <p>So under a rule like that, "we only used it to write a description" may not be a safe answer. Ask first. Your own MLS may have different wording, or nothing written about AI yet.</p>
+    <p>There is a quieter risk too. Some AI browser add-ons (small extra tools installed in a web browser) may be able to read the page you have open. That could include a private listing screen. This is a general caution from me, not a finding about any one product. Know which add-ons are on your work computers and what they collect.</p>
+
+    <h2>Five checks to make this month</h2>
+    <p>You do not need a big project. Start with the first check and write down each answer.</p>
+    <ul>
+      <li><strong>Check 1: Read your MLS rules and data license.</strong> Search for "AI", "machine learning", "training" and "derivative" (something new made from the original data). If you find nothing, ask your MLS in writing what is allowed.</li>
+      <li><strong>Check 2: List where your listing data goes.</strong> Include your website, listing portals, your CRM (customer database), marketing tools and any vendor with access to your feed. Note who signed each agreement.</li>
+      <li><strong>Check 3: List the AI tools your team uses.</strong> Include free accounts and browser add-ons. Decide which are approved.</li>
+      <li><strong>Check 4: Ask vendors two questions.</strong> "Do you use our data to train AI?" and "Who else can receive it?" Get the answers in writing.</li>
+      <li><strong>Check 5: Write a one page rule for agents.</strong> Say what can go into an AI tool, what never can, and who to ask. Client details belong on the "never" list unless you have a clear reason and permission.</li>
+    </ul>
+    <p>For checks 2 to 4, a simple sheet is enough. Here is how it could look:</p>
+
+    <div class="viz">
+      <div class="viz-label">Example sheet, invented for this post</div>
+      <div class="cmp-scroll" tabindex="0" role="region" aria-label="Example listing data sheet">
+        <table class="cmp">
+          <thead><tr><th scope="col">Where data goes</th><th scope="col">Who signed</th><th scope="col">Used to train AI?</th><th scope="col">Next step</th></tr></thead>
+          <tbody>
+            <tr><td>Our website</td><td>Broker</td><td>Not sure</td><td>Ask the web developer which AI visitors are allowed</td></tr>
+            <tr><td>Marketing tool</td><td>Office manager</td><td>Vendor says no</td><td>Get that answer in writing</td></tr>
+            <tr><td>Free AI chat account</td><td>Nobody</td><td>Not sure</td><td>Pause listing data until the MLS answers</td></tr>
+            <tr><td>Browser add-on</td><td>Nobody</td><td>Not sure</td><td>Find out what it reads, or remove it</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div style="font-size:15px; line-height:1.6; color:#5c6470; margin:16px 0 0">"Not sure" and "Nobody" are the useful answers. They show you where to ask next.</div>
+    </div>
+
+    <p>For legal questions, such as what a contract really allows, ask your attorney and your MLS. This post is general information, not legal advice.</p>
+
+    <h2>Can your website stop AI from using your listings?</h2>
+    <p>Partly. A small file on your website, called robots.txt, tells automated visitors what they may read. Think of it as a sign on the door, not a lock. It works only when the visitor chooses to follow it.</p>
+    <p>There is also more than one kind of visitor. OpenAI, the company behind ChatGPT, <a href="https://developers.openai.com/api/docs/bots" target="_blank" rel="noopener">lists them separately</a>:</p>
+    <ul>
+      <li><strong>GPTBot</strong> collects content that may be used to train OpenAI's AI. Blocking it says "do not train on this".</li>
+      <li><strong>OAI-SearchBot</strong> helps websites show up in ChatGPT search. If you block it, your site will not be shown in ChatGPT search answers, though it can still appear as a plain link.</li>
+      <li><strong>ChatGPT-User</strong> may visit a page when a person asks ChatGPT a question. OpenAI says robots.txt rules may not apply to it.</li>
+    </ul>
+    <p>So "block all AI" can make you harder to find for buyers who search with ChatGPT. Here is what the middle option looks like: no to training, yes to search.</p>
+
+    <div class="viz">
+      <div class="viz-label">Example: no to training, yes to search</div>
+      <div style="max-width:620px; margin:0 auto; border-radius:12px; overflow:hidden; border:1px solid #101720">
+        <div style="background:#2a3441; color:#dfe4ea; font-family:'IBM Plex Mono',monospace; font-size:13px; padding:10px 16px">robots.txt</div>
+        <div style="background:#101720; padding:8px 16px">
+          <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(220px,1fr)); gap:8px 20px; align-items:center; padding:14px 0; border-bottom:1px solid #34404e"><div style="font-family:'IBM Plex Mono',monospace; font-size:15px; line-height:1.7; color:#ffffff">User-agent: GPTBot<br>Disallow: /</div><div style="font-size:15px; line-height:1.5; color:#ffc9c2">OpenAI's training visitor: please stay out of the whole site.</div></div>
+          <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(220px,1fr)); gap:8px 20px; align-items:center; padding:14px 0"><div style="font-family:'IBM Plex Mono',monospace; font-size:15px; line-height:1.7; color:#ffffff">User-agent: OAI-SearchBot<br>Allow: /</div><div style="font-size:15px; line-height:1.5; color:#a9e5da">OpenAI's search visitor: welcome to read the site.</div></div>
+        </div>
+      </div>
+      <div style="font-size:15px; line-height:1.6; color:#5c6470; margin:16px 0 0">This covers two OpenAI visitors only. Other AI companies use other names. Check your MLS rules before you copy it.</div>
+    </div>
+
+    <p>Decide what you want first: no training, no search, or both. Then check what your MLS requires for how listings are shown on your site, and have your web developer set it up to match.</p>
+    <p>Remember that robots.txt covers only your own website. It does nothing about copies of your listings on other sites. For those, look to the agreements behind them.</p>
+
+    <h2>What if you are building a real estate app or search site?</h2>
+    <p>Ask the AI question before you write code, not after. Which parts of a listing may you send to an AI? May you save what it writes back? Does your license cover a search that works like a chat?</p>
+    <p>Then build so the answer can change. Keep listing data in one clean place. Record which MLS each listing came from. Control which details any AI feature can read. When a rule changes in one market, you want to switch off one thing, not rebuild the whole app.</p>
+    <p>I wrote more about <a href="/blog/what-founders-should-know-about-mls-data">what founders should know about MLS data</a>. If your listing feed is old, also see <a href="/blog/rets-to-reso-web-api">moving from RETS to the RESO Web API</a>, the older and newer ways of receiving MLS data.</p>
+
+    <h2>FAQ</h2>
+    <h3>Is it against MLS rules to use AI with listing data?</h3>
+    <p>Not automatically. NAR's position is that AI use has to follow MLS rules and data license agreements. At least one MLS has added a specific AI limit, so check yours.</p>
+    <h3>What is an AI data license for MLS listings?</h3>
+    <p>It is an agreement that says whether and how a company may use listing data with AI. For example, it can say whether the company may share the data with outside AI firms or let them train on it.</p>
+    <h3>Does the NTREIS and Zillow deal apply to my brokerage?</h3>
+    <p>It is about NTREIS listing data and Zillow. If you are in another MLS, your own agreements still apply. It may still be a useful example to raise with your MLS.</p>
+    <h3>Should I block AI crawlers on my brokerage website?</h3>
+    <p>A crawler is an automated visitor that reads web pages. Decide between training and search. You can ask a training crawler to stay out and still let a search crawler in. Check your MLS display rules too.</p>
+
+    <h2>Want to know where your listing data goes?</h2>
+    <p>I build <a href="/mls-data-handling">MLS and real estate data systems</a>: feeds, clean data, search and websites. If you are not sure what your site or app sends where, tell me how it works now. We start with a free scoping call.</p>
+
+    <div style="margin:36px 0 8px">
+      <a href="/#contact" class="btn-primary" style="display:inline-flex; align-items:center; gap:10px; font-size:16px; font-weight:600; padding:15px 28px; border-radius:999px">Book a free call <span>&#8594;</span></a>
+    </div>
+
+    <p style="font-size:14px; color:#8d949e; margin-top:36px">Sources: <a href="https://www.realestatenews.com/2026/12/17/zillow-ntreis-partner-on-data-license-built-for-the-ai-era" target="_blank" rel="noopener">Real Estate News, Zillow and NTREIS data license (Dec 17, 2026)</a>; <a href="https://www.nar.realtor/news/real-estate-news/technology/listing-app-on-ai-platform-can-help-clients-but-must-comply-with-mls-policy" target="_blank" rel="noopener">NAR, listing app on an AI platform (Oct 21, 2025)</a>; <a href="https://www.nar.realtor/news/aexperience/make-it-a-policy-to-protect-mls-data-from-ai-misuse" target="_blank" rel="noopener">NAR AExperience, protecting MLS data from AI misuse (Jul 15, 2026)</a>; <a href="https://developers.openai.com/api/docs/bots" target="_blank" rel="noopener">OpenAI, overview of crawlers</a>. Sources checked on December 23, 2026. Rules can change. This post is general information, not legal advice.</p>
+  </div>
+</article>
+
+
+<footer style="background:#ffffff; border-top:1px solid #e5e8ec; padding:28px 24px; margin-top:40px">
+  <div style="max-width:1000px; margin:0 auto; display:flex; flex-wrap:wrap; gap:10px; align-items:center; justify-content:space-between; font-size:14px; color:#8d949e">
+    <span>&copy; 2026 Jeel Kakadiya. All rights reserved.</span>
+    <span style="font-family:'IBM Plex Mono',monospace; font-size:12px; letter-spacing:0.1em; text-transform:uppercase">Freelance developer · Phoenix, AZ</span>
+  </div>
+</footer>
+</div>
+</body>
+</html>
