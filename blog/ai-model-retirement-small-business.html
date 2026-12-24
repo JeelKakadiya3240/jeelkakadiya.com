@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<title>AI Model Retirement: Will Your Automation Break? · Jeel Kakadiya</title>
+<meta name="description" content="AI model retirement starts hitting in January 2027. See the dates, how to check what your automations use, and how to switch without surprises.">
+<link rel="canonical" href="https://www.jeelkakadiya.com/blog/ai-model-retirement-small-business">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-5BG9Y5WFEK"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-5BG9Y5WFEK');
+</script>
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Jeel Kakadiya">
+<meta property="og:title" content="AI Model Retirement: Will Your Automation Break?">
+<meta property="og:description" content="AI model retirement starts hitting in January 2027. See the dates, how to check what your automations use, and how to switch without surprises.">
+<meta property="og:url" content="https://www.jeelkakadiya.com/blog/ai-model-retirement-small-business">
+<meta property="og:image" content="https://www.jeelkakadiya.com/assets/og-image-v4.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AI Model Retirement: Will Your Automation Break?">
+<meta name="twitter:description" content="Several OpenAI and Claude models switch off in January 2027. The dates, how to find out which ones your tools use, and how to switch safely.">
+<meta name="twitter:image" content="https://www.jeelkakadiya.com/assets/og-image-v4.png">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "AI Model Retirement: Will Your Automation Break?",
+  "description": "AI model retirement starts hitting in January 2027. See the dates, how to check what your automations use, and how to switch without surprises.",
+  "image": "https://www.jeelkakadiya.com/assets/og-image-v4.png",
+  "datePublished": "2026-12-24",
+  "dateModified": "2026-12-24",
+  "author": { "@type": "Person", "name": "Jeel Kakadiya", "url": "https://www.jeelkakadiya.com/" },
+  "publisher": { "@type": "Person", "name": "Jeel Kakadiya" },
+  "about": { "@type": "Thing", "name": "AI model retirement and small business automations" },
+  "mainEntityOfPage": "https://www.jeelkakadiya.com/blog/ai-model-retirement-small-business"
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; font-family: Poppins, system-ui, sans-serif; background: #ffffff; color: #101720; -webkit-font-smoothing: antialiased; }
+  a { color: #0e7c6f; text-decoration: none; }
+  img { max-width: 100%; }
+  h1, h2, h3 { font-family: 'Poppins', system-ui, sans-serif; }
+  .nav-link { color: #3f4855; transition: color .2s ease; }
+  .nav-link:hover { color: #0e7c6f; }
+  .prose { max-width: 720px; margin: 0 auto; padding: 0 24px; }
+  .prose p { font-size: 18px; line-height: 1.78; color: #374151; margin: 0 0 22px; }
+  .prose h2 { font-size: clamp(23px,3vw,29px); font-weight: 600; letter-spacing: -0.02em; color: #101720; margin: 46px 0 14px; }
+  .prose h3 { font-size: 20px; font-weight: 600; color: #101720; margin: 30px 0 8px; }
+  .prose ul { margin: 0 0 22px; padding: 0; list-style: none; }
+  .prose li { font-size: 18px; line-height: 1.7; color: #374151; margin: 0 0 12px; position: relative; padding-left: 22px; }
+  .prose li::before { content: ""; position: absolute; left: 2px; top: 11px; width: 7px; height: 7px; border-radius: 50%; background: #0e7c6f; }
+  .prose strong { color: #101720; font-weight: 600; }
+  .prose blockquote { margin: 28px 0; padding: 4px 0 4px 22px; border-left: 3px solid #0e7c6f; color: #1a2230; font-size: 20px; font-weight: 500; line-height: 1.55; }
+  .btn-primary { background:#0f1720; color:#ffffff; transition: background .2s ease, transform .2s ease; }
+  .btn-primary:hover { background:#0e7c6f; transform: translateX(2px); }
+
+  /* visuals */
+  .viz { margin: 30px 0; border: 1px solid #e7e9ec; border-radius: 16px; padding: 24px 22px; background: #fafbfc; }
+  .viz-label { font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #8d949e; margin-bottom: 18px; }
+  .viz-note { font-size: 15px; line-height: 1.6; color: #5c6470; margin: 16px 0 0; }
+  .check { list-style: none; margin: 0; padding: 0; }
+  .check li { position: relative; padding-left: 34px; font-size: 16px; line-height: 1.5; color: #39414d; margin: 0 0 16px; }
+  .check li:last-child { margin-bottom: 0; }
+  .check li::before { content: ""; position: absolute; left: 0; top: -1px; width: 22px; height: 22px; border-radius: 6px; background: #e9f6f3; }
+  .check li::after { content: ""; position: absolute; left: 7px; top: 3px; width: 6px; height: 11px; border: solid #0e7c6f; border-width: 0 2.5px 2.5px 0; transform: rotate(42deg); }
+  .check li strong { color: #101720; font-weight: 600; }
+  .cmp-scroll { overflow-x: auto; margin: 6px 0 4px; -webkit-overflow-scrolling: touch; }
+  table.cmp { width: 100%; min-width: 560px; border-collapse: collapse; font-size: 15px; }
+  table.cmp th, table.cmp td { text-align: left; padding: 13px 14px; border-bottom: 1px solid #eceef1; vertical-align: top; line-height: 1.5; }
+  table.cmp thead th { font-family: 'IBM Plex Mono', monospace; font-size: 11px; text-transform: uppercase; letter-spacing: 0.07em; color: #8d949e; font-weight: 500; }
+  table.cmp td:first-child, table.cmp th:first-child { font-weight: 600; color: #101720; width: 22%; }
+  table.cmp td { color: #4a5360; }
+  .picks { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 26px 0; }
+  .pick { border: 1px solid #e7e9ec; border-radius: 16px; padding: 22px 22px 8px; background: #ffffff; }
+  .pick.good { border-color: rgba(14,124,111,0.3); background: #f4fbf9; }
+  .pick.bad { border-color: rgba(200,74,62,0.28); background: #fdf5f4; }
+  .pick-h { font-weight: 700; font-size: 17px; letter-spacing: -0.01em; color: #101720; margin-bottom: 12px; }
+  .pick.good .pick-h { color: #0b675c; }
+  .pick.bad .pick-h { color: #b24134; }
+  .pick ul { margin: 0; padding: 0; list-style: none; }
+  .pick li { position: relative; padding-left: 20px; font-size: 15px; line-height: 1.55; color: #44505c; margin: 0 0 12px; }
+  .pick li::before { content: ""; position: absolute; left: 0; top: 8px; width: 6px; height: 6px; border-radius: 50%; background: #7a8699; }
+  .pick.good li::before { background: #0e7c6f; }
+  .pick.bad li::before { background: #cf6054; }
+
+  @media (min-width: 900px) { .viz, .picks { margin-left: -64px; margin-right: -64px; } }
+  @media (max-width: 640px) { .picks { grid-template-columns: 1fr; } }
+  @media (max-width: 700px) { .nav-links-desktop { display:none; } }
+</style>
+</head>
+<body>
+<div style="width:100%; overflow-x:hidden">
+
+<nav style="position:sticky; top:0; z-index:50; background:rgba(255,255,255,0.92); backdrop-filter:blur(10px); border-bottom:1px solid #ececec">
+  <div style="max-width:1000px; margin:0 auto; padding:0 24px; height:62px; display:flex; align-items:center; justify-content:space-between">
+    <a href="/" style="font-size:22px; font-weight:700; letter-spacing:-0.02em; color:#101720; display:flex; align-items:baseline; gap:6px">Jeel K<span style="width:7px; height:7px; border-radius:50%; background:#0e7c6f; display:inline-block"></span></a>
+    <div class="nav-links-desktop" style="display:flex; align-items:center; gap:34px; font-size:15px">
+      <a href="/#projects" class="nav-link">Projects</a>
+      <a href="/#services" class="nav-link">Services</a>
+      <a href="/blog" class="nav-link">Blog</a>
+      <a href="/#contact" class="nav-link">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<article style="padding:64px 0 40px">
+  <div class="prose">
+    <a href="/blog" style="font-family:'IBM Plex Mono',monospace; font-size:12px; letter-spacing:0.14em; text-transform:uppercase; color:#0e7c6f">&larr; Blog</a>
+    <h1 style="font-size:clamp(32px,5vw,48px); line-height:1.1; font-weight:700; letter-spacing:-0.03em; margin:18px 0 0; color:#101720">AI Model Retirement: Will Your Automation Break?</h1>
+    <div style="display:flex; flex-wrap:wrap; gap:8px 16px; align-items:center; margin-top:18px; font-size:14px; color:#8d949e; font-family:'IBM Plex Mono',monospace">
+      <span>Dec 24, 2026</span><span>·</span><span>7 min read</span><span>·</span><span>Jeel Kakadiya</span>
+    </div>
+  </div>
+
+  <div class="prose" style="margin-top:40px">
+    <p><strong>Short answer:</strong> AI model retirement means the company behind an AI model switches it off. If one of your automations still asks for that model after the shutdown date, that step can fail. Several OpenAI and Claude models have shutdown dates in January 2027, so find out now which ones your tools use.</p>
+
+    <h2>Key takeaways</h2>
+    <ul>
+      <li>OpenAI lists model shutdowns on January 6, 14 and 20, 2027. Claude Opus 4.5 retires on January 22, 2027.</li>
+      <li>These dates are for the API, the connection that software uses to talk to an AI model.</li>
+      <li>If a developer or vendor built your automation, ask them which models it uses.</li>
+      <li>A new model can behave differently, so test it before you switch.</li>
+      <li>Give one person the job of watching for these notices.</li>
+    </ul>
+
+    <h2>What is AI model retirement?</h2>
+    <p>A model is the "brain" inside an AI feature. It reads the customer's message, sums up the call or finds the total on an invoice. Your automation asks for one model by its exact name.</p>
+    <p>Think of a phone extension at a supplier. Your system always dials extension 45. One day the supplier closes that extension. Your phone is fine, but nobody answers.</p>
+    <p>AI companies release new models and switch off old ones. OpenAI says that after a shutdown, a model <a href="https://developers.openai.com/api/docs/deprecations" target="_blank" rel="noopener">no longer accepts requests</a> through its standard API. Anthropic, the company that makes Claude, says <a href="https://platform.claude.com/docs/en/about-claude/model-deprecations" target="_blank" rel="noopener">requests to retired models fail</a>.</p>
+    <p>You may also see the word "deprecated". That is the warning stage. The model still works, but its end has been announced.</p>
+
+    <h2>Which AI model retirement dates are coming in early 2027?</h2>
+    <p>These dates come from the <a href="https://developers.openai.com/api/docs/deprecations" target="_blank" rel="noopener">OpenAI</a> and <a href="https://platform.claude.com/docs/en/about-claude/model-deprecations" target="_blank" rel="noopener">Claude</a> retirement pages, read on December 24, 2026. Lists change, so check the pages again.</p>
+
+    <div class="viz">
+      <div class="viz-label">Days left, counted from December 24, 2026</div>
+      <svg viewBox="0 0 380 316" role="img" aria-labelledby="days-t" style="display:block; width:100%; max-width:560px; margin:0 auto; font-family:Poppins,system-ui,sans-serif">
+        <title id="days-t">Bar chart of days left from December 24, 2026. January 6, OpenAI text to speech: 13 days. January 14, GPT-4o and GPT-4.1: 21 days. January 20, OpenAI voice and audio: 27 days. January 22, Claude Opus 4.5: 29 days. February 26, OpenAI speech to text: 64 days.</title>
+        <g fill="#e7e9ec">
+          <rect x="8" y="28" width="301" height="20" rx="4"/><rect x="8" y="92" width="301" height="20" rx="4"/><rect x="8" y="156" width="301" height="20" rx="4"/><rect x="8" y="220" width="301" height="20" rx="4"/>
+        </g>
+        <g fill="#0e7c6f">
+          <rect x="8" y="28" width="61" height="20" rx="4"/><rect x="8" y="92" width="99" height="20" rx="4"/><rect x="8" y="156" width="127" height="20" rx="4"/><rect x="8" y="220" width="136" height="20" rx="4"/><rect x="8" y="284" width="301" height="20" rx="4"/>
+        </g>
+        <g font-size="13.5" fill="#4a5360">
+          <text x="8" y="20"><tspan font-weight="600" fill="#101720">Jan 6</tspan>  OpenAI text to speech</text>
+          <text x="8" y="84"><tspan font-weight="600" fill="#101720">Jan 14</tspan>  GPT-4o and GPT-4.1</text>
+          <text x="8" y="148"><tspan font-weight="600" fill="#101720">Jan 20</tspan>  OpenAI voice and audio</text>
+          <text x="8" y="212"><tspan font-weight="600" fill="#101720">Jan 22</tspan>  Claude Opus 4.5</text>
+          <text x="8" y="276"><tspan font-weight="600" fill="#101720">Feb 26</tspan>  OpenAI speech to text</text>
+        </g>
+        <g font-size="13.5" font-weight="600" fill="#101720">
+          <text x="318" y="43">13 days</text><text x="318" y="107">21 days</text><text x="318" y="171">27 days</text><text x="318" y="235">29 days</text><text x="318" y="299">64 days</text>
+        </g>
+      </svg>
+    </div>
+
+    <p>Here are the exact names to look for:</p>
+    <ul>
+      <li><strong>January 6:</strong> OpenAI models that turn text into a spoken voice: <code>tts-1</code>, <code>tts-1-hd</code> and <code>gpt-4o-mini-tts</code>.</li>
+      <li><strong>January 14:</strong> <code>gpt-4o</code>, <code>gpt-4o-mini</code>, <code>gpt-4.1</code> and <code>gpt-4.1-mini</code>. OpenAI recommends <code>gpt-6-luna</code> in their place.</li>
+      <li><strong>January 20:</strong> several OpenAI voice and audio models, including <code>gpt-realtime</code> and <code>gpt-audio</code>.</li>
+      <li><strong>January 22:</strong> Claude Opus 4.5, listed as <code>claude-opus-4-5</code>.</li>
+      <li><strong>February 26:</strong> several OpenAI models that turn speech into text, including <code>whisper-1</code>.</li>
+    </ul>
+    <p>This is not the whole list, and some models are already gone. OpenAI shut down <code>gpt-5</code> and <code>gpt-5-mini</code> on December 11, 2026. Anthropic retired Claude Sonnet 4.5 on the platforms it runs on November 30.</p>
+    <p>Some businesses reach these models through a cloud provider, and then the dates can differ. Anthropic says, for example, that Amazon Bedrock sets its own schedule for Claude models. Check the provider you actually use.</p>
+    <p>Do you only chat in the ChatGPT or Claude app? These lists are not about your chats. They matter for software that calls the models, including software you pay someone else to run.</p>
+
+    <h2>Why should a small business owner care?</h2>
+    <p>Because you may not know which model is inside your tools.</p>
+    <p>Think of an assistant that answers questions on your website. Or a step that sorts new emails into your CRM, the system that holds your customer records. Or a voice agent that picks up after hours. Someone chose a model when each one was built, and it may not have been looked at since.</p>
+    <p>OpenAI and Anthropic both say they email customers who are using a model that will be retired. But if your developer or vendor holds the account, you may never see that email yourself.</p>
+    <p>The failure can also be quiet. If nothing alerts you to errors, leads or messages can pile up before anyone notices.</p>
+
+    <h2>How do you check which models your automations use?</h2>
+    <ul>
+      <li><strong>Step 1: List every AI feature you rely on.</strong> Include chat, phone, text, email sorting, summaries and document reading.</li>
+      <li><strong>Step 2: Note who built or sells each one.</strong> That is who you ask.</li>
+      <li><strong>Step 3: If you have your own OpenAI developer account, export your usage.</strong> On the Usage page, select Export CSV, which gives you a file you can open as a spreadsheet. OpenAI's <a href="https://help.openai.com/en/articles/20001072-exporting-monthly-usage-details-from-the-api-usage-dashboard" target="_blank" rel="noopener">help page</a> says activity data can be grouped by model.</li>
+      <li><strong>Step 4: If you have your own Claude developer account, do the same.</strong> Open the Usage page in Claude Console and click Export. The file shows <a href="https://platform.claude.com/docs/en/about-claude/model-deprecations" target="_blank" rel="noopener">usage by model and by API key</a>, the password each tool uses to connect.</li>
+      <li><strong>Step 5: Compare the names with the retirement pages.</strong> Match them exactly, because names look alike. <code>gpt-realtime</code> is on the January list. <code>gpt-realtime-2.1</code> is its suggested replacement.</li>
+    </ul>
+    <p>An export only shows what ran in the dates you picked. A job that runs once a quarter may not appear, so ask about those too.</p>
+    <p>If someone else runs your automation, send them this:</p>
+
+    <div class="viz">
+      <div class="viz-label">A message you can copy</div>
+      <div style="max-width:560px; margin:0 auto; background:#ffffff; border:1px solid #d9dde2; border-radius:12px; overflow:hidden">
+        <div style="background:#0f1720; color:#ffffff; font-size:14px; font-weight:600; padding:11px 18px">New message</div>
+        <div style="font-size:15px; line-height:1.5; color:#4a5360; padding:11px 18px; border-bottom:1px solid #eceef1">To: <span style="color:#101720">your developer or vendor</span></div>
+        <div style="font-size:15px; line-height:1.5; color:#4a5360; padding:11px 18px; border-bottom:1px solid #eceef1">Subject: <span style="color:#101720; font-weight:600">Which AI models do we use?</span></div>
+        <div style="font-size:15px; line-height:1.65; color:#39414d; padding:16px 18px 20px">
+          <div>Hi,</div>
+          <div style="margin-top:12px">Some AI models are being switched off in January. Can you tell me:</div>
+          <div style="margin-top:12px">1. Which AI models does our system use?</div>
+          <div style="margin-top:6px">2. Do any of them have a shutdown date?</div>
+          <div style="margin-top:6px">3. If so, when will you switch, and how will you test it?</div>
+          <div style="margin-top:6px">4. How will we know if it fails?</div>
+          <div style="margin-top:12px">Thank you.</div>
+        </div>
+      </div>
+    </div>
+
+    <h2>Can you just change the model name?</h2>
+    <p>Sometimes. Do not assume so.</p>
+    <p>It is like a new employee taking over a job. They may be very good, but they will not do everything the way the last person did. A new model can write longer or shorter answers, or lay out information differently. If the next step expects an exact layout, that matters.</p>
+    <p>Here are three examples from the companies' own pages:</p>
+    <ul>
+      <li><strong>Voice.</strong> OpenAI says its suggested replacement for the January 6 voice models needs a different type of connection. It also says the speech may not match your text word for word. That matters if a recording must be read exactly.</li>
+      <li><strong>Settings.</strong> Some Claude automations use a setting called <code>temperature</code>, which controls how varied the answers are. Newer Claude models return an error if it is changed from its default.</li>
+      <li><strong>Data rules.</strong> Anthropic suggests Claude Opus 5.6 to replace Opus 4.5. That model has a data retention requirement, a rule about data being kept. If your company cannot accept it, Anthropic points you to Opus 5.5.</li>
+    </ul>
+
+    <h2>How do you switch without surprises?</h2>
+    <ul>
+      <li><strong>Save real examples first.</strong> Collect typical and awkward messages or documents, with the result you expect. Remove private details you do not need. Do this while the old model still runs, so you can compare.</li>
+      <li><strong>Run them on the new model.</strong> Compare the answers, the layout, the speed and the running cost.</li>
+      <li><strong>Test the whole path.</strong> Check that the record reaches the CRM or the text message is really sent.</li>
+      <li><strong>Switch one automation at a time.</strong> If you have time before the deadline, start where a mistake does the least harm.</li>
+      <li><strong>Add a backup and an alert.</strong> If the AI step fails, the message should go to a person, and someone should hear about it the same day.</li>
+    </ul>
+
+    <div class="viz">
+      <div class="viz-label">What a good backup looks like</div>
+      <svg viewBox="0 0 380 346" role="img" aria-labelledby="flow-t" style="display:block; width:100%; max-width:520px; margin:0 auto; font-family:Poppins,system-ui,sans-serif">
+        <title id="flow-t">Flow diagram. A customer message arrives and goes to the AI step. If the AI step works, the reply is sent and the record is saved. If it fails, the message goes to a person and an alert is sent the same day.</title>
+        <defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#7a8699"/></marker></defs>
+        <g stroke="#7a8699" stroke-width="2" fill="none" marker-end="url(#arr)">
+          <path d="M190 54 V86"/>
+          <path d="M190 140 V168 H92 V228"/>
+          <path d="M190 140 V168 H288 V228"/>
+        </g>
+        <rect x="85" y="8" width="210" height="46" rx="23" fill="#ffffff" stroke="#cfd5dc" stroke-width="1.5"/>
+        <text x="190" y="36" text-anchor="middle" font-size="14" font-weight="600" fill="#101720">Customer message</text>
+        <rect x="115" y="90" width="150" height="50" rx="12" fill="#0f1720"/>
+        <text x="190" y="120" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff">AI step</text>
+        <rect x="58" y="184" width="68" height="26" rx="13" fill="#e9f6f3"/>
+        <text x="92" y="202" text-anchor="middle" font-size="13" font-weight="600" fill="#0b675c">Works</text>
+        <rect x="257" y="184" width="62" height="26" rx="13" fill="#fdf0cf"/>
+        <text x="288" y="202" text-anchor="middle" font-size="13" font-weight="600" fill="#7a5200">Fails</text>
+        <rect x="8" y="232" width="168" height="104" rx="12" fill="#ffffff" stroke="#0e7c6f" stroke-width="1.5"/>
+        <text x="92" y="264" text-anchor="middle" font-size="14" font-weight="600" fill="#0b675c">Carry on</text>
+        <text x="92" y="290" text-anchor="middle" font-size="13" fill="#4a5360">Reply is sent</text>
+        <text x="92" y="312" text-anchor="middle" font-size="13" fill="#4a5360">Record is saved</text>
+        <rect x="204" y="232" width="168" height="104" rx="12" fill="#ffffff" stroke="#d9a520" stroke-width="1.5"/>
+        <text x="288" y="264" text-anchor="middle" font-size="14" font-weight="600" fill="#7a5200">Go to a person</text>
+        <text x="288" y="290" text-anchor="middle" font-size="13" fill="#4a5360">Nothing is lost</text>
+        <text x="288" y="312" text-anchor="middle" font-size="13" fill="#4a5360">Alert the same day</text>
+      </svg>
+    </div>
+
+    <p>For phone systems, make real test calls. Try interrupting, calling from a noisy place and asking for a person. AI is also starting to call businesses, which I cover in <a href="/blog/ai-agents-calling-your-business">AI agents calling your business</a>.</p>
+
+    <h2>What should you do this week?</h2>
+    <p>Start with anything customers touch: phone, chat and text. Next, check anything that handles money or orders. Leave internal summaries and reports for last.</p>
+    <p>Put the January dates on your calendar, name one owner, and send your vendors the message above. From now on, keep a written list of the models you use, and have someone check it.</p>
+
+    <h2>FAQ</h2>
+    <h3>Will ChatGPT stop working in January 2027?</h3>
+    <p>These dates do not say that. They are on OpenAI's API list, which is for software that calls its models, not for the ChatGPT app.</p>
+    <h3>How much notice do AI companies give?</h3>
+    <p>It varies. Anthropic says at least 60 days for publicly released models. OpenAI's minimum depends on the type of model, and test versions, called previews, can get as little as two weeks. Always go by the date listed for your model.</p>
+    <h3>What if my software vendor handles the AI?</h3>
+    <p>Ask them in writing which models they use and when they will switch. Then test the parts your customers see.</p>
+    <h3>Is this only a problem for custom-built tools?</h3>
+    <p>No. Any tool that lets you pick a model is worth checking, including automation builders. Look at the model setting in each step.</p>
+    <h3>Do I need to rebuild the whole automation?</h3>
+    <p>Not always. Sometimes it is a change to a setting or a small piece of code, plus testing. Testing tells you which case you have.</p>
+
+    <h2>Not sure which AI model is inside your automation?</h2>
+    <p>I build <a href="/ai-workflows">AI workflows and voice and text systems</a> with testing, monitoring and a person in the loop where it matters. Tell me what you use now, and we can work out what needs to change. We start with a free scoping call.</p>
+
+    <div style="margin:36px 0 8px">
+      <a href="/#contact" class="btn-primary" style="display:inline-flex; align-items:center; gap:10px; font-size:16px; font-weight:600; padding:15px 28px; border-radius:999px">Book a free call <span>&#8594;</span></a>
+    </div>
+
+    <p style="font-size:14px; color:#8d949e; margin-top:36px">Sources: <a href="https://developers.openai.com/api/docs/deprecations" target="_blank" rel="noopener">OpenAI, API deprecations</a>; <a href="https://platform.claude.com/docs/en/about-claude/model-deprecations" target="_blank" rel="noopener">Anthropic, model deprecations</a>; <a href="https://help.openai.com/en/articles/20001072-exporting-monthly-usage-details-from-the-api-usage-dashboard" target="_blank" rel="noopener">OpenAI Help Center, exporting usage</a>. Checked December 24, 2026.</p>
+  </div>
+</article>
+
+
+<footer style="background:#ffffff; border-top:1px solid #e5e8ec; padding:28px 24px; margin-top:40px">
+  <div style="max-width:1000px; margin:0 auto; display:flex; flex-wrap:wrap; gap:10px; align-items:center; justify-content:space-between; font-size:14px; color:#8d949e">
+    <span>&copy; 2026 Jeel Kakadiya. All rights reserved.</span>
+    <span style="font-family:'IBM Plex Mono',monospace; font-size:12px; letter-spacing:0.1em; text-transform:uppercase">Freelance developer · Phoenix, AZ</span>
+  </div>
+</footer>
+</div>
+</body>
+</html>
