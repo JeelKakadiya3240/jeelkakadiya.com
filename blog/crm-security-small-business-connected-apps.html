@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<title>CRM Security for Small Business: Check Your Apps · Jeel Kakadiya</title>
+<meta name="description" content="CRM security for small business starts with connected apps. What Salesforce warned on Dec 17, and how to check what can read your customer data.">
+<link rel="canonical" href="https://www.jeelkakadiya.com/blog/crm-security-small-business-connected-apps">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-5BG9Y5WFEK"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-5BG9Y5WFEK');
+</script>
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Jeel Kakadiya">
+<meta property="og:title" content="CRM Security for Small Business: Check Your Apps">
+<meta property="og:description" content="CRM security for small business starts with connected apps. What Salesforce warned on Dec 17, and how to check what can read your customer data.">
+<meta property="og:url" content="https://www.jeelkakadiya.com/blog/crm-security-small-business-connected-apps">
+<meta property="og:image" content="https://www.jeelkakadiya.com/assets/og-image-v4.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="CRM Security for Small Business: Check Your Apps">
+<meta name="twitter:description" content="Your customer data can be reached through the apps you connect, not only a staff password. How to list them, sort them and remove the risky ones.">
+<meta name="twitter:image" content="https://www.jeelkakadiya.com/assets/og-image-v4.png">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "CRM Security for Small Business: Check Your Apps",
+  "description": "CRM security for small business starts with connected apps. What Salesforce warned on Dec 17, and how to check what can read your customer data.",
+  "image": "https://www.jeelkakadiya.com/assets/og-image-v4.png",
+  "datePublished": "2026-12-24",
+  "dateModified": "2026-12-24",
+  "author": { "@type": "Person", "name": "Jeel Kakadiya", "url": "https://www.jeelkakadiya.com/" },
+  "publisher": { "@type": "Person", "name": "Jeel Kakadiya" },
+  "about": { "@type": "Thing", "name": "CRM security and connected apps for small businesses" },
+  "mainEntityOfPage": "https://www.jeelkakadiya.com/blog/crm-security-small-business-connected-apps"
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; font-family: Poppins, system-ui, sans-serif; background: #ffffff; color: #101720; -webkit-font-smoothing: antialiased; }
+  a { color: #0e7c6f; text-decoration: none; }
+  img { max-width: 100%; }
+  h1, h2, h3 { font-family: 'Poppins', system-ui, sans-serif; }
+  .nav-link { color: #3f4855; transition: color .2s ease; }
+  .nav-link:hover { color: #0e7c6f; }
+  .prose { max-width: 720px; margin: 0 auto; padding: 0 24px; }
+  .prose p { font-size: 18px; line-height: 1.78; color: #374151; margin: 0 0 22px; }
+  .prose h2 { font-size: clamp(23px,3vw,29px); font-weight: 600; letter-spacing: -0.02em; color: #101720; margin: 46px 0 14px; }
+  .prose h3 { font-size: 20px; font-weight: 600; color: #101720; margin: 30px 0 8px; }
+  .prose ul { margin: 0 0 22px; padding: 0; list-style: none; }
+  .prose li { font-size: 18px; line-height: 1.7; color: #374151; margin: 0 0 12px; position: relative; padding-left: 22px; }
+  .prose li::before { content: ""; position: absolute; left: 2px; top: 11px; width: 7px; height: 7px; border-radius: 50%; background: #0e7c6f; }
+  .prose strong { color: #101720; font-weight: 600; }
+  .prose blockquote { margin: 28px 0; padding: 4px 0 4px 22px; border-left: 3px solid #0e7c6f; color: #1a2230; font-size: 20px; font-weight: 500; line-height: 1.55; }
+  .btn-primary { background:#0f1720; color:#ffffff; transition: background .2s ease, transform .2s ease; }
+  .btn-primary:hover { background:#0e7c6f; transform: translateX(2px); }
+
+  /* visuals */
+  .viz { margin: 30px 0; border: 1px solid #e7e9ec; border-radius: 16px; padding: 24px 22px; background: #fafbfc; }
+  .viz-label { font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #8d949e; margin-bottom: 18px; }
+  .viz-note { font-size: 15px; line-height: 1.6; color: #5c6470; margin: 16px 0 0; }
+  .check { list-style: none; margin: 0; padding: 0; }
+  .check li { position: relative; padding-left: 34px; font-size: 16px; line-height: 1.5; color: #39414d; margin: 0 0 16px; }
+  .check li:last-child { margin-bottom: 0; }
+  .check li::before { content: ""; position: absolute; left: 0; top: -1px; width: 22px; height: 22px; border-radius: 6px; background: #e9f6f3; }
+  .check li::after { content: ""; position: absolute; left: 7px; top: 3px; width: 6px; height: 11px; border: solid #0e7c6f; border-width: 0 2.5px 2.5px 0; transform: rotate(42deg); }
+  .check li strong { color: #101720; font-weight: 600; }
+  .cmp-scroll { overflow-x: auto; margin: 6px 0 4px; -webkit-overflow-scrolling: touch; }
+  table.cmp { width: 100%; min-width: 560px; border-collapse: collapse; font-size: 15px; }
+  table.cmp th, table.cmp td { text-align: left; padding: 13px 14px; border-bottom: 1px solid #eceef1; vertical-align: top; line-height: 1.5; }
+  table.cmp thead th { font-family: 'IBM Plex Mono', monospace; font-size: 11px; text-transform: uppercase; letter-spacing: 0.07em; color: #8d949e; font-weight: 500; }
+  table.cmp td:first-child, table.cmp th:first-child { font-weight: 600; color: #101720; width: 22%; }
+  table.cmp td { color: #4a5360; }
+  .picks { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 26px 0; }
+  .pick { border: 1px solid #e7e9ec; border-radius: 16px; padding: 22px 22px 8px; background: #ffffff; }
+  .pick.good { border-color: rgba(14,124,111,0.3); background: #f4fbf9; }
+  .pick.bad { border-color: rgba(200,74,62,0.28); background: #fdf5f4; }
+  .pick-h { font-weight: 700; font-size: 17px; letter-spacing: -0.01em; color: #101720; margin-bottom: 12px; }
+  .pick.good .pick-h { color: #0b675c; }
+  .pick.bad .pick-h { color: #b24134; }
+  .pick ul { margin: 0; padding: 0; list-style: none; }
+  .pick li { position: relative; padding-left: 20px; font-size: 15px; line-height: 1.55; color: #44505c; margin: 0 0 12px; }
+  .pick li::before { content: ""; position: absolute; left: 0; top: 8px; width: 6px; height: 6px; border-radius: 50%; background: #7a8699; }
+  .pick.good li::before { background: #0e7c6f; }
+  .pick.bad li::before { background: #cf6054; }
+
+  @media (min-width: 900px) { .viz, .picks { margin-left: -64px; margin-right: -64px; } }
+  @media (max-width: 640px) { .picks { grid-template-columns: 1fr; } }
+  @media (max-width: 700px) { .nav-links-desktop { display:none; } }
+</style>
+</head>
+<body>
+<div style="width:100%; overflow-x:hidden">
+
+<nav style="position:sticky; top:0; z-index:50; background:rgba(255,255,255,0.92); backdrop-filter:blur(10px); border-bottom:1px solid #ececec">
+  <div style="max-width:1000px; margin:0 auto; padding:0 24px; height:62px; display:flex; align-items:center; justify-content:space-between">
+    <a href="/" style="font-size:22px; font-weight:700; letter-spacing:-0.02em; color:#101720; display:flex; align-items:baseline; gap:6px">Jeel K<span style="width:7px; height:7px; border-radius:50%; background:#0e7c6f; display:inline-block"></span></a>
+    <div class="nav-links-desktop" style="display:flex; align-items:center; gap:34px; font-size:15px">
+      <a href="/#projects" class="nav-link">Projects</a>
+      <a href="/#services" class="nav-link">Services</a>
+      <a href="/blog" class="nav-link">Blog</a>
+      <a href="/#contact" class="nav-link">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<article style="padding:64px 0 40px">
+  <div class="prose">
+    <a href="/blog" style="font-family:'IBM Plex Mono',monospace; font-size:12px; letter-spacing:0.14em; text-transform:uppercase; color:#0e7c6f">&larr; Blog</a>
+    <h1 style="font-size:clamp(32px,5vw,48px); line-height:1.1; font-weight:700; letter-spacing:-0.03em; margin:18px 0 0; color:#101720">CRM Security for Small Business: Check Your Apps</h1>
+    <div style="display:flex; flex-wrap:wrap; gap:8px 16px; align-items:center; margin-top:18px; font-size:14px; color:#8d949e; font-family:'IBM Plex Mono',monospace">
+      <span>Dec 24, 2026</span><span>·</span><span>7 min read</span><span>·</span><span>Jeel Kakadiya</span>
+    </div>
+  </div>
+
+  <div class="prose" style="margin-top:40px">
+    <p><strong>Short answer:</strong> CRM security for small business starts with two checks. First, list every app connected to your CRM (the system that holds your customer records) and remove the ones you do not use or trust. Second, turn on multi-factor authentication, a second proof at login, for everyone. Your customer data can be reached through a connected app, not only through a staff password.</p>
+
+    <h2>Key takeaways</h2>
+    <ul>
+      <li>On December 17, 2026, Salesforce said it had seen a <a href="https://www.salesforce.com/blog/ai-driven-attacks-salesforce-security-response/" target="_blank" rel="noopener">12x increase in attempted attacks</a> on customer data since October. These are attempts, not break-ins.</li>
+      <li>Its advice to customers: know what is connected, who approved it and what it can reach.</li>
+      <li>Removing an app can stop something your team relies on. Find out what it does first.</li>
+      <li>Give each connected app one named owner.</li>
+    </ul>
+
+    <h2>What did Salesforce warn about in December 2026?</h2>
+    <p>Salesforce is one of the large CRM companies. On December 17, its security chief reported a "12x increase" in <a href="https://www.salesforce.com/blog/ai-driven-attacks-salesforce-security-response/" target="_blank" rel="noopener">attempted attacks on customer data</a> since October, across Salesforce and the customers and apps around it. The company also sees nearly six times as many attempts each month to take over accounts as it did before.</p>
+    <p>Read those numbers with care. They are Salesforce's own figures. They count attempts, not successful break-ins, and the post does not say how many attempts succeeded.</p>
+    <p>The reason behind them matters whichever CRM you use. Salesforce says attackers now use AI to find small weaknesses and join them together quickly. It names three: connected apps with more access than they need, keys and passwords that are never changed, and saved logins between systems that open too much.</p>
+
+    <h2>Why are connected apps a CRM security risk for small business?</h2>
+    <p>A connected app is any other tool you have allowed into your CRM. Think of your website form, email sender, calendar, phone system, accounting tool or AI assistant.</p>
+    <p>When you click "Allow", the app usually gets a saved digital key, often called a token. It is like giving a cleaning company a key to your office. They can come in without calling you each time. If someone steals that key from the cleaning company, your own front door lock does not help.</p>
+
+    <div class="viz">
+      <div class="viz-label">Two ways into the same customer data</div>
+      <svg viewBox="0 0 380 300" role="img" aria-labelledby="doors-t" style="display:block; width:100%; max-width:500px; margin:0 auto; font-family:Poppins,system-ui,sans-serif">
+        <title id="doors-t">A building labelled your CRM with two doors. The front door is for people, who use a password and a second proof. The side door is for connected apps, which use a saved key. Both doors lead to the same customer data.</title>
+        <path d="M30 78 L190 18 L350 78 Z" fill="#0f1720"/>
+        <text x="190" y="62" text-anchor="middle" font-size="16" font-weight="600" fill="#ffffff">Your CRM</text>
+        <rect x="42" y="78" width="296" height="152" fill="#ffffff" stroke="#0f1720" stroke-width="2"/>
+        <rect x="102" y="90" width="176" height="30" rx="15" fill="#e9f6f3"/>
+        <text x="190" y="110" text-anchor="middle" font-size="14" font-weight="600" fill="#0b675c">Customer data</text>
+        <rect x="82" y="140" width="62" height="90" rx="4" fill="#0e7c6f"/>
+        <circle cx="133" cy="188" r="4" fill="#ffffff"/>
+        <rect x="236" y="140" width="62" height="90" rx="4" fill="#d9a520"/>
+        <circle cx="247" cy="188" r="4" fill="#ffffff"/>
+        <path d="M113 138 V124 M267 138 V124" stroke="#7a8699" stroke-width="2" stroke-dasharray="3 3"/>
+        <line x1="14" y1="230" x2="366" y2="230" stroke="#0f1720" stroke-width="2"/>
+        <text x="113" y="254" text-anchor="middle" font-size="15" font-weight="600" fill="#101720">People</text>
+        <text x="113" y="274" text-anchor="middle" font-size="13" fill="#4a5360">Password plus</text>
+        <text x="113" y="291" text-anchor="middle" font-size="13" fill="#4a5360">second proof</text>
+        <text x="267" y="254" text-anchor="middle" font-size="15" font-weight="600" fill="#101720">Connected apps</text>
+        <text x="267" y="274" text-anchor="middle" font-size="13" fill="#4a5360">A saved key, no</text>
+        <text x="267" y="291" text-anchor="middle" font-size="13" fill="#4a5360">login each time</text>
+      </svg>
+    </div>
+
+    <p>This has happened. In June 2026, attackers got into the systems of Klue, a company that makes software for sales teams, and stole its customers' keys. That is in a <a href="https://www.finra.org/rules-guidance/guidance/cybersecurity-alert-klue-oauth-breach-and-salesforce-data-exfiltration" target="_blank" rel="noopener">cybersecurity alert from FINRA</a>, which oversees brokerage firms in the US.</p>
+    <p>FINRA says the attackers used the keys to go straight into connected Salesforce accounts and copy data out in bulk. It included business contact details and support case records. The alert also lists HubSpot, Slack, Google Drive and other tools that Klue could connect to, but the bulk copying it describes was from Salesforce.</p>
+    <p>The lesson is simple: the security of each app you connect becomes part of your own security.</p>
+
+    <h2>How do you check which apps can read your CRM?</h2>
+    <p>Start by drawing a map. Put your CRM in the middle and every connected tool around it. On each line, write what that tool does with your data.</p>
+
+    <div class="viz">
+      <div class="viz-label">Example map, invented for this post</div>
+      <svg viewBox="0 0 380 372" role="img" aria-labelledby="hub-t" style="display:block; width:100%; max-width:520px; margin:0 auto; font-family:Poppins,system-ui,sans-serif">
+        <title id="hub-t">Example map with a CRM in the middle and six tools around it. The website form adds new leads. The email sender reads contacts. The calendar adds meetings. The accounting tool reads won deals. The AI assistant reads and changes records. An old trial app can read everything, and nobody knows why.</title>
+        <g stroke="#0e7c6f" stroke-width="2.5" fill="none">
+          <path d="M190 186 L75 66 M190 186 L305 66 M190 186 L68 186 M190 186 L312 186 M190 186 L75 306"/>
+          <path d="M190 186 L305 306" stroke="#c84a3e" stroke-dasharray="6 5"/>
+        </g>
+        <circle cx="190" cy="186" r="42" fill="#0f1720"/>
+        <text x="190" y="193" text-anchor="middle" font-size="19" font-weight="700" fill="#ffffff">CRM</text>
+        <g fill="#ffffff" stroke="#cfe5e1" stroke-width="1.5">
+          <rect x="6" y="30" width="142" height="58" rx="12"/>
+          <rect x="232" y="30" width="142" height="58" rx="12"/>
+          <rect x="6" y="157" width="118" height="58" rx="12"/>
+          <rect x="256" y="157" width="118" height="58" rx="12"/>
+          <rect x="6" y="284" width="142" height="58" rx="12"/>
+          <rect x="232" y="284" width="142" height="58" rx="12" fill="#fdf5f4" stroke="#c84a3e"/>
+        </g>
+        <g font-size="14" font-weight="600" fill="#101720" text-anchor="middle">
+          <text x="77" y="55">Website form</text><text x="303" y="55">Email sender</text>
+          <text x="65" y="182">Calendar</text><text x="315" y="182">Accounting</text>
+          <text x="77" y="309">AI assistant</text><text x="303" y="309" fill="#a23529">Old trial app</text>
+        </g>
+        <g font-size="12.5" fill="#4a5360" text-anchor="middle">
+          <text x="77" y="75">adds new leads</text><text x="303" y="75">reads contacts</text>
+          <text x="65" y="202">adds meetings</text><text x="315" y="202">reads won deals</text>
+          <text x="77" y="329">reads and changes</text><text x="303" y="329" fill="#a23529">reads everything</text>
+        </g>
+      </svg>
+      <div style="font-size:15px; line-height:1.6; color:#5c6470; margin-top:14px; text-align:center">The dashed red line is the one to ask about first.</div>
+    </div>
+
+    <p>Then work through these steps:</p>
+    <ul>
+      <li><strong>Step 1: List every connected app.</strong> Look in your CRM's settings, not in your memory. Include free trials and tools a former employee set up.</li>
+      <li><strong>Step 2: Write down four things for each.</strong> What it does, who approved it, what it can see or change, and who owns it now.</li>
+      <li><strong>Step 3: Sort each one</strong> into keep, ask or remove.</li>
+      <li><strong>Step 4: Ask before you remove.</strong> If nobody knows what an app does, ask the team what would stop working without it.</li>
+      <li><strong>Step 5: Remove what you do not use or trust.</strong> Then watch for anything that breaks.</li>
+    </ul>
+
+    <div class="viz">
+      <div class="viz-label">Sorting the same example apps</div>
+      <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(200px,1fr)); gap:14px">
+        <div style="background:#e9f6f3; border-radius:14px; padding:14px">
+          <div style="font-size:16px; font-weight:700; color:#0b675c; margin-bottom:10px">Keep</div>
+          <div style="background:#ffffff; border-radius:10px; padding:11px 13px; margin-bottom:10px; font-size:14px; line-height:1.5; color:#4a5360"><strong style="display:block; color:#101720">Website form</strong>Used daily. Only adds leads. Owner: office manager.</div>
+          <div style="background:#ffffff; border-radius:10px; padding:11px 13px; margin-bottom:10px; font-size:14px; line-height:1.5; color:#4a5360"><strong style="display:block; color:#101720">Calendar</strong>Used daily. Only adds meetings. Owner: sales lead.</div>
+          <div style="background:#ffffff; border-radius:10px; padding:11px 13px; font-size:14px; line-height:1.5; color:#4a5360"><strong style="display:block; color:#101720">Accounting</strong>Used weekly. Only reads won deals. Owner: bookkeeper.</div>
+        </div>
+        <div style="background:#fdf0cf; border-radius:14px; padding:14px">
+          <div style="font-size:16px; font-weight:700; color:#7a5200; margin-bottom:10px">Ask</div>
+          <div style="background:#ffffff; border-radius:10px; padding:11px 13px; margin-bottom:10px; font-size:14px; line-height:1.5; color:#4a5360"><strong style="display:block; color:#101720">Email sender</strong>Useful, but can it also see deal notes? It does not need them.</div>
+          <div style="background:#ffffff; border-radius:10px; padding:11px 13px; font-size:14px; line-height:1.5; color:#4a5360"><strong style="display:block; color:#101720">AI assistant</strong>Does it need to change records, or only read them?</div>
+        </div>
+        <div style="background:#fbe3e0; border-radius:14px; padding:14px">
+          <div style="font-size:16px; font-weight:700; color:#a23529; margin-bottom:10px">Remove</div>
+          <div style="background:#ffffff; border-radius:10px; padding:11px 13px; font-size:14px; line-height:1.5; color:#4a5360"><strong style="display:block; color:#101720">Old trial app</strong>No owner. Reads everything. The team checked: nothing depends on it.</div>
+        </div>
+      </div>
+    </div>
+
+    <h3>If you use HubSpot</h3>
+    <p>You need to be a Super Admin, the highest access level. Go to <strong>Settings</strong>, then <strong>Integrations</strong>, then <strong>Connected Apps</strong>, then the <strong>Approved apps</strong> tab. Choose <strong>Manage access</strong> next to an app.</p>
+    <p><a href="https://knowledge.hubspot.com/integrations/manage-access-to-apps" target="_blank" rel="noopener">HubSpot's help page</a> explains an important difference. If you uninstall an app for one person, they can install it again. If you revoke approval, it is removed for everyone. Uninstalling can take up to 30 minutes to take effect.</p>
+    <p>Some connections HubSpot built itself, such as Gmail, Outlook and Google Calendar, are not managed there. HubSpot handles those through their own permissions, so check them separately.</p>
+
+    <h3>If you use Salesforce</h3>
+    <p>Salesforce tells customers to remove any app they do not use, recognize or trust. It also suggests running its Security Center Essentials check, and asking every vendor that can reach your data what it is doing about AI-era threats. Ask your admin or consultant to do this with you.</p>
+
+    <h3>If you use another CRM</h3>
+    <p>Look for a settings page named something like "Integrations", "Connected apps" or "API keys". If you cannot find it, ask the provider where it is.</p>
+
+    <h2>What if a connected app gets switched off?</h2>
+    <p>This can happen without you choosing it. If Salesforce believes an app puts customer data at risk, it can suspend it. Then the app's keys stop working, and <a href="https://www.salesforce.com/blog/understanding-salesforce-connected-app-or-external-client-app-suspension/" target="_blank" rel="noopener">everything that depends on it stops too</a>.</p>
+    <p>Salesforce does not fix the other company's app. It turns the app back on only after the app's maker fixes the problem, and only if that maker is in the Salesforce Partner Program. So before you rely on a Salesforce app, ask the maker if they are a member.</p>
+    <p>For each important app, ask one question: <strong>if this stopped tomorrow, what would we do?</strong> If your website leads reach the sales team through only one connector, you want to know that before it fails. Write down a simple backup, such as an email copy of each new form.</p>
+
+    <h2>What else protects your customer data?</h2>
+    <ul>
+      <li><strong>Multi-factor authentication.</strong> A second proof at login, besides the password, such as a code or a prompt on your phone. Salesforce says it now requires this for all users, and a stronger kind that resists fake login pages for admins. Turn on the strongest option your CRM offers.</li>
+      <li><strong>Least access.</strong> Give each person and app only what the job needs. A tool that sends newsletters probably does not need your deal notes.</li>
+      <li><strong>Old accounts and keys.</strong> Remove logins for people who have left. Replace keys that have not changed in a long time.</li>
+      <li><strong>One team rule.</strong> Nobody approves a new app without asking the person who owns the CRM.</li>
+    </ul>
+    <p>Then set a reminder to repeat the check every three months. New apps are easy to add and easy to forget.</p>
+    <p>This matters even more if you are adding AI tools, because each one is another door into the data. My guide on how to <a href="/blog/connect-ai-to-crm-small-business">connect AI to your CRM</a> covers what to check before you allow it.</p>
+
+    <h2>Do you need a new CRM to fix this?</h2>
+    <p>Usually not. You can review what is connected, and who has access, on the system you already have.</p>
+    <p>Sometimes the list shows a deeper problem, such as five tools patched together to copy the same customer from one system to another. Then fewer, cleaner links can be easier to look after.</p>
+
+    <h2>FAQ</h2>
+    <h3>How often should a small business review connected apps?</h3>
+    <p>Every three months is a sensible habit. Also check when someone who manages your tools leaves, or when a vendor reports a security problem.</p>
+    <h3>Will removing an app delete my customer data?</h3>
+    <p>Do not assume either way. It depends on the app and what it stored. Export what you need and read the app's help pages before you remove it.</p>
+    <h3>Does multi-factor authentication protect against a risky app?</h3>
+    <p>Not on its own. It protects the front door, where people log in. An app with a saved key uses the side door. You need both the login protection and the app review.</p>
+    <h3>Who should own CRM security in a small company?</h3>
+    <p>One named person, even if it is not their main job. They approve new apps, keep the list, and remove access when people leave.</p>
+
+    <h2>Not sure what is connected to your CRM?</h2>
+    <p>I build <a href="/crm-builds">custom CRMs and CRM integrations</a> with role-based access, so each person sees only what their job needs. If you do not know what is connected to your CRM or why, tell me what you use now. We start with a free scoping call.</p>
+
+    <div style="margin:36px 0 8px">
+      <a href="/#contact" class="btn-primary" style="display:inline-flex; align-items:center; gap:10px; font-size:16px; font-weight:600; padding:15px 28px; border-radius:999px">Book a free call <span>&#8594;</span></a>
+    </div>
+
+    <p style="font-size:14px; color:#8d949e; margin-top:36px">Sources: <a href="https://www.salesforce.com/blog/ai-driven-attacks-salesforce-security-response/" target="_blank" rel="noopener">Salesforce, attacks are accelerating (Dec 17, 2026)</a>; <a href="https://www.salesforce.com/blog/understanding-salesforce-connected-app-or-external-client-app-suspension/" target="_blank" rel="noopener">Salesforce, app suspension (Nov 23, 2026)</a>; <a href="https://knowledge.hubspot.com/integrations/manage-access-to-apps" target="_blank" rel="noopener">HubSpot, manage access to apps</a>; <a href="https://www.finra.org/rules-guidance/guidance/cybersecurity-alert-klue-oauth-breach-and-salesforce-data-exfiltration" target="_blank" rel="noopener">FINRA, cybersecurity alert on Klue</a>. Checked December 24, 2026.</p>
+  </div>
+</article>
+
+
+<footer style="background:#ffffff; border-top:1px solid #e5e8ec; padding:28px 24px; margin-top:40px">
+  <div style="max-width:1000px; margin:0 auto; display:flex; flex-wrap:wrap; gap:10px; align-items:center; justify-content:space-between; font-size:14px; color:#8d949e">
+    <span>&copy; 2026 Jeel Kakadiya. All rights reserved.</span>
+    <span style="font-family:'IBM Plex Mono',monospace; font-size:12px; letter-spacing:0.1em; text-transform:uppercase">Freelance developer · Phoenix, AZ</span>
+  </div>
+</footer>
+</div>
+</body>
+</html>
