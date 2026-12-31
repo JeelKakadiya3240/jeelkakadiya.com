@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<title>Microsoft 365 Scan to Email: The January 2027 Change · Jeel Kakadiya</title>
+<meta name="description" content="Microsoft 365 scan to email can stop in late January 2027, when password-only sending is turned off. How to check every sender and pick a fix.">
+<link rel="canonical" href="https://www.jeelkakadiya.com/blog/microsoft-365-scan-to-email-2027">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-5BG9Y5WFEK"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-5BG9Y5WFEK');
+</script>
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Jeel Kakadiya">
+<meta property="og:title" content="Microsoft 365 Scan to Email: The January 2027 Change">
+<meta property="og:description" content="Microsoft 365 scan to email can stop in late January 2027, when password-only sending is turned off. How to check every sender and pick a fix.">
+<meta property="og:url" content="https://www.jeelkakadiya.com/blog/microsoft-365-scan-to-email-2027">
+<meta property="og:image" content="https://www.jeelkakadiya.com/assets/og-image-v4.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Microsoft 365 Scan to Email: The January 2027 Change">
+<meta name="twitter:description" content="Scans and app emails that sign in with a saved password may stop in late January 2027. How to find every sender, fix it, or ask for more time.">
+<meta name="twitter:image" content="https://www.jeelkakadiya.com/assets/og-image-v4.png">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Microsoft 365 Scan to Email: The January 2027 Change",
+  "description": "Microsoft 365 scan to email can stop in late January 2027, when password-only sending is turned off. How to check every sender and pick a fix.",
+  "image": "https://www.jeelkakadiya.com/assets/og-image-v4.png",
+  "datePublished": "2026-12-31",
+  "dateModified": "2026-12-31",
+  "author": { "@type": "Person", "name": "Jeel Kakadiya", "url": "https://www.jeelkakadiya.com/" },
+  "publisher": { "@type": "Person", "name": "Jeel Kakadiya" },
+  "about": { "@type": "Thing", "name": "Microsoft 365 ending password-only sign-in for scanners and apps that send email" },
+  "mainEntityOfPage": "https://www.jeelkakadiya.com/blog/microsoft-365-scan-to-email-2027"
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; font-family: Poppins, system-ui, sans-serif; background: #ffffff; color: #101720; -webkit-font-smoothing: antialiased; }
+  a { color: #0e7c6f; text-decoration: none; }
+  img { max-width: 100%; }
+  h1, h2, h3 { font-family: 'Poppins', system-ui, sans-serif; }
+  .nav-link { color: #3f4855; transition: color .2s ease; }
+  .nav-link:hover { color: #0e7c6f; }
+  .prose { max-width: 720px; margin: 0 auto; padding: 0 24px; }
+  .prose p { font-size: 18px; line-height: 1.78; color: #374151; margin: 0 0 22px; }
+  .prose h2 { font-size: clamp(23px,3vw,29px); font-weight: 600; letter-spacing: -0.02em; color: #101720; margin: 46px 0 14px; }
+  .prose h3 { font-size: 20px; font-weight: 600; color: #101720; margin: 30px 0 8px; }
+  .prose ul { margin: 0 0 22px; padding: 0; list-style: none; }
+  .prose li { font-size: 18px; line-height: 1.7; color: #374151; margin: 0 0 12px; position: relative; padding-left: 22px; }
+  .prose li::before { content: ""; position: absolute; left: 2px; top: 11px; width: 7px; height: 7px; border-radius: 50%; background: #0e7c6f; }
+  .prose strong { color: #101720; font-weight: 600; }
+  .prose blockquote { margin: 28px 0; padding: 4px 0 4px 22px; border-left: 3px solid #0e7c6f; color: #1a2230; font-size: 20px; font-weight: 500; line-height: 1.55; }
+  .btn-primary { background:#0f1720; color:#ffffff; transition: background .2s ease, transform .2s ease; }
+  .btn-primary:hover { background:#0e7c6f; transform: translateX(2px); }
+
+  /* visuals */
+  .viz { margin: 30px 0; border: 1px solid #e7e9ec; border-radius: 16px; padding: 24px 22px; background: #fafbfc; }
+  .viz-label { font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #8d949e; margin-bottom: 18px; }
+  .viz-note { font-size: 15px; line-height: 1.6; color: #5c6470; margin: 16px 0 0; }
+  .check { list-style: none; margin: 0; padding: 0; }
+  .check li { position: relative; padding-left: 34px; font-size: 16px; line-height: 1.5; color: #39414d; margin: 0 0 16px; }
+  .check li:last-child { margin-bottom: 0; }
+  .check li::before { content: ""; position: absolute; left: 0; top: -1px; width: 22px; height: 22px; border-radius: 6px; background: #e9f6f3; }
+  .check li::after { content: ""; position: absolute; left: 7px; top: 3px; width: 6px; height: 11px; border: solid #0e7c6f; border-width: 0 2.5px 2.5px 0; transform: rotate(42deg); }
+  .check li strong { color: #101720; font-weight: 600; }
+  .cmp-scroll { overflow-x: auto; margin: 6px 0 4px; -webkit-overflow-scrolling: touch; }
+  table.cmp { width: 100%; min-width: 560px; border-collapse: collapse; font-size: 15px; }
+  table.cmp th, table.cmp td { text-align: left; padding: 13px 14px; border-bottom: 1px solid #eceef1; vertical-align: top; line-height: 1.5; }
+  table.cmp thead th { font-family: 'IBM Plex Mono', monospace; font-size: 11px; text-transform: uppercase; letter-spacing: 0.07em; color: #8d949e; font-weight: 500; }
+  table.cmp td:first-child, table.cmp th:first-child { font-weight: 600; color: #101720; width: 22%; }
+  table.cmp td { color: #4a5360; }
+  .picks { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 26px 0; }
+  .pick { border: 1px solid #e7e9ec; border-radius: 16px; padding: 22px 22px 8px; background: #ffffff; }
+  .pick.good { border-color: rgba(14,124,111,0.3); background: #f4fbf9; }
+  .pick.bad { border-color: rgba(200,74,62,0.28); background: #fdf5f4; }
+  .pick-h { font-weight: 700; font-size: 17px; letter-spacing: -0.01em; color: #101720; margin-bottom: 12px; }
+  .pick.good .pick-h { color: #0b675c; }
+  .pick.bad .pick-h { color: #b24134; }
+  .pick ul { margin: 0; padding: 0; list-style: none; }
+  .pick li { position: relative; padding-left: 20px; font-size: 15px; line-height: 1.55; color: #44505c; margin: 0 0 12px; }
+  .pick li::before { content: ""; position: absolute; left: 0; top: 8px; width: 6px; height: 6px; border-radius: 50%; background: #7a8699; }
+  .pick.good li::before { background: #0e7c6f; }
+  .pick.bad li::before { background: #cf6054; }
+
+  @media (min-width: 900px) { .viz, .picks { margin-left: -64px; margin-right: -64px; } }
+  @media (max-width: 640px) { .picks { grid-template-columns: 1fr; } }
+  @media (max-width: 700px) { .nav-links-desktop { display:none; } }
+</style>
+</head>
+<body>
+<div style="width:100%; overflow-x:hidden">
+
+<nav style="position:sticky; top:0; z-index:50; background:rgba(255,255,255,0.92); backdrop-filter:blur(10px); border-bottom:1px solid #ececec">
+  <div style="max-width:1000px; margin:0 auto; padding:0 24px; height:62px; display:flex; align-items:center; justify-content:space-between">
+    <a href="/" style="font-size:22px; font-weight:700; letter-spacing:-0.02em; color:#101720; display:flex; align-items:baseline; gap:6px">Jeel K<span style="width:7px; height:7px; border-radius:50%; background:#0e7c6f; display:inline-block"></span></a>
+    <div class="nav-links-desktop" style="display:flex; align-items:center; gap:34px; font-size:15px">
+      <a href="/#projects" class="nav-link">Projects</a>
+      <a href="/#services" class="nav-link">Services</a>
+      <a href="/blog" class="nav-link">Blog</a>
+      <a href="/#contact" class="nav-link">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<article style="padding:64px 0 40px">
+  <div class="prose">
+    <a href="/blog" style="font-family:'IBM Plex Mono',monospace; font-size:12px; letter-spacing:0.14em; text-transform:uppercase; color:#0e7c6f">&larr; Blog</a>
+    <h1 style="font-size:clamp(32px,5vw,48px); line-height:1.1; font-weight:700; letter-spacing:-0.03em; margin:18px 0 0; color:#101720">Microsoft 365 Scan to Email: The January 2027 Change</h1>
+    <div style="display:flex; flex-wrap:wrap; gap:8px 16px; align-items:center; margin-top:18px; font-size:14px; color:#8d949e; font-family:'IBM Plex Mono',monospace">
+      <span>Dec 31, 2026</span><span>·</span><span>7 min read</span><span>·</span><span>Jeel Kakadiya</span>
+    </div>
+  </div>
+
+  <div class="prose" style="margin-top:40px">
+    <p><strong>Short answer:</strong> Microsoft 365 scan to email may stop working if your scanner signs in with only a username and password. The same goes for emails sent by your website, CRM or other apps. Microsoft planned this change for the end of December 2026 and has moved it to the end of January 2027. Use the extra weeks to find everything that sends email for you.</p>
+
+    <h2>Key takeaways</h2>
+    <ul>
+      <li>The change affects devices and apps that send email through Microsoft 365 with a saved password.</li>
+      <li>It starts toward the end of January 2027 and spreads slowly, so not every business is hit on the same day.</li>
+      <li>A report in your Microsoft 365 admin tools shows which mailboxes still use the old sign-in.</li>
+      <li>You can ask for extra time for up to 50 mailboxes, until March 31, 2027. That buys time. It does not fix anything.</li>
+    </ul>
+
+    <h2>Will Microsoft 365 scan to email stop working in 2027?</h2>
+    <p>It might. It depends on how your scanner signs in, not on its age or brand.</p>
+    <p>Many office devices and apps cannot deliver email on their own. They borrow a Microsoft 365 mailbox to do it. Microsoft's <a href="https://learn.microsoft.com/en-us/exchange/mail-flow-best-practices/how-to-set-up-a-multifunction-device-or-application-to-send-email-using-microsoft-365-or-office-365" target="_blank" rel="noopener">setup guide</a> gives two examples: scanners that email your documents, and an appointment app that emails reminders.</p>
+    <p>There are two ways to sign in to that mailbox:</p>
+    <ul>
+      <li><strong>The old way, called Basic authentication.</strong> The device stores a username and password and sends them every time. It is like giving someone a copy of your key.</li>
+      <li><strong>The new way, called OAuth or modern authentication.</strong> The app gets a pass that is made only for that app and runs out after a while. It is like a visitor badge.</li>
+    </ul>
+    <p>Microsoft is closing the old way for sending mail. Its <a href="https://techcommunity.microsoft.com/blog/exchange/exchange-online-smtp-auth-basic-authentication-deprecation-timeline/4489835" target="_blank" rel="noopener">timeline</a>, revised on December 22, 2026, says it will be off by default for existing business accounts at the end of January 2027. Older articles may still show the December date. Microsoft plans to announce the final removal date in the second half of 2027.</p>
+
+    <h2>Which app emails could stop without you noticing?</h2>
+    <p>The risky ones are the emails nobody watches. For example:</p>
+    <ul>
+      <li>Scans from the office copier</li>
+      <li>"New enquiry" messages from your website form</li>
+      <li>Quotes, invoices or reminders from your CRM, billing or booking tool</li>
+      <li>Alerts from a security system, a backup or a server</li>
+      <li>A weekly report that emails itself</li>
+    </ul>
+    <p>These are my examples of what to check. Each one is affected only if it signs in to Microsoft 365 the old way. The email settings on the device or app give you a good clue:</p>
+
+    <div class="viz">
+      <div class="viz-label">Example: email settings on an office scanner</div>
+      <div style="display:flex; flex-wrap:wrap; gap:24px 32px; align-items:center">
+        <div style="flex:1 1 270px; background:#101720; border-radius:18px; padding:16px">
+          <div style="background:#ffffff; border-radius:8px; padding:16px">
+            <div style="font-size:15px; font-weight:700; color:#101720; margin-bottom:14px">Scan to email: setup</div>
+            <div style="font-size:14px; color:#5c6470">Mail server</div>
+            <div style="display:flex; align-items:center; justify-content:space-between; gap:8px; border:2px solid #b24134; border-radius:8px; padding:8px 10px; margin:4px 0 14px; font-size:15px; color:#101720"><span>smtp.office365.com</span><span style="flex:none; width:24px; height:24px; border-radius:50%; background:#b24134; color:#ffffff; font-size:14px; font-weight:700; line-height:24px; text-align:center">1</span></div>
+            <div style="font-size:14px; color:#5c6470">User name</div>
+            <div style="border:1px solid #d5dade; border-radius:8px; padding:8px 10px; margin:4px 0 14px; font-size:15px; color:#101720">Office scanner mailbox</div>
+            <div style="font-size:14px; color:#5c6470">Password</div>
+            <div style="display:flex; align-items:center; justify-content:space-between; gap:8px; border:2px solid #b24134; border-radius:8px; padding:8px 10px; margin:4px 0 0; font-size:15px; color:#101720"><span aria-label="hidden password">&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;</span><span style="flex:none; width:24px; height:24px; border-radius:50%; background:#b24134; color:#ffffff; font-size:14px; font-weight:700; line-height:24px; text-align:center">2</span></div>
+          </div>
+        </div>
+        <div style="flex:1 1 240px; font-size:16px; line-height:1.55; color:#39414d">
+          <div style="margin-bottom:14px"><strong style="color:#101720; font-weight:600">1. This server name</strong> means the device sends through Microsoft 365.</div>
+          <div style="margin-bottom:14px"><strong style="color:#101720; font-weight:600">2. A saved password</strong> suggests it signs in the old way.</div>
+          <div>See both together? Put this device on your list and confirm it in the report below.</div>
+        </div>
+      </div>
+      <div style="font-size:15px; line-height:1.6; color:#5c6470; margin-top:18px">Made-up screen. Your device may use other names, such as "SMTP server" or "smart host".</div>
+    </div>
+
+    <p>What does a failure look like? For the final removal, Microsoft's <a href="https://techcommunity.microsoft.com/blog/exchange/exchange-online-to-retire-basic-auth-for-client-submission-smtp-auth/4114750" target="_blank" rel="noopener">original announcement</a> gives this error: "550 5.7.30 Basic authentication is not supported for Client Submission." It may only show up in a device log that nobody reads, so do not wait for it.</p>
+
+    <h2>How do you check which apps still use the old sign-in?</h2>
+    <p>Ask the person who manages your Microsoft 365 to do this:</p>
+    <ul>
+      <li><strong>Step 1: Open the report.</strong> In the Exchange admin center, where your business email is managed, go to Reports, then Mail flow. Open the SMTP AUTH clients report.</li>
+      <li><strong>Step 2: Widen the dates.</strong> It <a href="https://learn.microsoft.com/en-us/exchange/monitoring/mail-flow-reports/mfr-smtp-auth-clients-report" target="_blank" rel="noopener">shows the last 7 days at first and can cover up to 90</a>. Choose 90, so you catch monthly jobs.</li>
+      <li><strong>Step 3: Look for "Basic Auth".</strong> Each sender is marked Basic Auth (old) or Modern Auth (new).</li>
+      <li><strong>Step 4: Export the list.</strong> Next to each mailbox, write what uses it and who looks after it.</li>
+      <li><strong>Step 5: Add the rare ones.</strong> Something that runs once a year may not be in the report. Walk around the office and go through your app list too.</li>
+    </ul>
+    <p>The report lists the sending address, not the machine behind it. If the copier and the website share one login, you will have to trace each of them.</p>
+
+    <h2>What are your options to fix it?</h2>
+    <p>Microsoft recommends moving to the new sign-in wherever possible. So first ask the maker of the device or app: "Do you support OAuth for sending through Microsoft 365?" If the answer is no, there are other routes.</p>
+
+    <div class="viz">
+      <div class="viz-label">Four ways to keep the emails going</div>
+      <div class="cmp-scroll">
+        <table class="cmp">
+          <thead><tr><th>Option</th><th>May fit when</th><th>Watch out for</th></tr></thead>
+          <tbody>
+            <tr><td>New sign-in (OAuth)</td><td>The device or app supports it</td><td>It may need an update or new settings from the maker</td></tr>
+            <tr><td>High Volume Email</td><td>The emails go only to people inside your company</td><td>It cannot send to customers or anyone outside</td></tr>
+            <tr><td>A separate sending service, such as Azure Communication Services Email</td><td>The emails go to customers too</td><td>It takes setup, and it is one more service to look after</td></tr>
+            <tr><td>SMTP relay (Microsoft 365 passes the mail on)</td><td>The equipment is in your office and the options above do not work</td><td>It needs a certificate or a fixed internet address that only you use</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div style="font-size:15px; line-height:1.6; color:#5c6470; margin-top:18px">Based on Microsoft's setup guide. If you run your own mail server in the office, that can be another route.</div>
+    </div>
+
+    <p>The right choice depends on two things: who receives the email, and where the sender runs. A copier in your office and a website hosted elsewhere often need different answers. For example, Microsoft says SMTP relay cannot be used from a service hosted by another company.</p>
+    <p>The guide also lists a method called Direct Send. Microsoft recommends it only for advanced customers, and it cannot reach people outside your company.</p>
+    <p>Change one sender at a time. Send a test, then check that the email really arrived.</p>
+
+    <h2>Should you ask for the temporary exemption?</h2>
+    <p>Yes, if something important cannot be fixed before the change reaches you. An exemption means those mailboxes can keep using the old sign-in a little longer. Microsoft's <a href="https://techcommunity.microsoft.com/blog/exchange/reminder-smtp-auth-basic-authentication-will-be-disabled-by-default-soon/4583078" target="_blank" rel="noopener">December 16 reminder</a> says a Global Admin or Exchange Admin can request it with <a href="https://aka.ms/SMTPBasicAuthDiag" target="_blank" rel="noopener">this Microsoft tool</a> (it opens your admin center).</p>
+
+    <div class="viz">
+      <div class="viz-label">How far the exemption stretches</div>
+      <svg viewBox="0 0 380 232" role="img" aria-labelledby="exT" style="display:block; width:100%; max-width:480px; margin:0 auto; font-family:Poppins,system-ui,sans-serif">
+        <title id="exT">Five rows of ten mailboxes. Each row is one request of up to 10 mailboxes. Five full requests reach the limit of 50.</title>
+        <defs><g id="env"><rect width="20" height="15" rx="2.5" fill="#d3ebe6" stroke="#0e7c6f" stroke-width="1.5"/><path d="M1.5 2.5 L10 9 L18.5 2.5" fill="none" stroke="#0e7c6f" stroke-width="1.5"/></g></defs>
+        <text x="4" y="23" font-size="14.5" fill="#39414d">Request 1</text><use href="#env" x="88" y="10"/><use href="#env" x="117" y="10"/><use href="#env" x="146" y="10"/><use href="#env" x="175" y="10"/><use href="#env" x="204" y="10"/><use href="#env" x="233" y="10"/><use href="#env" x="262" y="10"/><use href="#env" x="291" y="10"/><use href="#env" x="320" y="10"/><use href="#env" x="349" y="10"/>
+        <text x="4" y="59" font-size="14.5" fill="#39414d">Request 2</text><use href="#env" x="88" y="46"/><use href="#env" x="117" y="46"/><use href="#env" x="146" y="46"/><use href="#env" x="175" y="46"/><use href="#env" x="204" y="46"/><use href="#env" x="233" y="46"/><use href="#env" x="262" y="46"/><use href="#env" x="291" y="46"/><use href="#env" x="320" y="46"/><use href="#env" x="349" y="46"/>
+        <text x="4" y="95" font-size="14.5" fill="#39414d">Request 3</text><use href="#env" x="88" y="82"/><use href="#env" x="117" y="82"/><use href="#env" x="146" y="82"/><use href="#env" x="175" y="82"/><use href="#env" x="204" y="82"/><use href="#env" x="233" y="82"/><use href="#env" x="262" y="82"/><use href="#env" x="291" y="82"/><use href="#env" x="320" y="82"/><use href="#env" x="349" y="82"/>
+        <text x="4" y="131" font-size="14.5" fill="#39414d">Request 4</text><use href="#env" x="88" y="118"/><use href="#env" x="117" y="118"/><use href="#env" x="146" y="118"/><use href="#env" x="175" y="118"/><use href="#env" x="204" y="118"/><use href="#env" x="233" y="118"/><use href="#env" x="262" y="118"/><use href="#env" x="291" y="118"/><use href="#env" x="320" y="118"/><use href="#env" x="349" y="118"/>
+        <text x="4" y="167" font-size="14.5" fill="#39414d">Request 5</text><use href="#env" x="88" y="154"/><use href="#env" x="117" y="154"/><use href="#env" x="146" y="154"/><use href="#env" x="175" y="154"/><use href="#env" x="204" y="154"/><use href="#env" x="233" y="154"/><use href="#env" x="262" y="154"/><use href="#env" x="291" y="154"/><use href="#env" x="320" y="154"/><use href="#env" x="349" y="154"/>
+        <line x1="4" y1="188" x2="376" y2="188" stroke="#d5dade" stroke-width="1.5"/>
+        <text x="4" y="217" font-size="16" font-weight="700" fill="#101720">50 mailboxes at most, until March 31, 2027</text>
+      </svg>
+      <div style="font-size:15px; line-height:1.6; color:#5c6470; margin-top:14px">Each envelope is one mailbox. You can enter up to 10 per request.</div>
+    </div>
+
+    <p>Two warnings from Microsoft:</p>
+    <ul>
+      <li><strong>Your current settings do not count.</strong> Even if sending with a password is already switched on for a mailbox, that does not exempt it. You have to use the tool. The timeline page does say admins can still turn the old way on if needed, but I would not plan around that line.</li>
+      <li><strong>Do not count on urgent help.</strong> If your mail is blocked, you cannot raise it as an emergency, because the change was planned and announced.</li>
+    </ul>
+
+    <h2>Why is this worth more than a quick fix?</h2>
+    <p>This change shows you how many parts of your business may depend on a saved password that nobody remembers setting up.</p>
+    <p>While you have the list, ask three questions about each sender. Is this email still needed? Who notices if it fails? Is email even the right way to move this information?</p>
+    <p>Take a website enquiry. It can be saved straight into your CRM, the system where you keep your customers. The email then becomes a backup alert, not the only record. That is the kind of <a href="/crm-builds">CRM integration</a> I build, along with <a href="/website-development">websites</a> whose forms do not fail in silence.</p>
+    <p>Do you also read your business mail inside Gmail? Then see <a href="/blog/gmail-pop-ending-business-email">Gmail POP ending</a>, a separate change that is also due in January 2027.</p>
+
+    <h2>FAQ</h2>
+    <h3>When does Microsoft turn off SMTP Basic authentication?</h3>
+    <p>For existing accounts, the rollout begins toward the end of January 2027 and is gradual. Microsoft has not said which day it will reach your business. For accounts created after January 2027, the old way will be off from the start.</p>
+    <h3>Does this affect my Outlook app?</h3>
+    <p>Probably not. Microsoft says <a href="https://learn.microsoft.com/en-us/exchange/clients-and-mobile-in-exchange-online/authenticated-client-smtp-submission" target="_blank" rel="noopener">virtually all modern email apps</a>, including Outlook and the iPhone Mail app, do not send this way. The exception is an email program set up with POP or IMAP, two older ways of collecting mail. Those do send this way, so check them.</p>
+    <h3>I use an app password. Am I safe?</h3>
+    <p>Do not assume so. An app password is a special password you create for an app, but it is still a password. Look for that sender in the report and see if it is marked Basic Auth.</p>
+    <h3>What if my email is not on Microsoft 365?</h3>
+    <p>This change is only about Microsoft's business email, called Exchange Online. Ask your own provider if it has similar plans.</p>
+
+    <h2>Not sure what sends email in your business?</h2>
+    <p>Tell me which devices and apps you use. We can work out what needs to change and what can stay.</p>
+
+    <div style="margin:36px 0 8px">
+      <a href="/#contact" class="btn-primary" style="display:inline-flex; align-items:center; gap:10px; font-size:16px; font-weight:600; padding:15px 28px; border-radius:999px">Book a free call <span>&#8594;</span></a>
+    </div>
+
+    <p style="font-size:14px; color:#8d949e; margin-top:36px">Sources: Microsoft Exchange Team, <a href="https://techcommunity.microsoft.com/blog/exchange/reminder-smtp-auth-basic-authentication-will-be-disabled-by-default-soon/4583078" target="_blank" rel="noopener">Reminder: SMTP AUTH Basic Authentication Will Be Disabled by Default Soon</a> (December 16, 2026), <a href="https://techcommunity.microsoft.com/blog/exchange/exchange-online-smtp-auth-basic-authentication-deprecation-timeline/4489835" target="_blank" rel="noopener">Deprecation Timeline</a> (revised December 22, 2026) and <a href="https://techcommunity.microsoft.com/blog/exchange/exchange-online-to-retire-basic-auth-for-client-submission-smtp-auth/4114750" target="_blank" rel="noopener">original announcement</a>; Microsoft Learn, <a href="https://learn.microsoft.com/en-us/exchange/mail-flow-best-practices/how-to-set-up-a-multifunction-device-or-application-to-send-email-using-microsoft-365-or-office-365" target="_blank" rel="noopener">device and app setup guide</a>, <a href="https://learn.microsoft.com/en-us/exchange/monitoring/mail-flow-reports/mfr-smtp-auth-clients-report" target="_blank" rel="noopener">SMTP AUTH clients report</a>, <a href="https://learn.microsoft.com/en-us/exchange/clients-and-mobile-in-exchange-online/authenticated-client-smtp-submission" target="_blank" rel="noopener">SMTP AUTH settings</a>, <a href="https://learn.microsoft.com/en-us/exchange/mail-flow-best-practices/high-volume-mails-m365" target="_blank" rel="noopener">High Volume Email</a> and <a href="https://learn.microsoft.com/en-us/exchange/clients-and-mobile-in-exchange-online/deprecation-of-basic-authentication-exchange-online" target="_blank" rel="noopener">Basic authentication</a>. Checked December 31, 2026.</p>
+  </div>
+</article>
+
+
+<footer style="background:#ffffff; border-top:1px solid #e5e8ec; padding:28px 24px; margin-top:40px">
+  <div style="max-width:1000px; margin:0 auto; display:flex; flex-wrap:wrap; gap:10px; align-items:center; justify-content:space-between; font-size:14px; color:#8d949e">
+    <span>&copy; 2026 Jeel Kakadiya. All rights reserved.</span>
+    <span style="font-family:'IBM Plex Mono',monospace; font-size:12px; letter-spacing:0.1em; text-transform:uppercase">Freelance developer · Phoenix, AZ</span>
+  </div>
+</footer>
+</div>
+</body>
+</html>
