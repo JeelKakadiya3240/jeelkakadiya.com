@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<title>WordPress Plugin Security: A Small Business Check · Jeel Kakadiya</title>
+<meta name="description" content="Attackers are using old and new plugin flaws to break into WordPress sites. A plain WordPress plugin security check for small business owners.">
+<link rel="canonical" href="https://www.jeelkakadiya.com/blog/wordpress-plugin-security-small-business">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-5BG9Y5WFEK"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-5BG9Y5WFEK');
+</script>
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Jeel Kakadiya">
+<meta property="og:title" content="WordPress Plugin Security: A Small Business Check">
+<meta property="og:description" content="Attackers are using old and new plugin flaws to break into WordPress sites. A plain WordPress plugin security check for small business owners.">
+<meta property="og:url" content="https://www.jeelkakadiya.com/blog/wordpress-plugin-security-small-business">
+<meta property="og:image" content="https://www.jeelkakadiya.com/assets/og-image-v4.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="WordPress Plugin Security: A Small Business Check">
+<meta name="twitter:description" content="Two recent attack reports show why updates matter. Which plugins to check first, how to update safely, and how to look for files an attacker left behind.">
+<meta name="twitter:image" content="https://www.jeelkakadiya.com/assets/og-image-v4.png">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "WordPress Plugin Security: A Small Business Check",
+  "description": "Attackers are using old and new plugin flaws to break into WordPress sites. A plain WordPress plugin security check for small business owners.",
+  "image": "https://www.jeelkakadiya.com/assets/og-image-v4.png",
+  "datePublished": "2026-12-31",
+  "dateModified": "2026-12-31",
+  "author": { "@type": "Person", "name": "Jeel Kakadiya", "url": "https://www.jeelkakadiya.com/" },
+  "publisher": { "@type": "Person", "name": "Jeel Kakadiya" },
+  "about": { "@type": "Thing", "name": "Keeping WordPress plugins updated and checking a small business website for a break-in" },
+  "mainEntityOfPage": "https://www.jeelkakadiya.com/blog/wordpress-plugin-security-small-business"
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; font-family: Poppins, system-ui, sans-serif; background: #ffffff; color: #101720; -webkit-font-smoothing: antialiased; }
+  a { color: #0e7c6f; text-decoration: none; }
+  img { max-width: 100%; }
+  h1, h2, h3 { font-family: 'Poppins', system-ui, sans-serif; }
+  .nav-link { color: #3f4855; transition: color .2s ease; }
+  .nav-link:hover { color: #0e7c6f; }
+  .prose { max-width: 720px; margin: 0 auto; padding: 0 24px; }
+  .prose p { font-size: 18px; line-height: 1.78; color: #374151; margin: 0 0 22px; }
+  .prose h2 { font-size: clamp(23px,3vw,29px); font-weight: 600; letter-spacing: -0.02em; color: #101720; margin: 46px 0 14px; }
+  .prose h3 { font-size: 20px; font-weight: 600; color: #101720; margin: 30px 0 8px; }
+  .prose ul { margin: 0 0 22px; padding: 0; list-style: none; }
+  .prose li { font-size: 18px; line-height: 1.7; color: #374151; margin: 0 0 12px; position: relative; padding-left: 22px; }
+  .prose li::before { content: ""; position: absolute; left: 2px; top: 11px; width: 7px; height: 7px; border-radius: 50%; background: #0e7c6f; }
+  .prose strong { color: #101720; font-weight: 600; }
+  .prose blockquote { margin: 28px 0; padding: 4px 0 4px 22px; border-left: 3px solid #0e7c6f; color: #1a2230; font-size: 20px; font-weight: 500; line-height: 1.55; }
+  .btn-primary { background:#0f1720; color:#ffffff; transition: background .2s ease, transform .2s ease; }
+  .btn-primary:hover { background:#0e7c6f; transform: translateX(2px); }
+
+  /* visuals */
+  .viz { margin: 30px 0; border: 1px solid #e7e9ec; border-radius: 16px; padding: 24px 22px; background: #fafbfc; }
+  .viz-label { font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #8d949e; margin-bottom: 18px; }
+  .viz-note { font-size: 15px; line-height: 1.6; color: #5c6470; margin: 16px 0 0; }
+  .check { list-style: none; margin: 0; padding: 0; }
+  .check li { position: relative; padding-left: 34px; font-size: 16px; line-height: 1.5; color: #39414d; margin: 0 0 16px; }
+  .check li:last-child { margin-bottom: 0; }
+  .check li::before { content: ""; position: absolute; left: 0; top: -1px; width: 22px; height: 22px; border-radius: 6px; background: #e9f6f3; }
+  .check li::after { content: ""; position: absolute; left: 7px; top: 3px; width: 6px; height: 11px; border: solid #0e7c6f; border-width: 0 2.5px 2.5px 0; transform: rotate(42deg); }
+  .check li strong { color: #101720; font-weight: 600; }
+  .cmp-scroll { overflow-x: auto; margin: 6px 0 4px; -webkit-overflow-scrolling: touch; }
+  table.cmp { width: 100%; min-width: 560px; border-collapse: collapse; font-size: 15px; }
+  table.cmp th, table.cmp td { text-align: left; padding: 13px 14px; border-bottom: 1px solid #eceef1; vertical-align: top; line-height: 1.5; }
+  table.cmp thead th { font-family: 'IBM Plex Mono', monospace; font-size: 11px; text-transform: uppercase; letter-spacing: 0.07em; color: #8d949e; font-weight: 500; }
+  table.cmp td:first-child, table.cmp th:first-child { font-weight: 600; color: #101720; width: 22%; }
+  table.cmp td { color: #4a5360; }
+  .picks { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 26px 0; }
+  .pick { border: 1px solid #e7e9ec; border-radius: 16px; padding: 22px 22px 8px; background: #ffffff; }
+  .pick.good { border-color: rgba(14,124,111,0.3); background: #f4fbf9; }
+  .pick.bad { border-color: rgba(200,74,62,0.28); background: #fdf5f4; }
+  .pick-h { font-weight: 700; font-size: 17px; letter-spacing: -0.01em; color: #101720; margin-bottom: 12px; }
+  .pick.good .pick-h { color: #0b675c; }
+  .pick.bad .pick-h { color: #b24134; }
+  .pick ul { margin: 0; padding: 0; list-style: none; }
+  .pick li { position: relative; padding-left: 20px; font-size: 15px; line-height: 1.55; color: #44505c; margin: 0 0 12px; }
+  .pick li::before { content: ""; position: absolute; left: 0; top: 8px; width: 6px; height: 6px; border-radius: 50%; background: #7a8699; }
+  .pick.good li::before { background: #0e7c6f; }
+  .pick.bad li::before { background: #cf6054; }
+
+  @media (min-width: 900px) { .viz, .picks { margin-left: -64px; margin-right: -64px; } }
+  @media (max-width: 640px) { .picks { grid-template-columns: 1fr; } }
+  @media (max-width: 700px) { .nav-links-desktop { display:none; } }
+</style>
+</head>
+<body>
+<div style="width:100%; overflow-x:hidden">
+
+<nav style="position:sticky; top:0; z-index:50; background:rgba(255,255,255,0.92); backdrop-filter:blur(10px); border-bottom:1px solid #ececec">
+  <div style="max-width:1000px; margin:0 auto; padding:0 24px; height:62px; display:flex; align-items:center; justify-content:space-between">
+    <a href="/" style="font-size:22px; font-weight:700; letter-spacing:-0.02em; color:#101720; display:flex; align-items:baseline; gap:6px">Jeel K<span style="width:7px; height:7px; border-radius:50%; background:#0e7c6f; display:inline-block"></span></a>
+    <div class="nav-links-desktop" style="display:flex; align-items:center; gap:34px; font-size:15px">
+      <a href="/#projects" class="nav-link">Projects</a>
+      <a href="/#services" class="nav-link">Services</a>
+      <a href="/blog" class="nav-link">Blog</a>
+      <a href="/#contact" class="nav-link">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<article style="padding:64px 0 40px">
+  <div class="prose">
+    <a href="/blog" style="font-family:'IBM Plex Mono',monospace; font-size:12px; letter-spacing:0.14em; text-transform:uppercase; color:#0e7c6f">&larr; Blog</a>
+    <h1 style="font-size:clamp(32px,5vw,48px); line-height:1.1; font-weight:700; letter-spacing:-0.03em; margin:18px 0 0; color:#101720">WordPress Plugin Security: A Small Business Check</h1>
+    <div style="display:flex; flex-wrap:wrap; gap:8px 16px; align-items:center; margin-top:18px; font-size:14px; color:#8d949e; font-family:'IBM Plex Mono',monospace">
+      <span>Dec 31, 2026</span><span>·</span><span>7 min read</span><span>·</span><span>Jeel Kakadiya</span>
+    </div>
+  </div>
+
+  <div class="prose" style="margin-top:40px">
+    <p><strong>Short answer:</strong> WordPress plugin security comes down to four habits. Update every plugin, delete the ones you do not use, keep a backup you can restore, and look for planted files if you updated late. An update closes the hole. It does not remove anything an attacker already left behind.</p>
+
+    <h2>Key takeaways</h2>
+    <ul>
+      <li>From December 12 to 23, 2026, researchers watched someone scan WordPress sites for weak file upload features.</li>
+      <li>WP Rocket, a widely used speed plugin, had a critical flaw. The first attack was recorded six days after the fix came out.</li>
+      <li>Paid plugins may not update on their own. Check the version number yourself.</li>
+      <li>Ask who looks after your plugins. If the answer is "nobody", start there.</li>
+    </ul>
+
+    <h2>What happened with WordPress plugins recently?</h2>
+    <p>A plugin is an add-on that gives your website a feature, such as a contact form, a file upload box or faster loading. Think of each one as an extra door into your building. Most are fine. But every door needs a working lock.</p>
+    <p><strong>Story one: file uploads.</strong> On December 23, the security company <a href="https://censys.com/blog/operator-mass-exploits-wordpress-file-upload-plugins-university-firewall/" target="_blank" rel="noopener">Censys published research</a> on an attacker who was scanning WordPress sites in bulk. The attacker's tools covered 14 numbered flaws from 2026, across 13 plugins and WordPress itself, plus a few plugins with no flaw number. The attacks did not need a login.</p>
+    <p>The goal was to plant a "web shell". That is a hidden file that lets a stranger run commands on your web server from a browser.</p>
+    <p>The good news is that few sites fell. Censys confirmed working web shells on six sites, belonging to five organizations. Twelve more website addresses had stored an uploaded file that did not run. Many targets already had fixed versions installed.</p>
+    <p><strong>Story two: WP Rocket.</strong> People install this plugin to make a site faster. <a href="https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html" target="_blank" rel="noopener">The Hacker News reported</a> a critical flaw in every version before 3.24.2. The attack works only when one of two settings is on: "LazyLoad for CSS background images" or "Host Fonts Locally". Both are off by default. Update either way.</p>
+    <p>For two of the plugins in these stories, I could confirm that a fix was out before the attacks:</p>
+
+    <div class="viz">
+      <div class="viz-label">The fix came first (2026)</div>
+      <div style="position:relative; padding-left:34px">
+        <div aria-hidden="true" style="position:absolute; left:9px; top:8px; bottom:24px; width:2px; background:#d5dade"></div>
+        <div style="position:relative; margin-bottom:24px"><span aria-hidden="true" style="position:absolute; left:-34px; top:3px; width:20px; height:20px; border-radius:50%; background:#0e7c6f; border:4px solid #d3ebe6"></span>
+          <div style="font-size:14px; font-weight:700; color:#0b675c">March 19 · Fix</div>
+          <div style="font-size:16px; line-height:1.55; color:#39414d">Ninja Forms File Uploads releases version 3.3.27.</div></div>
+        <div style="position:relative; margin-bottom:24px"><span aria-hidden="true" style="position:absolute; left:-34px; top:3px; width:20px; height:20px; border-radius:50%; background:#0e7c6f; border:4px solid #d3ebe6"></span>
+          <div style="font-size:14px; font-weight:700; color:#0b675c">November 19 · Fix</div>
+          <div style="font-size:16px; line-height:1.55; color:#39414d">WP Rocket releases version 3.24.2.</div></div>
+        <div style="position:relative; margin-bottom:24px"><span aria-hidden="true" style="position:absolute; left:-34px; top:3px; width:20px; height:20px; border-radius:50%; background:#b24134; border:4px solid #f6dcd8"></span>
+          <div style="font-size:14px; font-weight:700; color:#b24134">November 25 · Attack</div>
+          <div style="font-size:16px; line-height:1.55; color:#39414d">The first attack on WP Rocket is recorded, <strong style="color:#101720; font-weight:600">six days after its fix</strong>.</div></div>
+        <div style="position:relative"><span aria-hidden="true" style="position:absolute; left:-34px; top:3px; width:20px; height:20px; border-radius:50%; background:#b24134; border:4px solid #f6dcd8"></span>
+          <div style="font-size:14px; font-weight:700; color:#b24134">December 12 to 23 · Attack</div>
+          <div style="font-size:16px; line-height:1.55; color:#39414d">Censys watches the file upload attacks. Ninja Forms File Uploads is one target, <strong style="color:#101720; font-weight:600">almost nine months after its fix</strong>.</div></div>
+      </div>
+      <div style="font-size:15px; line-height:1.6; color:#5c6470; margin-top:18px">These dates cover two plugins only. The attack dates are when researchers saw activity, so earlier attacks are possible.</div>
+    </div>
+
+    <h2>Which plugins should you check first?</h2>
+    <p>Start with anything that accepts files or messages from strangers. From the reports above, these are three names I would look for:</p>
+    <ul>
+      <li><strong>WP Rocket:</strong> version 3.24.2 or later.</li>
+      <li><strong>Ninja Forms File Uploads:</strong> version 3.3.27 or later, according to a <a href="https://security.utoronto.ca/advisories/ninja-forms-file-uploads-unauthenticated-remote-code-execution/" target="_blank" rel="noopener">University of Toronto advisory</a>. This is a paid add-on to the Ninja Forms plugin.</li>
+      <li><strong>Drag and Drop Multiple File Upload for Contact Form 7:</strong> version 1.3.9.8 or later, <a href="https://www.rapid7.com/db/vulnerabilities/cve-2026-5718/" target="_blank" rel="noopener">according to Rapid7</a>. The version just before it fixed only part of the problem.</li>
+    </ul>
+    <p>These numbers are the minimum for one specific flaw each. Install the newest version, not just the first fixed one. This is also not the full list, because the attacker's tools covered many more plugins. And update WordPress itself, since it was on the list too.</p>
+
+    <h2>Why is WordPress plugin security so easy to miss?</h2>
+    <p>Because the site can still look fine. A planted file does not have to change your home page. Your forms can keep sending while someone else has a way in.</p>
+    <p>The job also falls between people. The person who built the site may have moved on. The hosting company, which rents you the server, may not touch your plugins. It is easy to assume someone else is doing it.</p>
+
+    <h2>How do you update WordPress plugins safely?</h2>
+    <p>This is the order I would use:</p>
+    <ul>
+      <li><strong>Step 1: Make a backup.</strong> Save the files and the database, which is where your pages, posts and settings live. Keep a copy somewhere other than the web server.</li>
+      <li><strong>Step 2: List every plugin.</strong> Open the Plugins screen. Write down the name, the version and what it does for you.</li>
+      <li><strong>Step 3: Delete what you do not use.</strong> WordPress's own <a href="https://developer.wordpress.org/advanced-administration/security/hardening/" target="_blank" rel="noopener">security guide</a> says to delete a plugin you are not using.</li>
+      <li><strong>Step 4: Update the rest.</strong> Begin with the ones that handle uploads or forms.</li>
+      <li><strong>Step 5: Test what earns you money.</strong> Send your contact form, place a test order, try your booking page.</li>
+      <li><strong>Step 6: Turn on auto-updates where they make sense.</strong> You can <a href="https://wordpress.org/documentation/article/plugins-themes-auto-updates/" target="_blank" rel="noopener">switch them on plugin by plugin</a> since WordPress 5.5. Make sure you can go back to an earlier copy of the site first.</li>
+    </ul>
+    <p>Your finished list could look like this:</p>
+
+    <div class="viz">
+      <div class="viz-label">Example: a plugin list, sorted</div>
+      <div style="display:flex; flex-wrap:wrap; gap:8px 16px; align-items:center; justify-content:space-between; padding:14px 0; border-bottom:1px solid #e7e9ec"><div style="flex:1 1 190px; font-size:16px; line-height:1.5; color:#4a5360"><strong style="display:block; color:#101720; font-weight:600">Contact form plugin</strong>In use, two versions behind</div><span style="font-size:14px; font-weight:600; padding:6px 14px; border-radius:999px; background:#fbf0dc; color:#7a4a12">Update now</span></div>
+      <div style="display:flex; flex-wrap:wrap; gap:8px 16px; align-items:center; justify-content:space-between; padding:14px 0; border-bottom:1px solid #e7e9ec"><div style="flex:1 1 190px; font-size:16px; line-height:1.5; color:#4a5360"><strong style="display:block; color:#101720; font-weight:600">Old photo slider</strong>Switched off since the redesign</div><span style="font-size:14px; font-weight:600; padding:6px 14px; border-radius:999px; background:#fbe6e3; color:#a33a2e">Delete</span></div>
+      <div style="display:flex; flex-wrap:wrap; gap:8px 16px; align-items:center; justify-content:space-between; padding:14px 0; border-bottom:1px solid #e7e9ec"><div style="flex:1 1 190px; font-size:16px; line-height:1.5; color:#4a5360"><strong style="display:block; color:#101720; font-weight:600">Event calendar</strong>In use, but its maker stopped updating it</div><span style="font-size:14px; font-weight:600; padding:6px 14px; border-radius:999px; background:#e4edf6; color:#1d4f80">Replace</span></div>
+      <div style="display:flex; flex-wrap:wrap; gap:8px 16px; align-items:center; justify-content:space-between; padding:14px 0 0"><div style="flex:1 1 190px; font-size:16px; line-height:1.5; color:#4a5360"><strong style="display:block; color:#101720; font-weight:600">Speed plugin</strong>In use, newest version installed</div><span style="font-size:14px; font-weight:600; padding:6px 14px; border-radius:999px; background:#dff1ed; color:#0b675c">Keep</span></div>
+      <div style="font-size:15px; line-height:1.6; color:#5c6470; margin-top:18px">Made-up example. No real plugin is meant here.</div>
+    </div>
+
+    <p>One catch: the Toronto advisory warns that paid plugins may not update automatically through WordPress. If you pay for a plugin, compare your installed version with the newest one on the maker's website, and check that your license is still active.</p>
+    <p>Two other basics are worth a look on the same day: <a href="/blog/php-8-2-end-of-life-small-business-website">the PHP version your site runs on</a> and <a href="/blog/ssl-certificate-renewal-small-business">whether your SSL certificate renews by itself</a>.</p>
+
+    <h2>Is my WordPress site hacked, and how would I know?</h2>
+    <p>You may not be able to tell by looking at the site. Ask the person who manages it to check for:</p>
+    <ul>
+      <li>Admin accounts nobody recognizes.</li>
+      <li>PHP files in the uploads folder. PHP files contain code, and this folder normally holds images and documents.</li>
+      <li>For WP Rocket, unexpected files with names that start with <strong>wp-media-</strong> and end in <strong>.php</strong>, inside the wp-content folder and its subfolders.</li>
+      <li>Strange entries in the server logs, which are the server's record of who asked for what.</li>
+    </ul>
+
+    <div class="viz">
+      <div class="viz-label">Example: what looks odd in an uploads folder</div>
+      <div style="font-family:'IBM Plex Mono',monospace; font-size:15px; line-height:1.5; color:#39414d">
+        <div style="font-weight:500; color:#101720; padding-bottom:8px">uploads /</div>
+        <div style="border-left:2px solid #d5dade; margin-left:8px; padding-left:16px">
+          <div style="padding:6px 0">team-photo.jpg</div>
+          <div style="padding:6px 0">spring-catalog.pdf</div>
+          <div style="padding:10px 12px; margin:6px 0; background:#fdf5f4; border:1px solid #e9b9b2; border-radius:10px"><span style="color:#a33a2e; font-weight:500">x7k2.php</span><span style="display:block; font-family:Poppins,system-ui,sans-serif; font-size:15px; color:#4a5360; margin-top:2px">This is code, not a picture or a document. Ask what put it here.</span></div>
+          <div style="padding:6px 0">logo-white.png</div>
+        </div>
+      </div>
+      <div style="font-size:15px; line-height:1.6; color:#5c6470; margin-top:18px">Made-up file names. Some plugins place harmless PHP files here, so ask a technician before you delete anything.</div>
+    </div>
+
+    <p>The Censys report also lists file locations and internet addresses that a technician can search for. A clean result on a short list does not prove the whole site is clean.</p>
+    <p>If you do find something, deleting that one file is not enough, because there may be others. This is what I would do:</p>
+    <ul>
+      <li>Save a copy of the server logs first, so someone can work out what happened.</li>
+      <li>Restore a backup made before the break-in, if you have one.</li>
+      <li>Update everything right away. An old backup brings back the old, weak plugin too.</li>
+      <li>Change the passwords for WordPress, hosting and the database.</li>
+    </ul>
+    <p>If the site takes payments or stores customer details, get professional help quickly.</p>
+
+    <h2>Who should own this in your business?</h2>
+    <p>Pick one name. That person does not need to be technical. Their job is to make sure four things happen on a schedule: updates, backups, a test that a backup really restores, and a look at the admin accounts.</p>
+    <p>If your site is a few pages and a contact form, ask a simpler question: do you need all these plugins? Fewer plugins means less to update. Sometimes a rebuild with fewer parts is the sensible choice. Often a tidy up is enough.</p>
+
+    <h2>FAQ</h2>
+    <h3>Are WordPress auto-updates enough?</h3>
+    <p>They help, but not alone. Some paid plugins may not update this way, and an update can fail. By default WordPress emails you about successes and failures, so make sure that email reaches someone who reads it. And an update does not clean a site that was already broken into.</p>
+    <h3>Does my hosting company update my plugins?</h3>
+    <p>It depends on your plan. Ask in writing: do you update plugins, how often, do you keep backups, and will you tell me if an update fails?</p>
+    <h3>Should I leave WordPress?</h3>
+    <p>Not because of one news story. A WordPress site that someone looks after can be a fine choice. A site nobody looks after is a risk, whatever it is built on.</p>
+    <h3>I deactivated a plugin. Is that enough?</h3>
+    <p>If you do not need it, delete it. Deactivating switches a plugin off but leaves its files on your server.</p>
+
+    <h2>Not sure what is running on your website?</h2>
+    <p>I build and maintain business websites. I can go through your plugin list with you and say what to keep, update or remove. See <a href="/website-development">website development</a>, or book a free call.</p>
+
+    <div style="margin:36px 0 8px">
+      <a href="/#contact" class="btn-primary" style="display:inline-flex; align-items:center; gap:10px; font-size:16px; font-weight:600; padding:15px 28px; border-radius:999px">Book a free call <span>&#8594;</span></a>
+    </div>
+
+    <p style="font-size:14px; color:#8d949e; margin-top:36px">Sources: Censys, <a href="https://censys.com/blog/operator-mass-exploits-wordpress-file-upload-plugins-university-firewall/" target="_blank" rel="noopener">Operator mass-exploits WordPress file-upload plugins</a> (December 23, 2026); The Hacker News, <a href="https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html" target="_blank" rel="noopener">Hackers Target Critical WP Rocket Flaw</a> (December 1, 2026); University of Toronto, <a href="https://security.utoronto.ca/advisories/ninja-forms-file-uploads-unauthenticated-remote-code-execution/" target="_blank" rel="noopener">Ninja Forms File Uploads advisory</a> (April 22, 2026); Rapid7, <a href="https://www.rapid7.com/db/vulnerabilities/cve-2026-5718/" target="_blank" rel="noopener">CVE-2026-5718</a>; WordPress, <a href="https://developer.wordpress.org/advanced-administration/security/hardening/" target="_blank" rel="noopener">Hardening WordPress</a> and <a href="https://wordpress.org/documentation/article/plugins-themes-auto-updates/" target="_blank" rel="noopener">Plugin and themes auto-updates</a>. Checked December 31, 2026.</p>
+  </div>
+</article>
+
+
+<footer style="background:#ffffff; border-top:1px solid #e5e8ec; padding:28px 24px; margin-top:40px">
+  <div style="max-width:1000px; margin:0 auto; display:flex; flex-wrap:wrap; gap:10px; align-items:center; justify-content:space-between; font-size:14px; color:#8d949e">
+    <span>&copy; 2026 Jeel Kakadiya. All rights reserved.</span>
+    <span style="font-family:'IBM Plex Mono',monospace; font-size:12px; letter-spacing:0.1em; text-transform:uppercase">Freelance developer · Phoenix, AZ</span>
+  </div>
+</footer>
+</div>
+</body>
+</html>
