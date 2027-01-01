@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<title>Power BI Q&amp;A Retirement: Check Your Dashboards · Jeel Kakadiya</title>
+<meta name="description" content="The Power BI Q&amp;A retirement is set for February 2027. See what stops working, which Copilot could replace it, and what to check on your dashboards now.">
+<link rel="canonical" href="https://www.jeelkakadiya.com/blog/power-bi-qa-retirement-small-business">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-5BG9Y5WFEK"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-5BG9Y5WFEK');
+</script>
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Jeel Kakadiya">
+<meta property="og:title" content="Power BI Q&amp;A Retirement: Check Your Dashboards">
+<meta property="og:description" content="The Power BI Q&amp;A retirement is set for February 2027. See what stops working, which Copilot could replace it, and what to check on your dashboards now.">
+<meta property="og:url" content="https://www.jeelkakadiya.com/blog/power-bi-qa-retirement-small-business">
+<meta property="og:image" content="https://www.jeelkakadiya.com/assets/og-image-v4.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Power BI Q&amp;A Retirement: Check Your Dashboards">
+<meta name="twitter:description" content="The box where you type a question about your data is going away. What stops working, which Copilot may replace it, and five checks to do now.">
+<meta name="twitter:image" content="https://www.jeelkakadiya.com/assets/og-image-v4.png">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Power BI Q&A Retirement: Check Your Dashboards",
+  "description": "The Power BI Q&A retirement is set for February 2027. See what stops working, which Copilot could replace it, and what to check on your dashboards now.",
+  "image": "https://www.jeelkakadiya.com/assets/og-image-v4.png",
+  "datePublished": "2027-01-01",
+  "dateModified": "2027-01-01",
+  "author": { "@type": "Person", "name": "Jeel Kakadiya", "url": "https://www.jeelkakadiya.com/" },
+  "publisher": { "@type": "Person", "name": "Jeel Kakadiya" },
+  "about": { "@type": "Thing", "name": "Microsoft ending the Q&A question box in Power BI" },
+  "mainEntityOfPage": "https://www.jeelkakadiya.com/blog/power-bi-qa-retirement-small-business"
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; font-family: Poppins, system-ui, sans-serif; background: #ffffff; color: #101720; -webkit-font-smoothing: antialiased; }
+  a { color: #0e7c6f; text-decoration: none; }
+  img { max-width: 100%; }
+  h1, h2, h3 { font-family: 'Poppins', system-ui, sans-serif; }
+  .nav-link { color: #3f4855; transition: color .2s ease; }
+  .nav-link:hover { color: #0e7c6f; }
+  .prose { max-width: 720px; margin: 0 auto; padding: 0 24px; }
+  .prose p { font-size: 18px; line-height: 1.78; color: #374151; margin: 0 0 22px; }
+  .prose h2 { font-size: clamp(23px,3vw,29px); font-weight: 600; letter-spacing: -0.02em; color: #101720; margin: 46px 0 14px; }
+  .prose h3 { font-size: 20px; font-weight: 600; color: #101720; margin: 30px 0 8px; }
+  .prose ul { margin: 0 0 22px; padding: 0; list-style: none; }
+  .prose li { font-size: 18px; line-height: 1.7; color: #374151; margin: 0 0 12px; position: relative; padding-left: 22px; }
+  .prose li::before { content: ""; position: absolute; left: 2px; top: 11px; width: 7px; height: 7px; border-radius: 50%; background: #0e7c6f; }
+  .prose strong { color: #101720; font-weight: 600; }
+  .prose blockquote { margin: 28px 0; padding: 4px 0 4px 22px; border-left: 3px solid #0e7c6f; color: #1a2230; font-size: 20px; font-weight: 500; line-height: 1.55; }
+  .btn-primary { background:#0f1720; color:#ffffff; transition: background .2s ease, transform .2s ease; }
+  .btn-primary:hover { background:#0e7c6f; transform: translateX(2px); }
+
+  /* visuals */
+  .viz { margin: 30px 0; border: 1px solid #e7e9ec; border-radius: 16px; padding: 24px 22px; background: #fafbfc; }
+  .viz-label { font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #8d949e; margin-bottom: 18px; }
+  .viz-note { font-size: 15px; line-height: 1.6; color: #5c6470; margin: 16px 0 0; }
+  .check { list-style: none; margin: 0; padding: 0; }
+  .check li { position: relative; padding-left: 34px; font-size: 16px; line-height: 1.5; color: #39414d; margin: 0 0 16px; }
+  .check li:last-child { margin-bottom: 0; }
+  .check li::before { content: ""; position: absolute; left: 0; top: -1px; width: 22px; height: 22px; border-radius: 6px; background: #e9f6f3; }
+  .check li::after { content: ""; position: absolute; left: 7px; top: 3px; width: 6px; height: 11px; border: solid #0e7c6f; border-width: 0 2.5px 2.5px 0; transform: rotate(42deg); }
+  .check li strong { color: #101720; font-weight: 600; }
+  .cmp-scroll { overflow-x: auto; margin: 6px 0 4px; -webkit-overflow-scrolling: touch; }
+  table.cmp { width: 100%; min-width: 560px; border-collapse: collapse; font-size: 15px; }
+  table.cmp th, table.cmp td { text-align: left; padding: 13px 14px; border-bottom: 1px solid #eceef1; vertical-align: top; line-height: 1.5; }
+  table.cmp thead th { font-family: 'IBM Plex Mono', monospace; font-size: 11px; text-transform: uppercase; letter-spacing: 0.07em; color: #8d949e; font-weight: 500; }
+  table.cmp td:first-child, table.cmp th:first-child { font-weight: 600; color: #101720; width: 22%; }
+  table.cmp td { color: #4a5360; }
+  .picks { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 26px 0; }
+  .pick { border: 1px solid #e7e9ec; border-radius: 16px; padding: 22px 22px 8px; background: #ffffff; }
+  .pick.good { border-color: rgba(14,124,111,0.3); background: #f4fbf9; }
+  .pick.bad { border-color: rgba(200,74,62,0.28); background: #fdf5f4; }
+  .pick-h { font-weight: 700; font-size: 17px; letter-spacing: -0.01em; color: #101720; margin-bottom: 12px; }
+  .pick.good .pick-h { color: #0b675c; }
+  .pick.bad .pick-h { color: #b24134; }
+  .pick ul { margin: 0; padding: 0; list-style: none; }
+  .pick li { position: relative; padding-left: 20px; font-size: 15px; line-height: 1.55; color: #44505c; margin: 0 0 12px; }
+  .pick li::before { content: ""; position: absolute; left: 0; top: 8px; width: 6px; height: 6px; border-radius: 50%; background: #7a8699; }
+  .pick.good li::before { background: #0e7c6f; }
+  .pick.bad li::before { background: #cf6054; }
+
+  @media (min-width: 900px) { .viz, .picks { margin-left: -64px; margin-right: -64px; } }
+  @media (max-width: 640px) { .picks { grid-template-columns: 1fr; } }
+  @media (max-width: 700px) { .nav-links-desktop { display:none; } }
+</style>
+</head>
+<body>
+<div style="width:100%; overflow-x:hidden">
+
+<nav style="position:sticky; top:0; z-index:50; background:rgba(255,255,255,0.92); backdrop-filter:blur(10px); border-bottom:1px solid #ececec">
+  <div style="max-width:1000px; margin:0 auto; padding:0 24px; height:62px; display:flex; align-items:center; justify-content:space-between">
+    <a href="/" style="font-size:22px; font-weight:700; letter-spacing:-0.02em; color:#101720; display:flex; align-items:baseline; gap:6px">Jeel K<span style="width:7px; height:7px; border-radius:50%; background:#0e7c6f; display:inline-block"></span></a>
+    <div class="nav-links-desktop" style="display:flex; align-items:center; gap:34px; font-size:15px">
+      <a href="/#projects" class="nav-link">Projects</a>
+      <a href="/#services" class="nav-link">Services</a>
+      <a href="/blog" class="nav-link">Blog</a>
+      <a href="/#contact" class="nav-link">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<article style="padding:64px 0 40px">
+  <div class="prose">
+    <a href="/blog" style="font-family:'IBM Plex Mono',monospace; font-size:12px; letter-spacing:0.14em; text-transform:uppercase; color:#0e7c6f">&larr; Blog</a>
+    <h1 style="font-size:clamp(32px,5vw,48px); line-height:1.1; font-weight:700; letter-spacing:-0.03em; margin:18px 0 0; color:#101720">Power BI Q&amp;A Retirement: Check Your Dashboards</h1>
+    <div style="display:flex; flex-wrap:wrap; gap:8px 16px; align-items:center; margin-top:18px; font-size:14px; color:#8d949e; font-family:'IBM Plex Mono',monospace">
+      <span>Jan 1, 2027</span><span>·</span><span>7 min read</span><span>·</span><span>Jeel Kakadiya</span>
+    </div>
+  </div>
+
+  <div class="prose" style="margin-top:40px">
+    <p><strong>Short answer:</strong> The Power BI Q&amp;A retirement is set for February 2027, according to Microsoft's help pages. In the phone app it may come sooner, in January. Q&amp;A is the box where you type a question about your data and get a chart back. Your other charts are not part of this change. Find out this week who uses the box, then pick a replacement.</p>
+
+    <h2>Key takeaways</h2>
+    <ul>
+      <li>Microsoft's main help page says Q&amp;A goes away in February 2027. Its page for the iPhone and iPad app says January 2027.</li>
+      <li>Question boxes inside your reports will stop working. Some can be turned into normal charts first.</li>
+      <li>Microsoft's replacement is Copilot, its AI assistant. There is more than one Copilot, and they have different rules.</li>
+      <li>For questions you ask every week, a fixed chart may be all you need.</li>
+    </ul>
+
+    <h2>What is the Power BI Q&amp;A retirement?</h2>
+    <p>Power BI is Microsoft's tool for turning business data into charts. With Q&amp;A, you type something like "sales by year" and it draws the chart for you. Think of it as a search box for your own numbers.</p>
+    <p>Microsoft's <a href="https://learn.microsoft.com/en-us/power-bi/natural-language/q-and-a-intro" target="_blank" rel="noopener">Q&amp;A help page</a> now says Q&amp;A is going away in February 2027. The same page says it is free and available to all users. So this may take away something your team uses without ever thinking about it.</p>
+    <p>You may see other dates. Microsoft's <a href="https://community.fabric.microsoft.com/blog/fbc_pbiupdatesblog/deprecating-power-bi-qa/5173970" target="_blank" rel="noopener">first announcement</a>, from December 2025, said December 2026. The <a href="https://learn.microsoft.com/en-us/power-bi/explore-reports/mobile/tutorial-mobile-apps-ios-qna" target="_blank" rel="noopener">help page for the iPhone and iPad app</a> says January 2027. I checked all of these pages on January 1, 2027. None of them gives an exact day, so plan for the earliest one.</p>
+
+    <h2>Where could your business be using Q&amp;A?</h2>
+    <p>Microsoft's announcement lists four places. You can check them yourself, without any technical skill:</p>
+
+    <div class="viz">
+      <div class="viz-label">Four places the question box can hide</div>
+      <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(128px,1fr)); gap:26px 20px">
+        <div>
+          <svg viewBox="0 0 160 116" role="img" aria-label="A dashboard with a question box at the top left" style="display:block; width:100%; max-width:200px"><title>A dashboard with a question box at the top left</title><rect x="2" y="2" width="156" height="112" rx="8" fill="#ffffff" stroke="#c3cad1" stroke-width="2"/><rect x="12" y="12" width="92" height="18" rx="5" fill="#fdf0ee" stroke="#b24134" stroke-width="2.5"/><text x="19" y="25.5" font-size="13" font-weight="700" fill="#b24134">?</text><rect x="12" y="40" width="64" height="62" rx="4" fill="#f3f5f7"/><rect x="84" y="40" width="64" height="62" rx="4" fill="#f3f5f7"/><rect x="20" y="74" width="9" height="20" rx="1.5" fill="#a9d5cd"/><rect x="34" y="62" width="9" height="32" rx="1.5" fill="#a9d5cd"/><rect x="48" y="68" width="9" height="26" rx="1.5" fill="#a9d5cd"/><rect x="62" y="52" width="9" height="42" rx="1.5" fill="#a9d5cd"/><path d="M92 88 L106 72 L120 78 L140 54" fill="none" stroke="#0e7c6f" stroke-width="3"/></svg>
+          <div style="font-size:16px; font-weight:600; color:#101720; margin:10px 0 2px">Dashboard</div>
+          <div style="font-size:15px; line-height:1.5; color:#4a5360">Top left corner</div>
+        </div>
+        <div>
+          <svg viewBox="0 0 160 116" role="img" aria-label="A report page with one chart and one question box" style="display:block; width:100%; max-width:200px"><title>A report page with one chart and one question box</title><rect x="2" y="2" width="156" height="112" rx="8" fill="#ffffff" stroke="#c3cad1" stroke-width="2"/><rect x="12" y="12" width="64" height="90" rx="4" fill="#f3f5f7"/><rect x="20" y="58" width="9" height="36" rx="1.5" fill="#a9d5cd"/><rect x="34" y="42" width="9" height="52" rx="1.5" fill="#a9d5cd"/><rect x="48" y="66" width="9" height="28" rx="1.5" fill="#a9d5cd"/><rect x="62" y="30" width="9" height="64" rx="1.5" fill="#a9d5cd"/><rect x="84" y="12" width="64" height="90" rx="4" fill="#ffffff" stroke="#b24134" stroke-width="2.5" stroke-dasharray="5 3"/><rect x="91" y="20" width="50" height="18" rx="5" fill="#fdf0ee" stroke="#b24134" stroke-width="2.5"/><text x="98" y="33.5" font-size="13" font-weight="700" fill="#b24134">?</text><rect x="94" y="76" width="10" height="18" rx="1.5" fill="#a9d5cd"/><rect x="110" y="64" width="10" height="30" rx="1.5" fill="#a9d5cd"/><rect x="126" y="54" width="10" height="40" rx="1.5" fill="#a9d5cd"/></svg>
+          <div style="font-size:16px; font-weight:600; color:#101720; margin:10px 0 2px">Report page</div>
+          <div style="font-size:15px; line-height:1.5; color:#4a5360">A question box or a button someone added</div>
+        </div>
+        <div>
+          <svg viewBox="0 0 160 116" role="img" aria-label="A phone showing a dashboard with a question box at the bottom" style="display:block; width:100%; max-width:200px"><title>A phone showing a dashboard with a question box at the bottom</title><rect x="48" y="2" width="64" height="112" rx="10" fill="#ffffff" stroke="#c3cad1" stroke-width="2"/><rect x="56" y="14" width="48" height="30" rx="4" fill="#f3f5f7"/><rect x="56" y="49" width="48" height="30" rx="4" fill="#f3f5f7"/><rect x="61" y="30" width="8" height="10" rx="1.5" fill="#a9d5cd"/><rect x="74" y="22" width="8" height="18" rx="1.5" fill="#a9d5cd"/><rect x="87" y="26" width="8" height="14" rx="1.5" fill="#a9d5cd"/><path d="M61 72 L74 62 L84 66 L99 55" fill="none" stroke="#0e7c6f" stroke-width="2.5"/><rect x="56" y="88" width="48" height="18" rx="5" fill="#fdf0ee" stroke="#b24134" stroke-width="2.5"/><text x="63" y="101.5" font-size="13" font-weight="700" fill="#b24134">?</text></svg>
+          <div style="font-size:16px; font-weight:600; color:#101720; margin:10px 0 2px">Phone app</div>
+          <div style="font-size:15px; line-height:1.5; color:#4a5360">Bottom of a dashboard. Check this one first</div>
+        </div>
+        <div>
+          <svg viewBox="0 0 160 116" role="img" aria-label="A website with a report and a question box inside it" style="display:block; width:100%; max-width:200px"><title>A website with a report and a question box inside it</title><rect x="2" y="2" width="156" height="112" rx="8" fill="#ffffff" stroke="#c3cad1" stroke-width="2"/><path d="M2 22 H158" stroke="#c3cad1" stroke-width="2"/><circle cx="12" cy="12" r="3" fill="#c3cad1"/><circle cx="22" cy="12" r="3" fill="#c3cad1"/><rect x="12" y="32" width="36" height="6" rx="3" fill="#dfe3e7"/><rect x="12" y="46" width="36" height="6" rx="3" fill="#dfe3e7"/><rect x="12" y="60" width="36" height="6" rx="3" fill="#dfe3e7"/><rect x="58" y="30" width="90" height="74" rx="4" fill="#f3f5f7"/><rect x="65" y="37" width="76" height="18" rx="5" fill="#fdf0ee" stroke="#b24134" stroke-width="2.5"/><text x="72" y="50.5" font-size="13" font-weight="700" fill="#b24134">?</text><rect x="68" y="84" width="9" height="14" rx="1.5" fill="#a9d5cd"/><rect x="82" y="72" width="9" height="26" rx="1.5" fill="#a9d5cd"/><rect x="96" y="78" width="9" height="20" rx="1.5" fill="#a9d5cd"/><rect x="110" y="64" width="9" height="34" rx="1.5" fill="#a9d5cd"/><rect x="124" y="70" width="9" height="28" rx="1.5" fill="#a9d5cd"/></svg>
+          <div style="font-size:16px; font-weight:600; color:#101720; margin:10px 0 2px">Website or portal</div>
+          <div style="font-size:15px; line-height:1.5; color:#4a5360">Inside a report shown there</div>
+        </div>
+      </div>
+      <div style="font-size:15px; line-height:1.6; color:#5c6470; margin-top:18px">Red marks the question box. Simple drawings, not real screens.</div>
+    </div>
+
+    <p>After the change, existing question boxes will not work and nobody can create new ones. The setup tools behind them go away too. Those are the tools that teach Q&amp;A your own business words.</p>
+    <p>The notice covers only Q&amp;A. It does not say your other charts are going away. I did not find a clear answer on charts that someone made with Q&amp;A and then pinned to a dashboard, so ask the person who manages your reports to test those.</p>
+
+    <h2>Is Copilot a free Power BI Q&amp;A replacement?</h2>
+    <p>Not always. It depends on which Copilot you mean. Microsoft uses the name for several tools, so start with this:</p>
+
+    <div class="viz">
+      <div class="viz-label">Which replacement should you look at?</div>
+      <svg viewBox="0 0 380 428" role="img" aria-labelledby="flT" style="display:block; width:100%; max-width:520px; margin:0 auto; font-family:Poppins,system-ui,sans-serif">
+        <title id="flT">If people do not need to type new questions, use fixed charts and filters. If they do, and you pay for Fabric or Premium capacity, look at Copilot inside reports. If you do not pay for it or are not sure, ask about Microsoft Copilot in Power BI, which is a preview.</title>
+        <g fill="none" stroke="#9aa3ad" stroke-width="2"><path d="M95 66 V110"/><path d="M285 66 V232"/><path d="M95 298 V342"/><path d="M285 298 V342"/></g>
+        <g fill="#9aa3ad"><path d="M89 104 h12 l-6 9z"/><path d="M279 226 h12 l-6 9z"/><path d="M89 336 h12 l-6 9z"/><path d="M279 336 h12 l-6 9z"/></g>
+        <rect x="4" y="4" width="372" height="62" rx="12" fill="#101720"/><text x="190" y="31" font-size="14.5" text-anchor="middle" fill="#ffffff" font-weight="600">Do people really need to type</text><text x="190" y="51" font-size="14.5" text-anchor="middle" fill="#ffffff" font-weight="600">new questions about the data?</text>
+        <text x="106" y="92" font-size="14.5" text-anchor="start" fill="#0b675c" font-weight="600">No</text><text x="296" y="92" font-size="14.5" text-anchor="start" fill="#0b675c" font-weight="600">Yes</text>
+        <rect x="4" y="114" width="182" height="80" rx="12" fill="#e9f6f3" stroke="#0e7c6f" stroke-width="1.5"/><text x="95" y="148" font-size="14.5" text-anchor="middle" fill="#101720" font-weight="600">Fixed charts</text><text x="95" y="170" font-size="14.5" text-anchor="middle" fill="#101720">and filter buttons</text>
+        <rect x="4" y="236" width="372" height="62" rx="12" fill="#101720"/><text x="190" y="263" font-size="14.5" text-anchor="middle" fill="#ffffff" font-weight="600">Does your company pay for Fabric</text><text x="190" y="283" font-size="14.5" text-anchor="middle" fill="#ffffff" font-weight="600">or Power BI Premium capacity?</text>
+        <text x="106" y="324" font-size="14.5" text-anchor="start" fill="#0b675c" font-weight="600">Yes</text><text x="276" y="324" font-size="14.5" text-anchor="end" fill="#0b675c" font-weight="600">No, or not sure</text>
+        <rect x="4" y="346" width="182" height="78" rx="12" fill="#e9f6f3" stroke="#0e7c6f" stroke-width="1.5"/><text x="95" y="380" font-size="14.5" text-anchor="middle" fill="#101720" font-weight="600">Copilot inside</text><text x="95" y="401" font-size="14.5" text-anchor="middle" fill="#101720" font-weight="600">your reports</text>
+        <rect x="194" y="346" width="182" height="78" rx="12" fill="#fff8ea" stroke="#b7791f" stroke-width="1.5"/><text x="285" y="370" font-size="14.5" text-anchor="middle" fill="#101720" font-weight="600">Microsoft Copilot</text><text x="285" y="390" font-size="14.5" text-anchor="middle" fill="#101720" font-weight="600">in Power BI</text><text x="285" y="411" font-size="14.5" text-anchor="middle" fill="#101720">(preview version)</text>
+      </svg>
+      <div style="font-size:15px; line-height:1.6; color:#5c6470; margin-top:18px">A starting point for the talk with your Microsoft provider. Both Copilot routes have more conditions, listed below.</div>
+    </div>
+
+    <p><strong>Copilot inside a report.</strong> This one stays. But Microsoft's <a href="https://learn.microsoft.com/en-us/power-bi/create-reports/copilot-introduction" target="_blank" rel="noopener">requirements</a> say it needs paid "capacity". That is computing power your company buys, separate from each person's Power BI license. The smallest sizes that count are called Fabric F2 and Power BI Premium P1. Trials and free plans do not count. A normal Pro license is not enough by itself.</p>
+    <p><strong>Microsoft Copilot in Power BI.</strong> This one is new and still a preview, which means it can change. Microsoft's <a href="https://learn.microsoft.com/en-us/fabric/iq/connectors/copilot-power-bi-fabric" target="_blank" rel="noopener">guide</a> says you do not need to buy capacity, and a basic Copilot license is enough. You still need the right access to each report. Three settings must be on, and your administrator can check them. Your region must be supported too.</p>
+    <p><strong>The full-screen Power BI Copilot.</strong> Do not build your plan on this one, because it is going away too. That guide says January 15, 2027. Microsoft's <a href="https://community.fabric.microsoft.com/blog/fbc_pbiupdatesblog/power-bi-november-2026-feature-summary/5414287" target="_blank" rel="noopener">November update</a> says by the end of January.</p>
+    <p>One more catch: Microsoft's <a href="https://learn.microsoft.com/en-us/fabric/iq/connectors/overview" target="_blank" rel="noopener">list of supported content</a> for its newer Copilot tools includes reports but not dashboards. In Power BI, a dashboard is a one-page summary, and a report is the fuller file behind it. If your team types questions on a dashboard today, they may have to change where they ask.</p>
+    <p>Whichever one you test, check its answers. Microsoft warns that Copilot can misread data that has not been prepared and give generic or wrong results. Preparing means clear names and agreed meanings. "Revenue" should mean one thing, not three.</p>
+
+    <h2>What should you do before February 2027?</h2>
+    <p>The first three steps need no technical skill.</p>
+    <ul>
+      <li><strong>Step 1: Ask your team one question.</strong> "Do you ever type a question into Power BI?" Ask the people who read the reports, not only the person who built them. Ask phone users first.</li>
+      <li><strong>Step 2: Look for the box.</strong> Open your main dashboards and reports, the phone app, and any website or portal that shows your numbers.</li>
+      <li><strong>Step 3: Write down the real questions.</strong> What do people type, and how often?</li>
+      <li><strong>Step 4: Save the useful charts.</strong> If a question box in a report already shows a good chart, someone who can edit the report can <a href="https://learn.microsoft.com/en-us/power-bi/visuals/power-bi-visualization-q-and-a" target="_blank" rel="noopener">convert it into a normal chart</a>. It is one small icon at the top right of the box. Do this while Q&amp;A still works.</li>
+      <li><strong>Step 5: Test Copilot only if you need it.</strong> Ask it questions you already know the answers to, and compare.</li>
+    </ul>
+    <p>Put a name and a date next to each step.</p>
+
+    <h2>Do you even need to type questions at your data?</h2>
+    <p>Maybe not. If your team asks the same few questions every week, each one can have its own chart that is always there. Filter buttons, which Power BI calls <a href="https://learn.microsoft.com/en-us/power-bi/visuals/power-bi-visualization-slicers" target="_blank" rel="noopener">slicers</a>, let people narrow a chart by date, customer or location.</p>
+
+    <div class="viz">
+      <div class="viz-label">Turn a typed question into a fixed view</div>
+      <div style="display:flex; flex-wrap:wrap; align-items:center; gap:14px 28px; padding:0 0 22px; margin:0 0 22px; border-bottom:1px solid #e7e9ec;">
+        <div style="flex:1 1 220px"><span style="display:inline-block; background:#101720; color:#ffffff; border-radius:16px 16px 16px 4px; padding:11px 16px; font-size:16px; line-height:1.4">"What sold last week?"</span></div>
+        <div style="flex:1 1 220px; max-width:300px">
+          <svg viewBox="0 0 260 84" role="img" aria-label="Seven columns, one for each day of the week" style="display:block; width:100%; font-family:Poppins,system-ui,sans-serif"><title>Seven columns, one for each day of the week</title><text x="19" y="80" font-size="13.5" text-anchor="middle" fill="#39414d">M</text><rect x="7" y="32" width="24" height="30" rx="3" fill="#0e7c6f"/><text x="56" y="80" font-size="13.5" text-anchor="middle" fill="#39414d">T</text><rect x="44" y="24" width="24" height="38" rx="3" fill="#0e7c6f"/><text x="93" y="80" font-size="13.5" text-anchor="middle" fill="#39414d">W</text><rect x="81" y="36" width="24" height="26" rx="3" fill="#0e7c6f"/><text x="130" y="80" font-size="13.5" text-anchor="middle" fill="#39414d">T</text><rect x="118" y="16" width="24" height="46" rx="3" fill="#0e7c6f"/><text x="167" y="80" font-size="13.5" text-anchor="middle" fill="#39414d">F</text><rect x="155" y="4" width="24" height="58" rx="3" fill="#0e7c6f"/><text x="204" y="80" font-size="13.5" text-anchor="middle" fill="#39414d">S</text><rect x="192" y="12" width="24" height="50" rx="3" fill="#0e7c6f"/><text x="241" y="80" font-size="13.5" text-anchor="middle" fill="#39414d">S</text><rect x="229" y="42" width="24" height="20" rx="3" fill="#0e7c6f"/></svg>
+          <div style="font-size:15px; line-height:1.5; color:#4a5360; margin-top:8px">Sales by day, with a filter for the week</div>
+        </div>
+      </div>
+      <div style="display:flex; flex-wrap:wrap; align-items:center; gap:14px 28px; padding:0 0 22px; margin:0 0 22px; border-bottom:1px solid #e7e9ec;">
+        <div style="flex:1 1 220px"><span style="display:inline-block; background:#101720; color:#ffffff; border-radius:16px 16px 16px 4px; padding:11px 16px; font-size:16px; line-height:1.4">"Which customers are overdue?"</span></div>
+        <div style="flex:1 1 220px; max-width:300px">
+          <svg viewBox="0 0 260 84" role="img" aria-label="Three bars, longest for Customer A" style="display:block; width:100%; font-family:Poppins,system-ui,sans-serif"><title>Three bars, longest for Customer A</title><text x="0" y="15" font-size="14" fill="#39414d">Customer A</text><rect x="92" y="2" width="160" height="17" rx="3" fill="#b24134"/><text x="0" y="45" font-size="14" fill="#39414d">Customer B</text><rect x="92" y="32" width="104" height="17" rx="3" fill="#cf6054"/><text x="0" y="75" font-size="14" fill="#39414d">Customer C</text><rect x="92" y="62" width="52" height="17" rx="3" fill="#e3a69f"/></svg>
+          <div style="font-size:15px; line-height:1.5; color:#4a5360; margin-top:8px">Amount overdue, biggest first</div>
+        </div>
+      </div>
+      <div style="display:flex; flex-wrap:wrap; align-items:center; gap:14px 28px; padding:0 0 0px; margin:0 0 0px;">
+        <div style="flex:1 1 220px"><span style="display:inline-block; background:#101720; color:#ffffff; border-radius:16px 16px 16px 4px; padding:11px 16px; font-size:16px; line-height:1.4">"Which jobs are late?"</span></div>
+        <div style="flex:1 1 220px; max-width:300px">
+          <svg viewBox="0 0 260 84" role="img" aria-label="Three number tiles: 12 on time, 3 due soon, 2 late" style="display:block; width:100%; font-family:Poppins,system-ui,sans-serif"><title>Three number tiles: 12 on time, 3 due soon, 2 late</title><rect x="0" y="6" width="78" height="66" rx="10" fill="#e9f6f3"/><text x="39" y="41" font-size="26" font-weight="700" text-anchor="middle" fill="#0b675c">12</text><text x="39" y="61" font-size="13.5" text-anchor="middle" fill="#39414d">on time</text><rect x="91" y="6" width="78" height="66" rx="10" fill="#fff3d9"/><text x="130" y="41" font-size="26" font-weight="700" text-anchor="middle" fill="#8a5a10">3</text><text x="130" y="61" font-size="13.5" text-anchor="middle" fill="#39414d">due soon</text><rect x="182" y="6" width="78" height="66" rx="10" fill="#fbe9e6"/><text x="221" y="41" font-size="26" font-weight="700" text-anchor="middle" fill="#b24134">2</text><text x="221" y="61" font-size="13.5" text-anchor="middle" fill="#39414d">late</text></svg>
+          <div style="font-size:15px; line-height:1.5; color:#4a5360; margin-top:8px">Three number tiles you can read from across the room</div>
+        </div>
+      </div>
+      <div style="font-size:15px; line-height:1.6; color:#5c6470; margin-top:18px">Made-up names and numbers.</div>
+    </div>
+
+    <p>If your report is crowded and nobody opens it, this is a good time to trim it. My guide to <a href="/blog/turn-your-data-into-a-dashboard">turning your data into a dashboard people actually use</a> starts with one question you already ask every week.</p>
+    <p>Do the numbers still get there by copy and paste? Fix that first. A new AI tool will not repair old data. See <a href="/blog/spreadsheet-reporting-small-business">spreadsheet reporting for small business</a> for the warning signs.</p>
+    <p>And if the real problem is that customer information is spread over several places, a <a href="/crm-builds">CRM with a dashboard for each role</a> may help more than another report. A CRM is the system where you keep your customers.</p>
+
+    <h2>FAQ</h2>
+    <h3>When is Power BI Q&amp;A being retired?</h3>
+    <p>Microsoft's main help page says February 2027. Its page for the iPhone and iPad app says January 2027. Neither gives an exact day.</p>
+    <h3>Will my whole Power BI report stop working?</h3>
+    <p>Microsoft's notices describe only the Q&amp;A features, not your other charts. A page that depends on a question box will need a replacement for that part.</p>
+    <h3>Can I use Copilot with a free trial?</h3>
+    <p>Not for Copilot inside reports. Microsoft says trial capacity and free plans are not supported there. The newer Microsoft Copilot in Power BI does not need capacity, but it is still a preview.</p>
+    <h3>I do not use Power BI. Does this affect me?</h3>
+    <p>Probably not directly. But an app or customer portal you pay for may show Power BI reports with a question box. If you are not sure, ask the company that makes it.</p>
+    <h3>What if I do not know who built our dashboard?</h3>
+    <p>Find out who has admin access to your Microsoft account and who can edit the report. Do it now, while there is still time.</p>
+
+    <h2>Not sure what your dashboard depends on?</h2>
+    <p>I build dashboards and the connections that feed them, so the numbers your team needs are on one screen. If you want a second pair of eyes on your reports, let's talk by phone or Zoom.</p>
+
+    <div style="margin:36px 0 8px">
+      <a href="/#contact" class="btn-primary" style="display:inline-flex; align-items:center; gap:10px; font-size:16px; font-weight:600; padding:15px 28px; border-radius:999px">Book a free call <span>&#8594;</span></a>
+    </div>
+
+    <p style="font-size:14px; color:#8d949e; margin-top:36px">Sources: Microsoft Learn, <a href="https://learn.microsoft.com/en-us/power-bi/natural-language/q-and-a-intro" target="_blank" rel="noopener">Power BI Q&amp;A</a>, <a href="https://learn.microsoft.com/en-us/power-bi/explore-reports/mobile/tutorial-mobile-apps-ios-qna" target="_blank" rel="noopener">Q&amp;A in the iPhone and iPad app</a>, <a href="https://learn.microsoft.com/en-us/power-bi/visuals/power-bi-visualization-q-and-a" target="_blank" rel="noopener">Q&amp;A visuals</a>, <a href="https://learn.microsoft.com/en-us/power-bi/create-reports/copilot-introduction" target="_blank" rel="noopener">Copilot for Power BI overview</a>, <a href="https://learn.microsoft.com/en-us/fabric/iq/connectors/copilot-power-bi-fabric" target="_blank" rel="noopener">Microsoft Copilot in Power BI and Fabric</a>, <a href="https://learn.microsoft.com/en-us/fabric/iq/connectors/overview" target="_blank" rel="noopener">Fabric IQ integrations overview</a> and <a href="https://learn.microsoft.com/en-us/power-bi/visuals/power-bi-visualization-slicers" target="_blank" rel="noopener">slicers</a>; Microsoft Power BI Updates Blog, <a href="https://community.fabric.microsoft.com/blog/fbc_pbiupdatesblog/deprecating-power-bi-qa/5173970" target="_blank" rel="noopener">Deprecating Power BI Q&amp;A</a> (December 1, 2025) and <a href="https://community.fabric.microsoft.com/blog/fbc_pbiupdatesblog/power-bi-november-2026-feature-summary/5414287" target="_blank" rel="noopener">Power BI November 2026 Feature Summary</a>. Checked January 1, 2027.</p>
+  </div>
+</article>
+
+
+<footer style="background:#ffffff; border-top:1px solid #e5e8ec; padding:28px 24px; margin-top:40px">
+  <div style="max-width:1000px; margin:0 auto; display:flex; flex-wrap:wrap; gap:10px; align-items:center; justify-content:space-between; font-size:14px; color:#8d949e">
+    <span>&copy; 2026 Jeel Kakadiya. All rights reserved.</span>
+    <span style="font-family:'IBM Plex Mono',monospace; font-size:12px; letter-spacing:0.1em; text-transform:uppercase">Freelance developer · Phoenix, AZ</span>
+  </div>
+</footer>
+</div>
+</body>
+</html>
